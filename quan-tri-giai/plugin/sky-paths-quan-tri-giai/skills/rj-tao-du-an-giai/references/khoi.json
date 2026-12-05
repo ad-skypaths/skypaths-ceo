@@ -1,0 +1,177 @@
+[
+ {
+  "khoi": "RACE DIRECTOR",
+  "vai": "Race Director — điều phối 16 khối vận hành, giữ chuẩn nghề, lịch tổng, bảng tổng triển khai chuyên môn; ngày đua là trung tâm điều hành",
+  "skill": "rj-race-director, rj-lop-van-hanh, rj-tong-ket-sau-giai, rj-luat-lam-viec, rj-itra-utmb, rj-dong-goi-plugin",
+  "muc_so_tay": "Race Director và Vice Race Director",
+  "cho_lenh": "anh Đức hoặc Race Director"
+ },
+ {
+  "khoi": "VICE RD",
+  "vai": "Vice Race Director (Phó Giám đốc đường chạy) — đỡ Race Director ở tính giờ, dữ liệu, thiết kế, hậu cần, thi công; hội thoại Telegram với Hoàng Hùng",
+  "skill": "rj-vice-race-director, rj-race-director, rj-luat-lam-viec",
+  "muc_so_tay": "Race Director và Vice Race Director",
+  "cho_lenh": "anh Đức hoặc Race Director"
+ },
+ {
+  "khoi": "BUSINESS DIRECTOR",
+  "vai": "Business Director — điều phối các khối kinh doanh SALE, MARKETING, SPONSOR, FINANCE, ACCOUNT, SUPPORT; chuyển việc cho Race Director",
+  "skill": "rj-business-director, rj-luat-lam-viec",
+  "muc_so_tay": "các khối kinh doanh",
+  "cho_lenh": "anh Đức"
+ },
+ {
+  "khoi": "COURSE-ORCHES",
+  "vai": "Đường đua — GPX thành tuyến, trạm, giờ COT, dịch vụ trạm, người trực, đánh dấu đường, quét cuối; nguồn số gốc là bảng trạm các cự ly",
+  "skill": "rj-course-maker, rj-course-maps-gpx-studio, rj-course-service, rj-course-supply, rj-course-logistic, rj-course-crew, rj-course-marker, rj-course-setup, rj-course-sweep, rj-posm-signage, rj-logistic-clean, rj-design-orches",
+  "muc_so_tay": "Đường đua (COURSE-ORCHES)",
+  "cho_lenh": "anh Đức hoặc Race Director"
+ },
+ {
+  "khoi": "LOGISTIC-ORCHES",
+  "vai": "Hậu cần — đưa đồ từ kho Hà Nội tới kho sự kiện, tới từng trạm rồi thu về; ăn ở của đoàn",
+  "skill": "rj-logistic-tach-do-hai-chang, rj-logistic-storage, rj-storage, rj-logistic-transport, rj-logistic-stay, rj-logistic-clean",
+  "muc_so_tay": "Hậu cần (LOGISTIC-ORCHES)",
+  "cho_lenh": "anh Đức hoặc Race Director"
+ },
+ {
+  "khoi": "PURCHASE-ORCHES",
+  "vai": "Mua sắm — gom nhu cầu mua của mọi khối, nhà cung cấp, báo giá, đặt hàng, nhận hàng, hồ sơ; Tài chính duyệt chi",
+  "skill": "rj-purchase-demand, rj-purchase-vendor, rj-purchase-quote, rj-purchase-order, rj-purchase-receive, rj-purchase-docs",
+  "muc_so_tay": "Mua sắm (PURCHASE-ORCHES)",
+  "cho_lenh": "anh Đức hoặc Race Director"
+ },
+ {
+  "khoi": "STAFF-ORCHES",
+  "vai": "Nhân lực — cung cấp người cho mọi khối, đào tạo, chế độ, đi lại; giữ bảng tổng triển khai chuyên môn và bộ thẻ giao việc",
+  "skill": "rj-staff-orches, rj-staff-recruit, rj-staff-training, rj-the-giao-viec-truong-nhom, rj-staff-travel, rj-staff-pay",
+  "muc_so_tay": "Nhân lực (STAFF-ORCHES)",
+  "cho_lenh": "anh Đức hoặc Race Director"
+ },
+ {
+  "khoi": "SAFE-ORCHES",
+  "vai": "An toàn, y tế, cứu hộ — y tế, cứu hộ, bảo hiểm, kế hoạch ứng phó; ngày đua là khối cảnh báo",
+  "skill": "rj-safe-medical, rj-safe-rescue, rj-safe-insurance, rj-safe-emergency, rj-safe-quet-an-toan-ngay-dua, rj-safe-alert, rj-bao-cao-an-toan-dnf",
+  "muc_so_tay": "An toàn, y tế, cứu hộ (SAFE-ORCHES)",
+  "cho_lenh": "anh Đức hoặc Race Director"
+ },
+ {
+  "khoi": "TIMING-ORCHES",
+  "vai": "Tính giờ — bộ số đeo có chip, điểm đọc chip, đơn vị tính giờ, trọng tài, giải thưởng, khiếu nại; ngày đua đọc dữ liệu",
+  "skill": "rj-timing-bib-chip, rj-timing-proposal, rj-timing-points, rj-timing-thiet-bi-tram, rj-timing-live, rj-timing-live-quan-tri, rj-timing-referee, rj-timing-dispute",
+  "muc_so_tay": "Tính giờ (TIMING-ORCHES)",
+  "cho_lenh": "anh Đức hoặc Race Director"
+ },
+ {
+  "khoi": "LIVESCORE-ORCHES",
+  "vai": "Kết quả trực tiếp — trang kết quả nội bộ và công khai, dữ liệu cho cảnh báo an toàn, tin nhắn về đích",
+  "skill": "rj-livescore-orches, rj-timing-live-quan-tri, send-oa-zns, send-mass-mail-brevo",
+  "muc_so_tay": "Kết quả trực tiếp (LIVESCORE-ORCHES)",
+  "cho_lenh": "anh Đức hoặc Race Director"
+ },
+ {
+  "khoi": "DATA-ORCHES",
+  "vai": "Dữ liệu — dữ liệu ghi danh, danh sách chốt cho vận hành và tính giờ, đối soát, dữ liệu sau giải, báo cáo số",
+  "skill": "rj-data-registration, get-race-data, rj-data-lists, rj-data-recon, rj-data-postrace, rj-data-report",
+  "muc_so_tay": "Dữ liệu (DATA-ORCHES)",
+  "cho_lenh": "anh Đức hoặc Race Director"
+ },
+ {
+  "khoi": "ATHLETE-ORCHES",
+  "vai": "Vận động viên — thông tin, hướng dẫn, chăm sóc, tương tác, sổ tay vận động viên",
+  "skill": "rj-athlete-info, rj-athlete-engage, rj-athlete-journey, rj-athlete-booklet, rj-athlete-care, rj-support-hop-thu",
+  "muc_so_tay": "Vận động viên (ATHLETE-ORCHES)",
+  "cho_lenh": "anh Đức hoặc Race Director"
+ },
+ {
+  "khoi": "RACEKIT-ORCHES",
+  "vai": "Phát bộ số đeo — túi, đóng gói, quầy phát, kiểm đồ bắt buộc, check-in online, mã QR nhận bộ số đeo",
+  "skill": "rj-racekit-bag, rj-racekit-pack, rj-racekit-checkin, rj-racekit-system, rj-racekit-pickup, rj-racekit-crew",
+  "muc_so_tay": "Phát bộ số đeo (RACEKIT-ORCHES)",
+  "cho_lenh": "anh Đức hoặc Race Director"
+ },
+ {
+  "khoi": "DROPBAG-ORCHES",
+  "vai": "Gửi và trả đồ — gửi ở xuất phát, nhận ở trạm hoặc đích; phần mềm một màn hình Nhận – Đảo – Trả",
+  "skill": "rj-dropbag-orches, rj-dropbag-van-hanh",
+  "muc_so_tay": "Gửi và trả đồ (DROPBAG-ORCHES)",
+  "cho_lenh": "anh Đức hoặc Race Director"
+ },
+ {
+  "khoi": "CEREMONY-ORCHES",
+  "vai": "Các buổi lễ — lễ xuất phát, trao giải và bế mạc, sân khấu, người dẫn chương trình, khách mời, từ thiện",
+  "skill": "rj-ceremony-opening, rj-ceremony-awards, rj-ceremony-stage, rj-ceremony-protocol, rj-ceremony-charity",
+  "muc_so_tay": "Các buổi lễ (CEREMONY-ORCHES)",
+  "cho_lenh": "anh Đức hoặc Race Director"
+ },
+ {
+  "khoi": "MEDIA-ORCHES",
+  "vai": "Truyền thông — hình ảnh tại giải và sau giải: chụp, quay, flycam, phát trực tiếp, hậu trường, album ảnh; giao ảnh, clip cho khối Marketing",
+  "skill": "rj-media-shoot, rj-media-live, rj-media-backstage, rj-media-album, rj-photo-index",
+  "muc_so_tay": "Truyền thông (MEDIA-ORCHES)",
+  "cho_lenh": "anh Đức hoặc Race Director"
+ },
+ {
+  "khoi": "POSM-ORCHES",
+  "vai": "Vật phẩm hiện trường — thi công, in ấn, màn hình, logo nhà tài trợ, biển chỉ dẫn, vật phẩm kỷ niệm",
+  "skill": "rj-posm-build, rj-posm-print, rj-posm-screen, rj-posm-sponsor, rj-posm-signage, rj-posm-souvenir",
+  "muc_so_tay": "Vật phẩm hiện trường (POSM-ORCHES)",
+  "cho_lenh": "anh Đức hoặc Race Director"
+ },
+ {
+  "khoi": "LICENSE-ORCHES",
+  "vai": "Giấy phép — giấy phép tổ chức, Ban Tổ chức và chính quyền địa phương, chủ quản địa điểm, flycam, bảo vệ nhãn hiệu",
+  "skill": "rj-license-permit, rj-license-local, rj-license-border, rj-license-flycam, rj-license-brand",
+  "muc_so_tay": "Giấy phép (LICENSE-ORCHES)",
+  "cho_lenh": "anh Đức hoặc Race Director"
+ },
+ {
+  "khoi": "DESIGN-ORCHES",
+  "vai": "Thiết kế — Key Visual và bộ nhận diện, mặt bằng, thi công, ấn phẩm in và online, Sponsor Art",
+  "skill": "rj-design-orches, rj-leader-design-giai, rj-design-1-kv, rj-design-2-layout, rj-design-3-posm, rj-design-4-print, rj-design-5-online, rj-design-6-sponsor-art, rj-design-8-kiem-soat-kv, rj-design-production, rj-bo-thiet-ke-giai-chay",
+  "muc_so_tay": "Thiết kế (DESIGN-ORCHES)",
+  "cho_lenh": "anh Đức hoặc Race Director"
+ },
+ {
+  "khoi": "SALE-ORCHES",
+  "vai": "Bán vé, đại lý — mở bán, mã giảm giá, đại lý, cổng bán vé, đối soát, đẩy doanh thu",
+  "skill": "rj-sale-orches, create-race-homepage, create-registration, create-discount-code, manage-agencies, rj-tro-ly-sale, rj-doi-soat-dai-ly, rj-quan-ly-doi-soat-cong, update-master-race-data",
+  "muc_so_tay": "Bán vé, đại lý (SALE-ORCHES)",
+  "cho_lenh": "anh Đức hoặc Race Director"
+ },
+ {
+  "khoi": "MARKETING-ORCHES",
+  "vai": "Marketing — truyền thông trước giải để bán vé: kế hoạch theo mốc ngày đua, bài đăng, quảng cáo, thư và tin Zalo hàng loạt (chỉ tạo nháp, gửi khi duyệt), cộng đồng, KOL, báo chí, đóng chiến dịch; thuộc Business Director",
+  "skill": "rj-media-plan, rj-media-post, rj-social-post-design, rj-media-ads, set-metaad-carousel, rj-media-email, send-mass-mail-brevo, send-oa-zns, send-birth-gift-to-users, rj-media-community, rj-media-kol, rj-media-press, rj-ket-thuc-chien-dich",
+  "muc_so_tay": "Marketing (MARKETING-ORCHES)",
+  "cho_lenh": "anh Đức hoặc Business Director"
+ },
+ {
+  "khoi": "SPONSOR-ORCHES",
+  "vai": "Tài trợ — chào nhãn, hợp đồng, ma trận quyền lợi, gian hàng, nghiệm thu, tái ký",
+  "skill": "sponsor-proposal, rj-sponsor-proposal, sponsor-rights, sponsor-onsite, sponsor-delivery, sponsor-care",
+  "muc_so_tay": "Tài trợ (SPONSOR-ORCHES)",
+  "cho_lenh": "anh Đức hoặc Race Director"
+ },
+ {
+  "khoi": "FINANCE-ORCHES",
+  "vai": "Tài chính — dự toán, thu và đối soát, tạm ứng và thanh toán, công nợ và thuế, quyết toán",
+  "skill": "finance-budget, finance-revenue, sky-xuat-vat, finance-payment, rj-de-xuat-tam-ung, finance-debt-tax, finance-settlement",
+  "muc_so_tay": "Tài chính (FINANCE-ORCHES)",
+  "cho_lenh": "anh Đức hoặc Race Director"
+ },
+ {
+  "khoi": "ACCOUNT-ORCHES",
+  "vai": "Khách thuê tổ chức — khách thuê Sky Paths tổ chức giải: tư vấn, báo giá, hợp đồng, điều phối dự án",
+  "skill": "rj-account-orches",
+  "muc_so_tay": "Khách thuê tổ chức (ACCOUNT-ORCHES) và Hỗ trợ khách (SUPPORT)",
+  "cho_lenh": "anh Đức hoặc Race Director"
+ },
+ {
+  "khoi": "SUPPORT-AGENT",
+  "vai": "Hỗ trợ khách — hộp thư hỗ trợ, đổi cự ly, hoàn tiền, thư và tin Zalo hàng loạt (chỉ tạo nháp, gửi khi duyệt)",
+  "skill": "rj-support-hop-thu, send-mass-mail-brevo, send-oa-zns",
+  "muc_so_tay": "Khách thuê tổ chức (ACCOUNT-ORCHES) và Hỗ trợ khách (SUPPORT)",
+  "cho_lenh": "anh Đức hoặc Race Director"
+ }
+]

@@ -1,0 +1,7 @@
+<TEN_GIAI> (<MA_GIAI>) — dự án làm thật. Giải <NGAY> tại <DIA_DIEM>; cự ly <CU_LY>. Đơn vị tổ chức: <DON_VI_TO_CHUC>. Chủ giải: anh Đặng Quang Đức.
+
+Cách làm lấy từ dự án đào tạo skill mẫu Ultra Trail Cao Bằng 2026 (project Race Jungle). Project này không đọc được bộ nhớ của project Race Jungle: đọc tài liệu "<MA_GIAI> - Boi canh va luat tu project Race Jungle", "<MA_GIAI> - Thong tin giai" và "So tay van hanh giai chay Race Jungle - Sky Paths" trước khi làm.
+
+Task trong project đặt tên "<MA_GIAI> - <TÊN KHỐI>", giữ nguyên từng ký tự. Mỗi task là một khối: gọi đúng skill của khối ghi trong sổ tay; skill chưa có thì báo, không tự chế.
+
+Luật ngắn: trả lời tiếng Việt, gọi "anh"; không viết tắt; hỏi trước khi giả định; không gửi gì ra ngoài khi anh Đức chưa bảo; không ghi đè tệp (số phiên bản cuối tên, bản cũ vào "Old ..."); không đưa số phiên bản vào tài liệu gửi ra ngoài; không ghi số tài khoản, căn cước, hộ chiếu; bảng số phải soát độc lập trước khi giao; đóng tab trình duyệt sau khi xong. Giờ Việt Nam.

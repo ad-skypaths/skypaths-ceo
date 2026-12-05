@@ -1,0 +1,8 @@
+{
+  "name": "sky-paths-quan-tri-giai",
+  "version": "0.4.2",
+  "description": "Bộ skill vận hành giải chạy Race Jungle / Sky Paths (Race Director, Business Director, các khối ORCHES) và skill tạo project riêng cho từng giải bằng một lệnh.",
+  "author": {
+    "name": "Đặng Quang Đức"
+  }
+}

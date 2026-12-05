@@ -1,0 +1,46 @@
+# Luật chung cho mọi phiên [DẠY AI] trên kho skypaths-ceo
+
+Kho này là nơi lưu lâu dài cho các phiên Claude Code có tên bắt đầu bằng **[DẠY AI]**. Máy của phiên là máy tạm và sẽ bị xoá khi phiên đóng. Việc nào chưa đẩy lên kho thì coi như mất.
+
+## 1. Mỗi phiên một thư mục, chia theo nghiệp vụ
+
+| Thư mục | Phiên giữ quyền ghi | Nội dung |
+|---|---|---|
+| `quan-tri-giai/` | [DẠY AI] QUẢN TRỊ GIẢI | Plugin sky-paths-quan-tri-giai, quy trình luồng, câu lệnh mở luồng, bài dạy, lệnh Race Director |
+| `kinh-doanh/` | [DẠY AI] KINH DOANH | Việc của Business Director và 6 khối kinh doanh |
+| `chung/` | Chưa giao cho phiên nào, hỏi chủ kho trước khi ghi | Tài liệu dùng chung cho mọi nghiệp vụ |
+
+Khi có phiên [DẠY AI] mới: tạo thư mục mới theo tên nghiệp vụ (chữ thường, không dấu, nối bằng gạch ngang), thêm một dòng vào bảng trên và vào `BANG PHIEN DAY AI.md`.
+
+## 2. Đọc chéo: được đọc, không được sửa
+
+- Mọi phiên được ĐỌC toàn bộ kho để hiểu công việc của phiên khác.
+- Mỗi phiên chỉ GHI vào thư mục của mình.
+- Thấy tệp của phiên khác sai hoặc cần sửa: không tự sửa. Ghi một tệp yêu cầu vào `yeu-cau-lien-phien/` với tên `YC <yyyymmdd> <giờ> - <PHIÊN GỬI> gui <PHIÊN NHẬN> - <việc>.md`.
+- Mỗi phiên mở việc phải xem thư mục `yeu-cau-lien-phien/` trước.
+
+## 3. Lấy về trước, đẩy lên ngay
+
+- Trước khi làm: lấy bản mới nhất từ kho về.
+- Xong một việc: lưu (commit) và đẩy lên ngay. Không để việc nằm trên máy tạm.
+- Cập nhật dòng của phiên mình trong `BANG PHIEN DAY AI.md`.
+
+## 4. Không ghi đè, giữ bản cũ
+
+- Tệp mới mang số phiên bản ở cuối tên, ví dụ `... v3.md`, `..._v0.4.2.plugin`.
+- Bản cũ chuyển vào thư mục `Old <tên chủ đề>` nằm cạnh tệp mới.
+
+## 5. Bảo mật
+
+- Không đưa lên kho: mật khẩu, khoá, mã thông hành, tệp phiên đăng nhập, số căn cước, số hộ chiếu, số tài khoản cá nhân.
+- Tệp mẫu chỉ được mang đuôi `.example` và chứa giá trị giả.
+- Trước mỗi lần đẩy, quét thay đổi tìm các chữ `secret`, `token`, `password`, `api-key`, `.env`, `.pem`, `.key`.
+
+## 6. Cách làm việc với chủ kho (giờ Việt Nam)
+
+- Không viết tắt. Hạn chế từ chuyên ngành khó hiểu. Luôn đưa đường dẫn bấm được hoặc mở tệp kết quả ở ô bên cạnh.
+- Hỏi trước khi giả định. Báo ngay khi không chắc chắn.
+- Chọn giải pháp đơn giản nhất nhưng đầy đủ.
+- Không động vào phần không liên quan. Đánh giá tác động lên phiên khác trước khi sửa.
+- Thay đổi ảnh hưởng tệp khác thì cập nhật luôn các tệp đó.
+- Trình bày kết quả thành danh sách.
