@@ -84,7 +84,7 @@ def send_profile_email(runner, miss, race_code, link, yes):
     import subprocess
     key=open(key_path).read().strip() if os.path.exists(key_path) else os.environ.get("RESEND_API_KEY","")
     if not key: return {"sent":False,"reason":"thiếu Resend key"}
-    body={"from":"Race Jungle <support@racejungle.com>","to":[to],"subject":subject,"html":html}
+    body={"from":"Race Jungle <support@skypaths.vn>","to":[to],"subject":subject,"html":html}
     r=subprocess.run(["curl","-sS","-X","POST","https://api.resend.com/emails",
         "-H","Authorization: Bearer "+key,"-H","Content-Type: application/json",
         "-H","Idempotency-Key: rj-reg-fill-"+(runner.get("id") or to),

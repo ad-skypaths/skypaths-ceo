@@ -1,4 +1,16 @@
-# sky-paths-quan-tri-giai (bản 1.0.0, 05/12/2026)
+# sky-paths-quan-tri-giai (bản 1.1.0, 05/12/2026)
+
+Từ bản 1.1.0, plugin do phiên **[DẠY AI] HỆ THỐNG** giữ và sửa (chủ kho giao ngày 05/12/2026).
+
+## Bản 1.1.0 (05/12/2026) — bỏ Brevo, thư hàng loạt đi qua Resend từ skypaths.vn
+- **Gỡ skill `sky-gui-mail-hang-loat-brevo`** khỏi plugin (còn 57 skill). Bản cũ lưu ở kho: `quan-tri-giai/plugin/Old Skill/`. Trong bảng đổi tên `bang-doi-ten-skill-v1.json`, tên này vẫn còn để tra lịch sử; skill thay thế là `sky-gui-mail-hang-loat-resend`.
+- **`sky-gui-mail-hang-loat-resend` lên bản 2.0**: kênh thư hàng loạt duy nhất. Chép quy trình 7 bước có cổng kiểm, cấp tinh xảo, nghiệm thu, làm sạch danh sách, mốc thực đo từ skill Brevo. Thêm: chọn chế độ theo hạn mức gói Resend (lưu tối đa 1.000 người nhận, 50.000 thư mỗi tháng), lọc sổ huỷ nhận thư và danh sách chặn trước mỗi lượt, dòng huỷ nhận thư bắt buộc, gửi làm quen tên miền mới theo lô tăng dần.
+- Mọi chỗ gọi skill Brevo đổi sang skill Resend: `sky-business-director`, `sky-sale-orches`, `sky-livescore-orches`, `sky-tao-du-an-giai` (khoi.json, câu lệnh mở luồng mẫu CPJP2026, sổ tay).
+- `sky-ket-thuc-chien-dich`: khoá và số liệu thư lấy từ Resend thay Brevo. `sky-kiem-ket-noi-may-moi`: bỏ dòng Brevo, thêm dòng kiểm khoá Resend. `sky-dong-goi-plugin`: bỏ Brevo khỏi danh sách đấu nối và danh sách bí mật.
+- **Địa chỉ hỗ trợ đổi từ `support@racejungle.com` sang `support@skypaths.vn`**: `sky-gui-mail-hang-loat-resend`, `sky-hop-thu-ho-tro` (mô tả, hộp đọc thư, chữ ký), `sky-xuat-vat`, script gửi thư xác nhận của `sky-tao-dang-ky-van-dong-vien`.
+- `sky-hop-thu-ho-tro` thêm việc ghi sổ huỷ nhận thư khi khách gửi thư tiêu đề `HUY NHAN THU`.
+- **Trước khi dùng bản này:** đặt khoá Resend vào `~/Documents/Sky's SEC/.resend_key`; kiểm hộp `support@skypaths.vn` có thật và tệp khoá Gmail của skill hộp thư hỗ trợ được cấp quyền trên hộp này; xuất danh sách, danh sách chặn và huỷ đăng ký từ Brevo về Google Drive trước khi đóng tài khoản Brevo; lịch quét nào còn gọi skill Brevo thì đổi sang skill Resend.
+
 
 ## Bản 1.0.0 (05/12/2026)
 - Toàn bộ câu chữ tiếng Anh trong 58 skill đã đổi sang tiếng Việt, sát nghĩa và gọn. Giữ nguyên: mã chạy (lệnh, đường dẫn, tên trường, khoá), từ nghề quen dùng (checkpoint, DNF, KV, GPX, landing page, deploy, booth, bib, dropbag, token...), tên riêng, và nội dung tiếng Anh viết cho khách nước ngoài hoặc nhà tài trợ.
