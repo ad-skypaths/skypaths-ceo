@@ -23,8 +23,8 @@ Không đoán. Kiểm bằng cách tìm công cụ thật trong phiên (ToolSear
 | 8 | Điều khiển máy tính | Nên có | `remote-devices__computer` | liệt kê ứng dụng | Zalo ứng dụng, Preview |
 | 9 | Artifact và Docs của Claude | Có | `claude-artifacts`, `Claude_Docs` | liệt kê artifact | trang Live, sổ tay, báo cáo |
 | 10 | Lịch tác vụ hẹn giờ | Có | `create_trigger`, `send_later` | liệt kê tác vụ hẹn giờ | quét an toàn, báo cáo ngày |
-| 11 | Brevo (thư hàng loạt) | Khi gửi thư hàng loạt | `Brevo` | đọc thông tin tài khoản | Marketing, Hỗ trợ |
-| 12 | Resend (thư giao dịch) | Khi dùng | `Resend` | liệt kê tên miền | Hỗ trợ |
+| 11 | Resend (mọi thư gửi tự động và thư hàng loạt) | Khi gửi thư | `Resend` | liệt kê tên miền, phải thấy `skypaths.vn` trạng thái đã xác minh | Marketing, Hỗ trợ, Bán vé |
+| 12 | Khoá Resend trên máy | Khi gửi thư hàng loạt | dòng lệnh máy người dùng | chỉ kiểm có hay không tệp `.resend_key` trong thư mục Sky's SEC, không mở tệp | Marketing, Hỗ trợ |
 | 13 | Canva / Adobe / Figma | Tuỳ khối | `Canva`, `Adobe`, `Figma` | liệt kê thiết kế | Thiết kế |
 | 14 | Bản đồ (Mapbox) | Nên có | `racejungle__` hoặc công cụ bản đồ | tìm một địa danh | Đường đua |
 

@@ -1,6 +1,6 @@
 ---
 name: "sky-hop-thu-ho-tro"
-description: "Trả lời và xử lý thư khách ở hộp support@racejungle.com của Race Jungle — luật, quyền can thiệp, đường tra hệ quản trị, khuôn thư và các bẫy đã trả giá. Đọc TRƯỚC khi đụng vào bất kỳ thư hỗ trợ nào."
+description: "Trả lời và xử lý thư khách ở hộp hỗ trợ support@skypaths.vn (hộp cũ support@racejungle.com trong thời gian chuyển) — luật, quyền can thiệp, đường tra hệ quản trị, khuôn thư và các bẫy đã trả giá. Đọc TRƯỚC khi đụng vào bất kỳ thư hỗ trợ nào."
 ---
 
 # Hỗ trợ khách hàng Race Jungle — hộp thư hỗ trợ
@@ -31,7 +31,11 @@ Thư mục gốc trên máy Tổng giám đốc:
 
 **Chạy mã lệnh**: `~/.rj-mailbox-venv/bin/python <tệp>` — **phải chạy trên máy Tổng giám đốc**, không chạy trong máy ảo đám mây (đường dẫn `/Users/dangduc/...` không tồn tại ở đó).
 
-**Khoá**: Gmail `{{SKY_SEC_DIR}}/rj_mailbox_agent_sa.json`, phạm vi `gmail.modify`, dùng `.with_subject("support@racejungle.com")`. Hệ quản trị: `RJ App/RJ AI Skill/get-race-data/references/secret.local.json` — tệp này chứa `email` và `password`, **không** chứa khoá; phải `POST /auth/email/login` lấy mã thông hành.
+**Khoá**: Gmail `{{SKY_SEC_DIR}}/rj_mailbox_agent_sa.json`, phạm vi `gmail.modify`, dùng `.with_subject("support@skypaths.vn")`.
+
+🔴 **Đổi hộp thư từ 05/12/2026:** hộp hỗ trợ chuyển từ `support@racejungle.com` sang `support@skypaths.vn`. Trước lần chạy đầu tiên với hộp mới, kiểm hai điều: (1) hộp `support@skypaths.vn` có thật và nhận được thư; (2) tệp khoá trên được cấp quyền đọc và gửi trên hộp này (quyền cấp ở trang quản trị Google của tên miền skypaths.vn). Chưa đạt thì **DỪNG**, báo chủ giải, không quay lại hộp cũ tự ý. Trong thời gian chuyển, khách vẫn có thể gửi vào hộp cũ: hỏi chủ giải đã bật chuyển tiếp từ hộp cũ sang hộp mới chưa.
+
+**Sổ huỷ nhận thư:** khách gửi thư tiêu đề `HUY NHAN THU` (từ đường dẫn "Huỷ nhận thư" ở chân thư hàng loạt) thì thêm một dòng `EMAIL,NGAY,NGUON=support` vào `~/Documents/Claude/Projects/Race Jungle/RJ Marketing/Email & ZNS/Danh sach chan email/SO_HUY_NHAN_THU.csv`, không ghi đè, rồi trả lời ngắn xác nhận đã huỷ. Skill `sky-gui-mail-hang-loat-resend` lọc theo sổ này trước mỗi lượt gửi. Hệ quản trị: `RJ App/RJ AI Skill/get-race-data/references/secret.local.json` — tệp này chứa `email` và `password`, **không** chứa khoá; phải `POST /auth/email/login` lấy mã thông hành.
 
 ---
 
@@ -221,9 +225,9 @@ Mỗi lượt quét còn phải **rà lại những luồng mà bộ phận hỗ
 
 Mọi thư gửi ra phải dùng khuôn, **ngắn gọn, có bảng biểu, trình bày đẹp, không lặp ý**, và **hiển thị được trên điện thoại** (có khối `@media` cho dưới 600 và dưới 420 điểm ảnh).
 
-Chữ ký chuẩn sáu dòng, bản tiếng Anh khớp từng dòng:
+Chữ ký chuẩn sáu dòng, bản tiếng Anh khớp từng dòng (dòng thứ hai bản tiếng Anh: **Sky Paths Support Team**). Từ 05/12/2026 anh chốt tên bộ phận là **Bộ phận hỗ trợ Sky Paths**; khuôn thư và mã gửi thư trên máy còn ghi "Race Jungle" thì sửa theo khi dùng tới:
 
-> Trân trọng, / **Bộ phận hỗ trợ Race Jungle** / Điện thoại: (+84) 33 355 4242 / Thư điện tử: support@racejungle.com / Zalo Official Account: zalo.me/racejungle / Hướng dẫn đầy đủ: racejungle.com
+> Trân trọng, / **Bộ phận hỗ trợ Sky Paths** / Điện thoại: (+84) 33 355 4242 / Thư điện tử: support@skypaths.vn / Zalo Official Account: zalo.me/racejungle / Hướng dẫn đầy đủ: racejungle.com
 
 Dòng *"Hệ thống support được hỗ trợ bởi AI Agents"* có mặt ở **mọi** thư, giữ nguyên cách trình bày: cỡ chữ 50%, màu `#B6BBC0`, không in đậm, không đường kẻ. **Không tự ý đổi cỡ chữ hay thêm đường kẻ.**
 

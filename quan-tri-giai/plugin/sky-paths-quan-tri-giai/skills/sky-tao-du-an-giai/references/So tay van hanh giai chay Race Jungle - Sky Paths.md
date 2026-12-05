@@ -211,7 +211,7 @@ Tác dụng: trang kết quả nội bộ và công khai, dữ liệu cho cảnh
 | 1 | Điều phối khối, nối dữ liệu chip | Khung khối | sky-livescore-orches **(tài khoản)** |
 | 2 | Trang kết quả nội bộ (có cảnh báo) | Trang Live | sky-timing-live-quan-tri (tài khoản) |
 | 3 | Trang kết quả công khai | Trang công khai | **sky-livescore-orches (tài khoản)** |
-| 4 | Tin nhắn về đích: Zalo và thư, liên kết ảnh và chứng nhận | Tin gửi vận động viên | **sky-livescore-orches (tài khoản)**; dùng sky-gui-zns-oa, sky-gui-mail-hang-loat-brevo (tài khoản) |
+| 4 | Tin nhắn về đích: Zalo và thư, liên kết ảnh và chứng nhận | Tin gửi vận động viên | **sky-livescore-orches (tài khoản)**; dùng sky-gui-zns-oa, sky-gui-mail-hang-loat-resend (tài khoản) |
 
 ### Dữ liệu (DATA-ORCHES)
 
@@ -351,7 +351,7 @@ Tác dụng: truyền thông trước giải để bán vé — kế hoạch the
 | 1 | Kế hoạch truyền thông và bán vé theo mốc ngày đua | Kế hoạch | rj-media-plan |
 | 2 | Bài đăng mạng xã hội và thiết kế bài | Lịch đăng, bài | rj-media-post, sky-thiet-ke-poster-mang-xa-hoi (tài khoản) |
 | 3 | Quảng cáo | Chiến dịch quảng cáo | rj-media-ads, sky-quang-cao-carousel-meta (tài khoản) |
-| 4 | Thư, tin Zalo hàng loạt, quà sinh nhật (chỉ tạo nháp, gửi khi duyệt) | Chiến dịch nháp | rj-media-email, sky-gui-mail-hang-loat-brevo, sky-gui-zns-oa, sky-gui-qua-sinh-nhat (tài khoản) |
+| 4 | Thư, tin Zalo hàng loạt, quà sinh nhật (chỉ tạo nháp, gửi khi duyệt) | Chiến dịch nháp | rj-media-email, sky-gui-mail-hang-loat-resend, sky-gui-zns-oa, sky-gui-qua-sinh-nhat (tài khoản) |
 | 5 | Cộng đồng, KOL, báo chí, thông cáo | Danh sách, thông cáo | rj-media-community, rj-media-kol, rj-media-press |
 | 6 | Đóng chiến dịch, tổng kết số | Báo cáo chiến dịch | sky-ket-thuc-chien-dich (tài khoản) |
 
@@ -385,7 +385,7 @@ Tác dụng: dự toán, thu và đối soát, tạm ứng và thanh toán, côn
 | --- | --- | --- | --- |
 | 1 | Khách thuê tổ chức giải: báo giá, bộ in A4 trước buổi gặp, soát chéo với Tài trợ | Bộ báo giá | sky-account-orches — **CHƯA CÓ** |
 | 2 | Trả lời hộp thư hỗ trợ, xử lý đổi cự ly, hoàn tiền | Thư trả lời | sky-hop-thu-ho-tro (tài khoản) |
-| 3 | Gửi thư, tin Zalo hàng loạt (chỉ tạo nháp, gửi khi duyệt) | Chiến dịch nháp | sky-gui-mail-hang-loat-brevo, sky-gui-zns-oa (tài khoản) |
+| 3 | Gửi thư, tin Zalo hàng loạt (chỉ tạo nháp, gửi khi duyệt) | Chiến dịch nháp | sky-gui-mail-hang-loat-resend, sky-gui-zns-oa (tài khoản) |
 
 ## Ngày đua
 
@@ -444,7 +444,8 @@ Sau giải có năm dòng việc chạy song song trong 30 ngày; việc cùng c
 - Trong nhóm có nhà tài trợ: không tự trả lời, chuyển qua người phụ trách tài trợ.
 - Tin cho chủ nhà trạm không ghi giờ xe tải.
 - Không tự sửa dữ liệu trên hệ thống tính giờ; không tự quyết không xuất phát, dừng hay loại vận động viên.
-- Xong việc đóng tab trình duyệt đã mở.
+- Luật tab Chrome: mở tab xong, dùng xong là đóng tab đó ngay; mỗi lúc chỉ giữ một tab do mình mở; gặp lỗi cũng đóng tab trước rồi mới báo; không đóng tab người dùng tự mở.
+- Luật kiểm bản plugin: đầu mỗi phiên làm việc và trước khi dùng skill cho tài liệu phát hành, so số bản plugin đang cài với tệp "PHIEN BAN PLUGIN MOI NHAT.md" (trên máy ở thư mục Race Jungle, trên GitHub ở kho skypaths-ceo); hai tệp phải khớp nhau, mất mạng thì theo tệp trên máy; bản đang cài cũ hơn thì dừng, báo anh cài bản mới; kinh nghiệm mới thì gửi yêu cầu cho phiên giữ plugin, không sửa skill tại chỗ (sky-luat-lam-viec mục 14).
 
 ## Toàn bộ đấu nối của plugin
 
@@ -491,7 +492,7 @@ Tệp khoá và phiên đăng nhập Telegram KHÔNG nằm trong plugin; mỗi t
 | Trang quản trị Race Jungle (giao diện lập trình) | Trang giải, mã giảm giá, đại lý | SALE | Đọc được danh sách giải |
 | Hệ thống phát bộ số đeo | Check-in, quét mã QR | RACEKIT | Chạy công cụ kiểm hệ thống phát |
 | Trang quản trị đơn vị tính giờ (Timing Connect của Running Connect) | Dữ liệu chip, ghi bỏ cuộc | TIMING, LIVESCORE, SAFE | Mở được danh sách vận động viên của giải |
-| Brevo, Zalo ZBS | Thư và tin Zalo hàng loạt (chỉ nháp) | ATHLETE, MARKETING, SUPPORT | Tạo được một bản nháp |
+| Resend, Zalo ZBS | Thư và tin Zalo hàng loạt (chỉ nháp) | ATHLETE, MARKETING, SUPPORT | Tạo được một bản nháp |
 | Trang web bán vé | Trang giải, giá | SALE | Mở được trang giải |
 | Công cụ bản đồ (Mapbox, gpx.studio) | Tuyến, km, độ cao | COURSE | Tính được một quãng đường |
 | Thư mục GPX đã chia sẻ | Tệp tuyến phát vận động viên | COURSE, ATHLETE | Đường dẫn không đổi |
@@ -553,7 +554,7 @@ Dựng skill sky-sale-orches: điều phối khối Bán vé (SALE-ORCHES) dư�
 - Sổ tay vận hành Race Jungle – Sky Paths, mục "Bán vé, đại lý (SALE-ORCHES)" và "Bài học từ Ultra Trail Cao Bằng 2026".
 - Báo cáo tổng kết Ultra Trail Cao Bằng 2026, khối Bán vé.
 
-Skill phải gộp, không viết lại, các skill đang có ở tài khoản: sky-dung-landing-page-giai, sky-tao-dang-ky-van-dong-vien, sky-tao-ma-giam-gia, sky-quan-tri-dai-ly, sky-tro-ly-sale, sky-doi-soat-dai-ly, sky-quan-ly-doi-soat-cong, sky-cap-nhat-danh-sach-van-dong-vien, sky-gui-mail-hang-loat-brevo, sky-gui-zns-oa, sky-hop-thu-ho-tro. Mỗi thẻ việc ghi rõ gọi skill nào.
+Skill phải gộp, không viết lại, các skill đang có ở tài khoản: sky-dung-landing-page-giai, sky-tao-dang-ky-van-dong-vien, sky-tao-ma-giam-gia, sky-quan-tri-dai-ly, sky-tro-ly-sale, sky-doi-soat-dai-ly, sky-quan-ly-doi-soat-cong, sky-cap-nhat-danh-sach-van-dong-vien, sky-gui-mail-hang-loat-resend, sky-gui-zns-oa, sky-hop-thu-ho-tro. Mỗi thẻ việc ghi rõ gọi skill nào.
 
 Nội dung skill:
 1. Luật: không viết tắt; không gửi gì ra ngoài khi anh Đức chưa bảo gửi; không ghi số tài khoản ngân hàng; không đổi dữ liệu hệ thống bán vé khi chưa được duyệt; tên miền, nhãn hiệu, pháp nhân là biến để ban tổ chức khác thay.

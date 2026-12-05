@@ -51,7 +51,7 @@ Agent độc lập, hoặc orchestrator giao việc. Skill này **tự đủ**: 
 |---|---|---|---|---|
 | Khoá quản trị Race Jungle | `{{SKY_SEC_DIR}}/rj_admin_crm_secret.json` | đọc JSON `{email, password}` | đăng nhập trả `token` | dừng, báo thiếu khoá |
 | Token Meta | `{{SKY_SEC_DIR}}/meta_system_user_token_RJA_20260901.txt` | `grep -o 'EAA[A-Za-z0-9]*' <file> \| head -1` | gọi `/me` trả 200 | bỏ qua mục 3.2, ghi rõ "chưa kiểm được" |
-| Khoá Brevo | `.../RJ Marketing/Email & ZNS/RJ Birthday Mail/.brevo_key` | `cat \| tr -d '\n\r '` | `GET /v3/account` trả 200 | bỏ qua phần email |
+| Khoá Resend | `{{SKY_SEC_DIR}}/.resend_key` (dự phòng: `.../RJ Marketing/RJ Birthday Mail/.resend_key`) | `cat \| tr -d '\n\r '` | `GET https://api.resend.com/domains` trả 200 và có `skypaths.vn` | bỏ qua phần email |
 | Danh mục tác vụ hẹn giờ | công cụ `list_triggers` | gọi trực tiếp | có trường `id` bắt đầu `trig_` | dừng mục 3.3 |
 | Đường dẫn tài sản công khai | `https://chat.racejungle.com/<tien-to-chien-dich>/` | `curl -o /dev/null -w "%{http_code}"` | 200 = còn, 404 = đã gỡ | hỏi người giao việc đường dẫn |
 
@@ -96,8 +96,11 @@ Hai tài khoản quảng cáo, phải kiểm **cả hai**:
 - `act_688640940739097` — múi giờ `Asia/Singapore` (UTC+8)
 - `act_10208454580342768` — múi giờ `Asia/Ho_Chi_Minh` (UTC+7)
 
-### 2.3 Brevo — gọi được từ công cụ MCP trong phiên
-`email_campaign_management_get_email_campaigns` với `statistics: "globalStats"`, `excludeHtmlContent: true`.
+### 2.3 Resend — gọi được từ công cụ MCP trong phiên
+- Chiến dịch gửi theo danh sách: `list-broadcasts` rồi `get-broadcast` từng chiến dịch. Chiến dịch nào có trạng thái `scheduled` sau ngày kết thúc thì **huỷ** (`cancel-broadcast`) hoặc hỏi người giao việc.
+- Thư gửi từng người: `list-emails` lọc theo thẻ (`tags`) của chiến dịch. Thư hẹn giờ chưa đi thì huỷ bằng `cancel-email`.
+- Số liệu: trạng thái từng thư (`delivered`, `bounced`, `complained`, `opened`, `clicked`) và `get-email-metrics`. Chỉ có số mở và số nhấp khi tên miền đã bật theo dõi mở và nhấp; tính đến 05/12/2026 tên miền skypaths.vn **chưa bật**, nên ghi "chưa đo" chứ không ghi 0.
+- Từ 05/12/2026 công ty đã bỏ Brevo. Nếu tài khoản Brevo còn mở thì kiểm thêm một lần, nhưng không gửi thêm gì qua Brevo.
 
 ---
 
@@ -218,7 +221,7 @@ Bốn nhóm, đủ cả bốn:
 | Nhóm | Nguồn | Chỉ số bắt buộc |
 |---|---|---|
 | **Chi phí** | số liệu thống kê Meta · số tin nhắn × đơn giá · gói email | chi từng kênh + tổng |
-| **Tiếp cận** | số liệu thống kê (lượt tiếp cận, nhấp đường dẫn) · Brevo `globalStats` · tệp tiến độ tin nhắn | số người chạm tới từng kênh |
+| **Tiếp cận** | số liệu thống kê (lượt tiếp cận, nhấp đường dẫn) · số liệu Resend (mục 2.3) · tệp tiến độ tin nhắn | số người chạm tới từng kênh |
 | **Chuyển đổi** | `/orders` và `/registrations` lọc `createdAt` trong khoảng chiến dịch | số đơn · số người · số đã thanh toán |
 | **Hiệu quả mã** | `timesUsed` từng mã (lấy ở bước 3.1) | mã nào ăn, mã nào chết |
 

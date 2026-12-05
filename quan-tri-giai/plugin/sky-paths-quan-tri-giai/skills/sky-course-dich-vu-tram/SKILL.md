@@ -100,7 +100,7 @@ Màu gọi theo **tên vai trò** trong bảng màu của quy chuẩn, không g�
 ## Giải chưa có bộ chuẩn
 - Sổ không có thư mục " - CHUAN" cho giải và năm đó thì khối trả `nd.chinh_thuc = False`.
 - Dùng logo và Key Visual của CHÍNH giải đó, lấy năm gần nhất.
-- Ghi dòng "chưa có bộ nhận diện chính thức" trên sản phẩm và báo Giám đốc.
+- KHÔNG in dòng "chưa có bộ nhận diện chính thức" hay ghi chú nội bộ lên sản phẩm (anh chốt 06/12/2026); ghi tình trạng thiếu bộ nhận diện vào hồ sơ luồng và báo Giám đốc.
 - KHÔNG mượn nhận diện của giải khác.
 - Khi giải đó có bộ chuẩn thì làm đủ các bước:
   1. đọc hết bộ;

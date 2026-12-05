@@ -1,4 +1,28 @@
-# sky-paths-quan-tri-giai (bản 1.0.1, 05/12/2026)
+# sky-paths-quan-tri-giai (bản 1.1.3, 06/12/2026)
+
+Từ bản 1.1.0, plugin do phiên **[DẠY AI] HỆ THỐNG** giữ và sửa (chủ kho giao ngày 05/12/2026).
+
+## Bản 1.1.3 (06/12/2026) — ghép nhánh, luật kiểm bản plugin
+Do phiên [DẠY AI] QUẢN TRỊ GIẢI làm theo lệnh chủ kho, trên nền 1.1.2 của phiên HỆ THỐNG.
+- **Ghép bản 1.0.1 vào:** luật Key Visual bắt buộc cho mọi tài liệu phát hành (`sky-luat-lam-viec` mục 13, `sky-race-director` 5.11, `sky-business-director` mục 8, sổ tay). Bản 1.1.0–1.1.2 dựng từ 1.0.0 nên chưa có luật này.
+- **Luật mới mục 14 của `sky-luat-lam-viec`** (anh chốt 05/12/2026): plugin nhiều dự án cùng xây; luôn ghi bản mới nhất ở hai tệp "PHIEN BAN PLUGIN MOI NHAT.md" (trên máy Mac và trên GitHub), hai tệp phải khớp nhau, mất mạng thì theo tệp trên máy; Race Director, Business Director, mọi o kiểm số bản đang cài trước khi dùng; không sửa trên bản cũ; kinh nghiệm mới gửi yêu cầu cho phiên giữ plugin. Thêm vào `sky-race-director` 5.12, `sky-business-director` mục 8, `sky-dong-goi-plugin`, sổ tay và mọi khuôn mở luồng của `sky-tao-du-an-giai` (kể cả script `tao_lenh_trinh_duyet.py`).
+- **Không in dòng "chưa có bộ nhận diện chính thức" hay ghi chú nội bộ lên sản phẩm** (anh chốt 06/12/2026, ở phiên dạy vẽ course): sửa `sky-luat-lam-viec` mục 13 điểm 2, `sky-course-lam-duong-chay`, `sky-course-dich-vu-tram`.
+
+## Bản 1.1.2 (05/12/2026) — chữ ký hộp hỗ trợ là Sky Paths
+- `sky-hop-thu-ho-tro`: chữ ký thư trả lời khách đổi từ "Bộ phận hỗ trợ Race Jungle" thành **"Bộ phận hỗ trợ Sky Paths"** (bản tiếng Anh: "Sky Paths Support Team"). Khuôn thư và mã gửi thư nằm trên máy Mac còn ghi tên cũ thì sửa theo khi dùng tới.
+
+## Bản 1.1.1 (05/12/2026) — tên người gửi thư là Sky Paths
+- Mọi thư gửi qua Resend dùng tên người gửi `Sky Paths <support@skypaths.vn>` (anh chốt 05/12/2026): `sky-gui-mail-hang-loat-resend` lên bản 2.1, thư xác nhận đăng ký của `sky-tao-dang-ky-van-dong-vien`.
+
+## Bản 1.1.0 (05/12/2026) — bỏ Brevo, thư hàng loạt đi qua Resend từ skypaths.vn
+- **Gỡ skill `sky-gui-mail-hang-loat-brevo`** khỏi plugin (còn 57 skill). Bản cũ lưu ở kho: `quan-tri-giai/plugin/Old Skill/`. Trong bảng đổi tên `bang-doi-ten-skill-v1.json`, tên này vẫn còn để tra lịch sử; skill thay thế là `sky-gui-mail-hang-loat-resend`.
+- **`sky-gui-mail-hang-loat-resend` lên bản 2.0**: kênh thư hàng loạt duy nhất. Chép quy trình 7 bước có cổng kiểm, cấp tinh xảo, nghiệm thu, làm sạch danh sách, mốc thực đo từ skill Brevo. Thêm: chọn chế độ theo hạn mức gói Resend (lưu tối đa 1.000 người nhận, 50.000 thư mỗi tháng), lọc sổ huỷ nhận thư và danh sách chặn trước mỗi lượt, dòng huỷ nhận thư bắt buộc, gửi làm quen tên miền mới theo lô tăng dần.
+- Mọi chỗ gọi skill Brevo đổi sang skill Resend: `sky-business-director`, `sky-sale-orches`, `sky-livescore-orches`, `sky-tao-du-an-giai` (khoi.json, câu lệnh mở luồng mẫu CPJP2026, sổ tay).
+- `sky-ket-thuc-chien-dich`: khoá và số liệu thư lấy từ Resend thay Brevo. `sky-kiem-ket-noi-may-moi`: bỏ dòng Brevo, thêm dòng kiểm khoá Resend. `sky-dong-goi-plugin`: bỏ Brevo khỏi danh sách đấu nối và danh sách bí mật.
+- **Địa chỉ hỗ trợ đổi từ `support@racejungle.com` sang `support@skypaths.vn`**: `sky-gui-mail-hang-loat-resend`, `sky-hop-thu-ho-tro` (mô tả, hộp đọc thư, chữ ký), `sky-xuat-vat`, script gửi thư xác nhận của `sky-tao-dang-ky-van-dong-vien`, chân trang khuôn landing page của `sky-dung-landing-page-giai`.
+- **Luật tab Chrome cho mọi tác vụ và mọi luồng** (anh chốt 05/12/2026): mở tab xong, dùng xong là đóng tab đó ngay; mỗi lúc chỉ giữ một tab do mình mở; gặp lỗi cũng đóng tab trước rồi mới báo; không đóng tab người dùng tự mở. Ghi ở `sky-luat-lam-viec` mục 3 (mọi skill đọc trước), và ở mọi khuôn tạo dự án và luồng của `sky-tao-du-an-giai`: hướng dẫn dự án, bối cảnh và luật, sổ tay, câu lệnh mở luồng, lời mở luồng do script `tao_lenh_trinh_duyet.py` sinh ra.
+- `sky-hop-thu-ho-tro` thêm việc ghi sổ huỷ nhận thư khi khách gửi thư tiêu đề `HUY NHAN THU`.
+- **Trước khi dùng bản này:** đặt khoá Resend vào `~/Documents/Sky's SEC/.resend_key`; kiểm hộp `support@skypaths.vn` có thật và tệp khoá Gmail của skill hộp thư hỗ trợ được cấp quyền trên hộp này; xuất danh sách, danh sách chặn và huỷ đăng ký từ Brevo về Google Drive trước khi đóng tài khoản Brevo; lịch quét nào còn gọi skill Brevo thì đổi sang skill Resend.
 
 ## Bản 1.0.1 (05/12/2026)
 - Thêm luật Key Visual bắt buộc cho mọi tài liệu phát hành: sky-luat-lam-viec mục 13 (một nguồn duy nhất là bộ Key Visual "CHUAN" nạp qua sky-design-1-kv, chưa có bộ thì dừng xin DESIGN, cổng kiểm năm mục trước khi phát hành). Race Director thêm điểm soát 5.11; Business Director thêm vào mục 8 Luật chung; sổ tay thêm vào Luật chung cho mọi khối.

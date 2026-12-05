@@ -31,7 +31,7 @@ Dùng nguyên quy trình của sky-timing-live-quan-tri (lấy dữ liệu, đă
 
 ## 4. Tin về đích
 1. Mẫu tin: chúc mừng, cự ly, giờ về đích tạm thời, hạng tạm thời, đường dẫn kết quả, lịch trao giải.
-2. Tạo bản nháp qua sky-gui-zns-oa hoặc sky-gui-mail-hang-loat-brevo; chủ giải duyệt mới gửi.
+2. Tạo bản nháp qua sky-gui-zns-oa hoặc sky-gui-mail-hang-loat-resend; chủ giải duyệt mới gửi.
 3. Không gửi cho người DNF, DSQ.
 
 ## 5. Sau giải

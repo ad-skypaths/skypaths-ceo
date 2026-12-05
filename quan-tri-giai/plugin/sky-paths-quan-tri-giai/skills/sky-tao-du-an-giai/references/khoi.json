@@ -65,7 +65,7 @@
  {
   "khoi": "LIVESCORE-ORCHES",
   "vai": "Kết quả trực tiếp — trang kết quả nội bộ và công khai, dữ liệu cho cảnh báo an toàn, tin nhắn về đích",
-  "skill": "sky-livescore-orches, sky-timing-live-quan-tri, sky-gui-zns-oa, sky-gui-mail-hang-loat-brevo",
+  "skill": "sky-livescore-orches, sky-timing-live-quan-tri, sky-gui-zns-oa, sky-gui-mail-hang-loat-resend",
   "muc_so_tay": "Kết quả trực tiếp (LIVESCORE-ORCHES)",
   "cho_lenh": "anh Đức hoặc Race Director"
  },
@@ -142,7 +142,7 @@
  {
   "khoi": "MARKETING-ORCHES",
   "vai": "Marketing — truyền thông trước giải để bán vé: kế hoạch theo mốc ngày đua, bài đăng, quảng cáo, thư và tin Zalo hàng loạt (chỉ tạo nháp, gửi khi duyệt), cộng đồng, KOL, báo chí, đóng chiến dịch; thuộc Business Director",
-  "skill": "rj-media-plan, rj-media-post, sky-thiet-ke-poster-mang-xa-hoi, rj-media-ads, sky-quang-cao-carousel-meta, rj-media-email, sky-gui-mail-hang-loat-brevo, sky-gui-zns-oa, sky-gui-qua-sinh-nhat, rj-media-community, rj-media-kol, rj-media-press, sky-ket-thuc-chien-dich",
+  "skill": "rj-media-plan, rj-media-post, sky-thiet-ke-poster-mang-xa-hoi, rj-media-ads, sky-quang-cao-carousel-meta, rj-media-email, sky-gui-mail-hang-loat-resend, sky-gui-zns-oa, sky-gui-qua-sinh-nhat, rj-media-community, rj-media-kol, rj-media-press, sky-ket-thuc-chien-dich",
   "muc_so_tay": "Marketing (MARKETING-ORCHES)",
   "cho_lenh": "anh Đức hoặc Business Director"
  },
@@ -170,7 +170,7 @@
  {
   "khoi": "SUPPORT-AGENT",
   "vai": "Hỗ trợ khách — hộp thư hỗ trợ, đổi cự ly, hoàn tiền, thư và tin Zalo hàng loạt (chỉ tạo nháp, gửi khi duyệt)",
-  "skill": "sky-hop-thu-ho-tro, sky-gui-mail-hang-loat-brevo, sky-gui-zns-oa",
+  "skill": "sky-hop-thu-ho-tro, sky-gui-mail-hang-loat-resend, sky-gui-zns-oa",
   "muc_so_tay": "Khách thuê tổ chức (ACCOUNT-ORCHES) và Hỗ trợ khách (SUPPORT)",
   "cho_lenh": "anh Đức hoặc Race Director"
  }

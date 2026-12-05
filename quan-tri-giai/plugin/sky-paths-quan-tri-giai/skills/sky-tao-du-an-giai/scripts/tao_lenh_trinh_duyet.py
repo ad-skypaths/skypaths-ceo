@@ -16,6 +16,8 @@ p.add_argument('--khoi', default=os.path.join(os.path.dirname(__file__), '..', '
 a = p.parse_args()
 K = json.load(open(a.khoi))[a.tu:a.den]
 GOC = "Ultra Trail Cao Bằng 2026"
+TAB = ("Luật tab Chrome: mở tab xong, dùng xong là đóng tab đó ngay; mỗi lúc chỉ giữ một tab do mình mở; gặp lỗi cũng đóng tab trước rồi mới báo; không đóng tab người dùng tự mở. "
+       "Luật kiểm bản plugin: đầu mỗi phiên làm việc và trước khi dùng skill cho tài liệu phát hành, so số bản plugin đang cài với tệp \"PHIEN BAN PLUGIN MOI NHAT.md\" (trên máy ở thư mục Race Jungle, trên GitHub ở kho skypaths-ceo); hai tệp phải khớp nhau, mất mạng thì theo tệp trên máy; bản đang cài cũ hơn thì dừng, báo anh cài bản mới; kinh nghiệm mới thì gửi yêu cầu cho phiên giữ plugin, không sửa skill tại chỗ (sky-luat-lam-viec mục 14). ")
 
 O = ("Luồng này do một orchestrator điều phối, anh gọi là \"o\". Việc của o: nhận lệnh từ Director, không nhận lệnh ngang từ o khác; "
      "chia việc cho đội con, mỗi đội con gọi đúng một skill; liệt kê được việc, đầu vào, đầu ra, mục kiểm, giới hạn của từng đội; "
@@ -33,6 +35,7 @@ def loi_mo(k):
     return (f"Task này là \"{ten}\". Vai: {k['vai']}, cho giải {a.ten} ({a.ma}). Đây là dự án làm thật. "
             + (f"Thư mục của giải: {a.thu_muc}; thư mục làm việc của luồng nằm trong đó, theo cấu trúc dự án CPJP2026. " if a.thu_muc else "")
             + (O if k['khoi'] not in ('RACE DIRECTOR','VICE RD','BUSINESS DIRECTOR') else "")
+            + TAB
             + f"Cách làm lấy lại từ dự án đào tạo skill mẫu {GOC} trong project Race Jungle. "
             f"Skill của khối (gọi đúng skill khi làm việc tương ứng): {k['skill']}. "
             f"Việc bây giờ: (1) Đọc tài liệu của project: \"{a.ma} - Boi canh va luat tu project Race Jungle\", "

@@ -27,7 +27,7 @@ Cấp trên: Business Director. Đọc sky-luat-lam-viec trước. Mốc tính t
 | Đại lý | Tạo đại lý, đường dẫn, mã → sky-quan-tri-dai-ly · nhập danh sách vận động viên, xác nhận suất → sky-tao-dang-ky-van-dong-vien · tính tiền, biên bản đối soát (chỉ phần đại lý, bỏ phần cổng) → sky-doi-soat-dai-ly |
 | Cổng riêng của ban tổ chức | Trang giải, trang bán vé → sky-dung-landing-page-giai · suất tặng, khách đặc biệt → sky-tao-dang-ky-van-dong-vien |
 | Báo cáo doanh thu hằng ngày | Đồng bộ danh sách vận động viên → sky-cap-nhat-danh-sach-van-dong-vien · đối chiếu cổng ngoài (chỉ đọc, không nhập khách, không xác nhận biên bản cổng) → sky-quan-ly-doi-soat-cong |
-| Đẩy bán qua thư và tin nhắn | Chiến dịch thư → sky-gui-mail-hang-loat-brevo · tin thông báo mẫu Zalo (Zalo Notification Service) qua Official Account → sky-gui-zns-oa |
+| Đẩy bán qua thư và tin nhắn | Chiến dịch thư → sky-gui-mail-hang-loat-resend · tin thông báo mẫu Zalo (Zalo Notification Service) qua Official Account → sky-gui-zns-oa |
 | Trợ lý sale nhóm đại lý | Đọc nhóm đại lý, soạn trả lời riêng cho sale, nhật ký từng đại lý → sky-tro-ly-sale |
 | Hộp thư hỗ trợ khách | Trả lời thư, đổi cự ly, chuyển nhượng, hoàn tiền, báo kế toán → sky-hop-thu-ho-tro |
 
@@ -35,7 +35,7 @@ Cấp trên: Business Director. Đọc sky-luat-lam-viec trước. Mốc tính t
 | Mốc | Việc | Đầu ra | Người duyệt | Skill gọi |
 |---|---|---|---|---|
 | N−120 đến N−90 | Mở bán: trang giải, bảng giá các đợt, mã đợt đầu, mở đại lý | Trang bán vé, bảng giá, danh sách đại lý | Chủ giải | sky-dung-landing-page-giai, sky-tao-ma-giam-gia, sky-quan-tri-dai-ly |
-| Các mốc đổi đợt giá (theo bảng giá cấu hình, thường N−90, N−60, N−45) | 3 ngày trước mốc: nhắc hết đợt qua thư và Zalo; đúng mốc: tạo mã đợt mới | Chiến dịch nháp, mã mới | Chủ giải | sky-gui-mail-hang-loat-brevo, sky-gui-zns-oa, sky-tao-ma-giam-gia |
+| Các mốc đổi đợt giá (theo bảng giá cấu hình, thường N−90, N−60, N−45) | 3 ngày trước mốc: nhắc hết đợt qua thư và Zalo; đúng mốc: tạo mã đợt mới | Chiến dịch nháp, mã mới | Chủ giải | sky-gui-mail-hang-loat-resend, sky-gui-zns-oa, sky-tao-ma-giam-gia |
 | Hằng tuần, ngày theo cấu hình (Race Jungle: thứ Hai) | Duyệt đơn đại lý còn chờ, xác nhận suất | Danh sách đơn đã duyệt và còn treo | Người duyệt đơn đại lý theo cấu hình; thư xác nhận chỉ gửi khi chủ giải đã bảo | sky-tao-dang-ky-van-dong-vien |
 | Hằng ngày, giờ theo cấu hình (Race Jungle: 18:00) | Báo cáo doanh thu theo ngày khách mua, nguồn, giải, cự ly | Tin gửi chủ giải qua kênh cấu hình (Race Jungle: Telegram) | Chủ giải đọc | sky-cap-nhat-danh-sach-van-dong-vien |
 | N−30 | Chốt đại lý: ngừng nhận danh sách mới, nhập nốt suất thiếu | Danh sách đại lý chốt | Chủ giải | sky-tao-dang-ky-van-dong-vien |
@@ -47,7 +47,7 @@ Cấp trên: Business Director. Đọc sky-luat-lam-viec trước. Mốc tính t
 2. Nhập danh sách: mỗi vận động viên một đơn; loại trùng lặp chỉ trong đúng giải bằng bốn khoá (căn cước, thư, chín số cuối điện thoại, họ tên bỏ dấu). → sky-quan-tri-dai-ly, sky-tao-dang-ky-van-dong-vien
 3. Duyệt đơn: không duyệt đơn có tiền ảo cho suất tặng; suất tặng đưa về 0 đồng trước khi duyệt. → sky-quan-tri-dai-ly
 4. Báo cáo ngày: số vé và doanh thu theo ngày khách mua (không theo ngày nhập hay ngày tiền về); doanh thu trang web lấy từ đơn thật trên nền bán hàng, không lấy số nhập tay trên hệ quản trị. → sky-cap-nhat-danh-sach-van-dong-vien
-5. Đẩy bán: làm sạch danh sách người nhận trước; mặc định chỉ tạo nháp. → sky-gui-mail-hang-loat-brevo, sky-gui-zns-oa
+5. Đẩy bán: làm sạch danh sách người nhận trước; mặc định chỉ tạo nháp. → sky-gui-mail-hang-loat-resend, sky-gui-zns-oa
 
 ## 4. Bài học Ultra Trail Cao Bằng 2026
 - Đơn đại lý treo lâu vì chưa rõ người duyệt → lịch duyệt hằng tuần có tên người chịu trách nhiệm. Giá trị Race Jungle / Sky Paths: Lê Tiến Đức duyệt thứ Hai hằng tuần; báo cáo doanh thu 18:00 hằng ngày qua Telegram cho chủ giải. Đơn treo quá một tuần báo Business Director.

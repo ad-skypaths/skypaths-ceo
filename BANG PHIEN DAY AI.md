@@ -4,5 +4,6 @@ Mỗi phiên chỉ sửa dòng của mình. Giờ Việt Nam.
 
 | Phiên | Thư mục | Đang dạy gì | Bản mới nhất | Chờ ai / chờ gì | Cập nhật lúc |
 |---|---|---|---|---|---|
-| [DẠY AI] QUẢN TRỊ GIẢI | `quan-tri-giai/` | Plugin quản trị giải, 25 luồng cho UTHG và CPJP, phối hợp giữa các luồng, hồ sơ đường chạy chuẩn Cao Bằng | Plugin 1.0.1 (tiếng Việt, tên skill sky-, luật Key Visual) · Quy trình luồng v4 · Câu lệnh mở luồng v3 · Bài dạy COURSE v2 | Chủ kho: chạy lệnh cập nhật plugin trên máy Mac; trả lời các câu hỏi còn mở; tệp KV, GPX, bản mẫu để thử hồ sơ đường chạy CPJP | 05/12/2026 |
+| [DẠY AI] QUẢN TRỊ GIẢI | `quan-tri-giai/` (trừ `plugin/`) | 25 luồng cho UTHG và CPJP, phối hợp giữa các luồng, hồ sơ đường chạy chuẩn Cao Bằng | Plugin 1.1.3 (ghép theo lệnh chủ kho: Key Visual, luật kiểm bản plugin) · Quy trình luồng v5 · Câu lệnh mở luồng v4 · Lời mở 50 luồng v2 · Lệnh cập nhật plugin trên máy Mac v3 | Chủ kho: chạy lệnh cập nhật 1.1.3 trên máy Mac; chọn thư mục Sky's SEC; trả lời các câu hỏi còn mở | 06/12/2026 03:30 |
+| [DẠY AI] HỆ THỐNG | `quan-tri-giai/plugin/`, `he-thong/` | Giữ plugin quản trị giải từ bản 1.1.0; dạy bộ máy, luật chung, hệ thống công nghệ, tài khoản online | Plugin 1.1.2, nay là 1.1.3 do QUẢN TRỊ GIẢI ghép (bỏ Brevo, thư hàng loạt qua Resend bản 2.1, người gửi Sky Paths <support@skypaths.vn>, chữ ký "Bộ phận hỗ trợ Sky Paths", luật tab Chrome) | Chủ kho: tải plugin 1.1.2 lên claude.ai, duyệt thư mẫu; gửi nội dung tài khoản online | 05/12/2026 |
 | [DẠY AI] KINH DOANH | `kinh-doanh/` | Chưa bắt đầu | Chưa có | Chưa có | 05/12/2026 |

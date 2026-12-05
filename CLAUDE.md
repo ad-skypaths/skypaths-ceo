@@ -6,7 +6,9 @@ Kho này là nơi lưu lâu dài cho các phiên Claude Code có tên bắt đ�
 
 | Thư mục | Phiên giữ quyền ghi | Nội dung |
 |---|---|---|
-| `quan-tri-giai/` | [DẠY AI] QUẢN TRỊ GIẢI | Plugin sky-paths-quan-tri-giai, quy trình luồng, câu lệnh mở luồng, bài dạy, lệnh Race Director |
+| `quan-tri-giai/plugin/` | [DẠY AI] HỆ THỐNG (chủ kho giao ngày 05/12/2026, từ bản 1.1.0) | Plugin sky-paths-quan-tri-giai: mã nguồn, tệp đóng gói, Old Plugin, Old Skill |
+| `quan-tri-giai/` (trừ `plugin/`) | [DẠY AI] QUẢN TRỊ GIẢI | Quy trình luồng, câu lệnh mở luồng, lời mở luồng, bài dạy, lệnh Race Director |
+| `he-thong/` | [DẠY AI] HỆ THỐNG | Bộ máy và luật chung, hệ thống công nghệ, các tài khoản online (chỉ tên và việc dùng, không mật khẩu) |
 | `kinh-doanh/` | [DẠY AI] KINH DOANH | Việc của Business Director và 6 khối kinh doanh |
 | `chung/` | Chưa giao cho phiên nào, hỏi chủ kho trước khi ghi | Tài liệu dùng chung cho mọi nghiệp vụ |
 
@@ -49,3 +51,4 @@ Khi có phiên [DẠY AI] mới: tạo thư mục mới theo tên nghiệp vụ 
 - Không động vào phần không liên quan. Đánh giá tác động lên phiên khác trước khi sửa.
 - Thay đổi ảnh hưởng tệp khác thì cập nhật luôn các tệp đó.
 - Trình bày kết quả thành danh sách.
+- **Tab Chrome: mở tab xong, dùng xong là đóng tab đó ngay** (chủ kho chốt 05/12/2026). Không để tab chờ việc sau. Mỗi lúc chỉ giữ một tab do mình mở. Gặp lỗi cũng đóng tab trước rồi mới báo. Không đóng tab người dùng tự mở. Luật đầy đủ: skill `sky-luat-lam-viec` mục 3.

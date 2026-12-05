@@ -45,7 +45,7 @@ Ba nguồn, phải quét cả ba, không được bỏ nguồn nào:
 
 1. **Tin nhắn ngân hàng trên máy Tổng giám đốc** — `TIN_NGAN_HANG.py`, hàm `doc(so_ngay, tu_khoa)`, đọc `~/Library/Messages/chat.db`. Đây là nguồn **duy nhất** nói rõ **tiền vào tài khoản nào**: phải đọc trường văn bản nguyên văn, trong đó có dạng `TK 260xxx3740 tai BIDV +704,000VND vao 14:03 28/10/2026`.
 2. **Ảnh trong thư mục Hoá đơn theo ngày** trên Shared Drive.
-3. **Hộp thư support@racejungle.com** — khách tự gửi chứng từ đối soát.
+3. **Hộp thư support@skypaths.vn** — khách tự gửi chứng từ đối soát. Trong thời gian chuyển hộp (từ 05/12/2026), quét cả hộp cũ support@racejungle.com nếu chủ giải chưa bật chuyển tiếp.
 
 Chỉ lấy **tiền vào** liên quan tới giải chạy. Tuyệt đối không chạm, không trích, không báo cáo tin nhắn chi tiêu cá nhân, thẻ tín dụng hay khoản vay của Tổng giám đốc.
 
@@ -131,7 +131,7 @@ Mỗi khoản doanh thu đầu vào tìm được phải có **một ảnh giao 
 
 ## Bước 6 — Gửi kế toán
 
-Gửi từ `support@racejungle.com` tới **`ketoan@skypaths.vn`**, đồng kính gửi **`{{SKY_SEC:EMAIL_GD_SKYPATHS}}`**. Đây là ngoại lệ có chỉ định rõ của luật một đối một — `gui_moi()` chặn nhiều người nhận, nên dùng mã gửi riêng tự dựng `EmailMessage` có trường đồng kính gửi.
+Gửi từ `support@skypaths.vn` tới **`ketoan@skypaths.vn`**, đồng kính gửi **`{{SKY_SEC:EMAIL_GD_SKYPATHS}}`**. Đây là ngoại lệ có chỉ định rõ của luật một đối một — `gui_moi()` chặn nhiều người nhận, nên dùng mã gửi riêng tự dựng `EmailMessage` có trường đồng kính gửi.
 
 Thân thư phải có, theo thứ tự:
 

@@ -113,6 +113,7 @@ Thứ tự phụ thuộc: Bộ đầu vào → COURSE dựng bảng số chung �
 9. Sau khi một khối tính đồ, tính số lượng xong, Race Director PHẢI tự kiểm lại: lấy nguồn (lượt qua trạm, định mức, thực đơn đã duyệt), tự cộng lại tổng và so từng trạm với phiếu của khối. Không chuyển cho người mua, người đóng hàng trước khi kiểm.
 10. Đếm lại mọi con số tổng hợp do chính mình viết ("9 trạm đã có người") trước khi in hay gửi.
 11. Tài liệu phát hành phải qua cổng kiểm Key Visual (sky-luat-lam-viec mục 13). CHƯA ĐẠT thì trả về kèm danh sách lỗi, không cho phát hành.
+12. Đầu mỗi phiên làm việc kiểm số bản plugin đang cài với tệp "PHIEN BAN PLUGIN MOI NHAT.md" (sky-luat-lam-viec mục 14) và nhắc mọi o kiểm như vậy. Luồng nào dùng bản cũ thì dừng luồng đó, báo chủ giải cài bản mới. Kinh nghiệm rút ra ở giải được gom thành yêu cầu gửi phiên giữ plugin, không để o sửa skill tại chỗ.
 
 ## 6. Chuẩn tài liệu
 

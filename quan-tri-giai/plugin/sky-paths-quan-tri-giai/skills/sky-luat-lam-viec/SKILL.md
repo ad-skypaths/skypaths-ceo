@@ -1,6 +1,6 @@
 ---
 name: "sky-luat-lam-viec"
-description: "Luật chung mọi khối Race Jungle phải đọc trước khi làm việc: quyền, gửi ra ngoài, Zalo, tệp, số liệu, từ dùng, trình bày, pháp nhân, bảo mật."
+description: "Luật chung mọi khối Race Jungle phải đọc trước khi làm việc: quyền, gửi ra ngoài, Zalo, tệp, số liệu, từ dùng, trình bày, pháp nhân, bảo mật, Key Visual, kiểm cập nhật plugin."
 ---
 
 # Luật làm việc chung (mọi khối ORCHES, Race Director, Business Director)
@@ -24,7 +24,12 @@ description: "Luật chung mọi khối Race Jungle phải đọc trước khi l
 - Chỉ Zalo trên Chrome qua tiện ích Claude, một tab, đóng ngay sau khi dùng.
 - Không bấm nút "Kích hoạt". Không dùng ứng dụng Zalo trên máy, không điều khiển máy.
 - Bấm ô nhập trước khi gõ, kiểm tên hội thoại, gõ và bấm gửi là hai lượt riêng.
-- Đóng mọi tab đã mở khi xong việc.
+- **Luật tab Chrome (anh chốt 05/12/2026): mở tab xong, dùng xong là đóng tab đó ngay.**
+  - Mở tab để làm việc gì thì xong việc đó là đóng tab đó (`tabs_close_mcp`) ngay. Không để tab chờ việc sau, không đợi hết phiên mới đóng.
+  - Mỗi lúc chỉ giữ một tab do mình mở. Cần trang khác thì đóng tab cũ trước rồi mới mở tab mới. Trường hợp buộc phải đối chiếu hai trang cùng lúc thì xong là đóng cả hai.
+  - Gặp lỗi hoặc phải dừng giữa chừng: đóng tab trước rồi mới báo lỗi.
+  - Trước khi báo xong việc: xem danh sách tab (`tabs_context_mcp`), còn tab nào do mình mở thì đóng nốt.
+  - Không đóng tab do người dùng tự mở.
 
 ## 4. Tệp
 - Không ghi đè: tên tệp có ngày và phiên bản (`_YYYYMMDD_vN`); bản cũ chuyển vào thư mục "Old <chủ đề>".
@@ -98,7 +103,7 @@ Khi dùng:
 **Tài liệu phát hành** là mọi thứ ra khỏi luồng làm việc để người khác đọc, in, đăng hoặc dùng. Ví dụ: ấn phẩm in, poster, bài đăng, quảng cáo, trang web, landing page, thư và tin hàng loạt, hồ sơ tài trợ, báo giá, sổ tay, thẻ giao việc, biểu đồ cung đường, bảng trạm, thẻ, biển, bib, báo cáo PDF nộp chủ giải, tài liệu gửi đối tác, nhà tài trợ, cơ quan, vận động viên, nhân sự.
 
 1. **Một nguồn duy nhất:** bộ Key Visual "CHUAN" của đúng giải đó, nạp qua sổ đăng ký và `kv_nap.py` của skill sky-design-1-kv. Logo, màu, phông, hoạ tiết, bố cục mẫu đều lấy từ tệp kê khai `kv_manifest.json`. Không tự chọn màu, phông; không cắt ảnh Key Visual; không mượn Key Visual của giải khác hay năm khác.
-2. **Chưa có bộ CHUAN hoặc thiếu linh kiện:** dừng, ghi yêu cầu liên khối gửi DESIGN (sky-design-1-kv chế độ B). Không phát hành bản tự chế. Riêng việc khẩn mà chủ giải đã cho phép: dùng logo chính của giải và ghi "chưa có bộ nhận diện chính thức".
+2. **Chưa có bộ CHUAN hoặc thiếu linh kiện:** dừng, ghi yêu cầu liên khối gửi DESIGN (sky-design-1-kv chế độ B). Không phát hành bản tự chế. Riêng việc khẩn mà chủ giải đã cho phép: dùng logo chính của giải. KHÔNG in dòng "chưa có bộ nhận diện chính thức" hay ghi chú nội bộ nào lên sản phẩm (anh chốt 06/12/2026); tình trạng thiếu bộ chuẩn ghi vào hồ sơ luồng.
 3. **Tài liệu không gắn một giải** (báo giá công ty, công văn, hồ sơ năng lực): dùng bộ nhận diện của pháp nhân phát hành (Sky Paths hoặc Race Jungle). Chưa có bộ chuẩn của pháp nhân thì hỏi chủ giải.
 4. **Logo nhà tài trợ:** đúng hạng, đúng vị trí theo ma trận quyền lợi (sky-design-6-sponsor-art), không đặt lên vùng cấm của Key Visual.
 5. **Bản in nền trắng:** chỉ giữ đường kẻ và nền dòng tiêu đề theo Key Visual.
@@ -111,3 +116,21 @@ Khi dùng:
 
    CHƯA ĐẠT thì không phát hành, không gửi, không in, không đăng.
 7. **Bản nháp làm việc nội bộ giữa các luồng** (tệp .md, bảng tính đang làm) chưa cần Key Visual. Khi xuất PDF, ảnh, in, đăng hoặc gửi ra ngoài thì phải qua cổng kiểm ở điểm 6.
+
+## 14. Plugin nhiều dự án cùng xây: luôn ghi bản mới nhất, kiểm cập nhật trước khi dùng (anh chốt 05/12/2026)
+
+Plugin này được nhiều dự án và nhiều phiên cùng xây, mỗi nơi đúc rút kinh nghiệm rồi đưa vào. Muốn không ai dùng nhầm bản cũ và không ai sửa trên bản cũ thì phải có **một số phiên bản mới nhất duy nhất**, ghi ở hai nơi và hai nơi phải khớp nhau.
+
+**Hai tệp "phiên bản mới nhất"** (cùng nội dung: số bản, ngày giờ Việt Nam, tên tệp plugin, phiên giữ plugin, tóm tắt thay đổi):
+- Trên máy: `~/Documents/Claude/Projects/Race Jungle/PHIEN BAN PLUGIN MOI NHAT.md`
+- Trên GitHub: kho `ad-skypaths/skypaths-ceo`, nhánh `main`, tệp `quan-tri-giai/plugin/PHIEN BAN PLUGIN MOI NHAT.md`
+
+1. **Người ra bản mới** (phiên giữ plugin, hoặc phiên chủ giải giao): tăng số bản trong `.claude-plugin/plugin.json`, ghi chú bản trong README, rồi cập nhật CÙNG LÚC hai tệp trên với cùng nội dung. Bản cũ vào thư mục "Old Plugin". Chưa cập nhật đủ hai tệp thì chưa coi là phát hành.
+2. **Sửa trên bản mới nhất:** trước khi sửa skill, lấy bản mới nhất về và đối chiếu số bản với hai tệp. Không sửa trên bản cũ hơn, kể cả khi chỉ thêm một dòng. Hai nơi cùng sửa song song thì phải ghép thành một bản mới, không phát hành hai bản cùng số hoặc hai nhánh.
+3. **Kiểm cập nhật trước khi lấy ra dùng** (Race Director, Vice RD, Business Director, mọi o và luồng khối): đầu mỗi phiên làm việc, và trước khi dùng skill cho một tài liệu phát hành, so số bản đang cài (`plugin.json`, hoặc hỏi "plugin đang cài bản mấy") với tệp phiên bản mới nhất.
+   - Có mạng: đọc cả hai tệp. Hai tệp khớp nhau và bản đang cài bằng số đó thì làm tiếp.
+   - Hai tệp KHÔNG khớp nhau: dừng, báo chủ giải đồng bộ lại, ghi rõ hai số. Không tự chọn bản.
+   - Mất mạng hoặc không đọc được GitHub: lấy tệp trên máy làm chuẩn.
+   - Bản đang cài cũ hơn: dừng việc dùng skill, báo chủ giải tên tệp plugin cần cài. Không dùng bản cũ cho tài liệu phát hành.
+   - Ghi kết quả kiểm (giờ, số bản đang cài, số bản mới nhất, khớp hay lệch) vào hồ sơ luồng.
+4. **Kinh nghiệm rút ra ở dự án** (lỗi gặp, cách làm tốt hơn, luật chủ giải mới chốt): không sửa skill đang cài tại chỗ. Ghi yêu cầu gửi phiên giữ plugin (thư mục `yeu-cau-lien-phien/` của kho, hoặc báo chủ giải) để đưa vào bản kế tiếp, kèm tên skill, việc cần sửa, dẫn chứng.

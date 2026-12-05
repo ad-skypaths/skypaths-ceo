@@ -19,7 +19,7 @@ description: "Đóng gói skill, agent, lịch quét của Race Jungle thành pl
 | 1 | Chốt phạm vi | Chủ giải duyệt danh sách khối |
 | 2 | Kiểm kê skill, agent, script, khuôn, lịch quét từng khối; mở thư mục `_Nop skill cho RD`, `_Nop skill cho BD` | Mỗi khối có mục "quản agent và skill nào"; chỗ bản máy khác bản Claude làm cuối thì hỏi |
 | 3 | Tách cấu hình: tên, số, đường dẫn, mã nhóm Zalo và Telegram, địa chỉ thư, tên miền vào `cau_hinh_giai.mau.json` để trống | Tìm "Race Jungle", "Sky Paths", "/Users/", số điện thoại: 0 chỗ ngoài tệp cấu hình |
-| 4 | Gỡ bí mật: secret.local.json, .brevo_key, phiên Telegram, tệp bảo mật, căn cước, tài khoản ngân hàng, hộ chiếu, danh sách khách, đường dẫn bản đồ nội bộ | Agent riêng quét, báo 0 chỗ lộ |
+| 4 | Gỡ bí mật: secret.local.json, .resend_key, phiên Telegram, tệp bảo mật, căn cước, tài khoản ngân hàng, hộ chiếu, danh sách khách, đường dẫn bản đồ nội bộ | Agent riêng quét, báo 0 chỗ lộ |
 | 5 | Đưa luật chung vào `sky-luat-lam-viec`, mọi skill dẫn tới nó | Không còn hai luật ngược nhau |
 | 6 | Khuôn "Bộ đầu vào" giải trống + script kiểm bộ đầu vào | Chạy trên bộ trống báo đúng các ô thiếu |
 | 7 | Đóng gói: `.claude-plugin/plugin.json`, `skills/`, `agents/`; số phiên bản; lịch quét mặc định TẮT; tên tệp có ngày và phiên bản | Kiểm cấu trúc đạt; phần đầu mỗi agent là YAML hợp lệ (mô tả nhiều dòng dùng `description: |`) |
@@ -28,11 +28,14 @@ description: "Đóng gói skill, agent, lịch quét của Race Jungle thành pl
 | 10 | Bàn giao: tệp plugin, hướng dẫn cài, danh sách đấu nối, bộ tài liệu; bản cũ vào "Old Plugin" | Người nhận xác nhận chạy được |
 
 ## Đấu nối người nhận tự bật
-Hệ quản trị giải, Haravan, Resend, Brevo, Zalo Official Account, Zalo trên Chrome, Telegram (script rj-telegram + Python trên máy), Facebook Messenger, Meta quảng cáo, Google Drive/Docs/Sheets, Gmail, Google My Maps, đơn vị tính giờ, Claude in Chrome, máy tính qua ứng dụng Claude, Artifact và Docs, lịch tác vụ hẹn giờ, tên miền web.
+Hệ quản trị giải, Haravan, Resend, Zalo Official Account, Zalo trên Chrome, Telegram (script rj-telegram + Python trên máy), Facebook Messenger, Meta quảng cáo, Google Drive/Docs/Sheets, Gmail, Google My Maps, đơn vị tính giờ, Claude in Chrome, máy tính qua ứng dụng Claude, Artifact và Docs, lịch tác vụ hẹn giờ, tên miền web.
 
 ## Đóng gói
 - Tạo zip ở `/tmp/` rồi chép ra thư mục giao; tên `<ten-plugin>_<YYYYMMDD>_v<x.y.z>.plugin`.
 - Không ghi đè bản cũ.
+- Trước khi sửa: lấy bản mới nhất về, đối chiếu số bản với tệp "PHIEN BAN PLUGIN MOI NHAT.md". Không sửa trên bản cũ; hai nơi sửa song song thì ghép thành một bản (sky-luat-lam-viec mục 14).
+- Sau khi đóng gói: cập nhật CÙNG LÚC hai tệp "PHIEN BAN PLUGIN MOI NHAT.md", cùng nội dung (số bản, ngày giờ Việt Nam, tên tệp plugin, phiên giữ plugin, tóm tắt thay đổi): trên máy `~/Documents/Claude/Projects/Race Jungle/`, trên GitHub `ad-skypaths/skypaths-ceo` nhánh `main` thư mục `quan-tri-giai/plugin/`. Chưa đủ hai tệp thì chưa coi là phát hành.
 
 ## Lỗi đã gặp
+- 05/12/2026: hai phiên sửa song song từ bản 1.0.0, ra hai nhánh 1.0.1 (luật Key Visual) và 1.1.0–1.1.2 (bỏ Brevo); bản 1.1.2 thiếu luật Key Visual. Một phiên khác dựng "0.4.3" từ bản 0.4.2 tên rj- trên máy, trùng số với bản đã có. Đã ghép thành 1.1.3 và thêm luật mục 14.
 - 23/11/2026: phần đầu agent không phải YAML hợp lệ ở dòng 3 → dùng khối nhiều dòng, kiểm bằng yaml.safe_load trước khi đóng gói.
