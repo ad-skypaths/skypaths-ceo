@@ -1,6 +1,9 @@
-# sky-paths-quan-tri-giai (bản 1.1.0, 05/12/2026)
+# sky-paths-quan-tri-giai (bản 1.1.1, 05/12/2026)
 
 Từ bản 1.1.0, plugin do phiên **[DẠY AI] HỆ THỐNG** giữ và sửa (chủ kho giao ngày 05/12/2026).
+
+## Bản 1.1.1 (05/12/2026) — tên người gửi thư là Sky Paths
+- Mọi thư gửi qua Resend dùng tên người gửi `Sky Paths <support@skypaths.vn>` (anh chốt 05/12/2026): `sky-gui-mail-hang-loat-resend` lên bản 2.1, thư xác nhận đăng ký của `sky-tao-dang-ky-van-dong-vien`.
 
 ## Bản 1.1.0 (05/12/2026) — bỏ Brevo, thư hàng loạt đi qua Resend từ skypaths.vn
 - **Gỡ skill `sky-gui-mail-hang-loat-brevo`** khỏi plugin (còn 57 skill). Bản cũ lưu ở kho: `quan-tri-giai/plugin/Old Skill/`. Trong bảng đổi tên `bang-doi-ten-skill-v1.json`, tên này vẫn còn để tra lịch sử; skill thay thế là `sky-gui-mail-hang-loat-resend`.

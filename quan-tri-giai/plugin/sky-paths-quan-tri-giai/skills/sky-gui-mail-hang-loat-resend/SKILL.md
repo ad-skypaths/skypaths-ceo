@@ -3,7 +3,7 @@ name: sky-gui-mail-hang-loat-resend
 description: "Kênh thư hàng loạt DUY NHẤT của công ty, gửi qua Resend từ tên miền skypaths.vn: bản tin, marketing, nhắc hạn khuyến mại, chăm sóc khách, thư sinh nhật, tin về đích. Hai chế độ: chiến dịch (một nội dung cho cả danh sách) và cá nhân hoá (mỗi người một nội dung). Quy trình 7 bước có cổng kiểm. GỬI = KHÔNG LẤY LẠI ĐƯỢC, mặc định chỉ chạy thử. Nội dung do người giao việc cung cấp, không tự viết."
 ---
 
-# sky-gui-mail-hang-loat-resend — phiên bản 2.0
+# sky-gui-mail-hang-loat-resend — phiên bản 2.1
 
 ---
 
@@ -23,7 +23,7 @@ Từ 05/12/2026 công ty **bỏ hẳn Brevo**. Mọi thư hàng loạt đi qua s
 | 1 | `CHE_DO` | `CHIEN_DICH` \| `CA_NHAN_HOA` — chọn theo mục 2.1 |
 | 2 | `TIEU_DE` — nguyên văn, không tự sửa | `Mức giá Priority cho Ultra Cao Bằng và Cúc Phương` |
 | 3 | `NOI_DUNG` — thân thư do người giao việc cung cấp | đoạn chữ hoặc tệp HTML |
-| 4 | `NGUOI_GUI` — chọn theo mục 5.2 | `Race Jungle <support@skypaths.vn>` |
+| 4 | `NGUOI_GUI` — chọn theo mục 5.2 | `Sky Paths <support@skypaths.vn>` |
 | 5 | `DANH_SACH` — đường dẫn tuyệt đối tới tệp CSV, hoặc mã danh sách (segment) đã có trên Resend | `…/Danh sach/KM29_lam_sach_v2.csv` |
 | 6 | `GIO_GUI` — giờ Việt Nam, hoặc `NGAY` | `09/09/2026 07:35` |
 | 7 | `MAIL_THU` — hộp thư của người duyệt | `{{SKY_SEC:EMAIL_CHROME_TGD}}` |
@@ -93,7 +93,7 @@ Script: `~/Documents/Claude/Projects/Race Jungle/RJ App/RJ AI Skill/send-mass-ma
 Tệp `msgs.json`:
 ```json
 {
-  "from": "Race Jungle <support@skypaths.vn>",
+  "from": "Sky Paths <support@skypaths.vn>",
   "campaign": "rj-km29-20260909",
   "idempotency_prefix": "rj-km29-20260909",
   "messages": [ {"email":"a@x.com","subject":"...","html":"<...>","text":"..."} ]
@@ -227,7 +227,7 @@ Tên miền đã xác minh trên Resend: **skypaths.vn** (gửi được, chưa 
 | `support@skypaths.vn` | địa chỉ mặc định: chăm sóc, nhắc hạn, hỏi đáp, giữ chân, sinh nhật, bản tin |
 | Địa chỉ khác đuôi `@skypaths.vn` (ví dụ `product@`, `care@`, `ceo@`) | **chưa chốt.** Chỉ dùng khi chủ giải chỉ định đích danh |
 
-Tên hiển thị người gửi theo nhãn của giải, ví dụ `Race Jungle <support@skypaths.vn>` hoặc `Sky Paths <support@skypaths.vn>`; hỏi nếu không rõ.
+**Tên hiển thị người gửi: luôn là `Sky Paths`** (anh chốt 05/12/2026), viết đầy đủ `Sky Paths <support@skypaths.vn>`, cho mọi giải và mọi loại thư gửi qua Resend. Không dùng `Race Jungle` hay `SkyPaths` (viết liền) làm tên người gửi.
 
 ---
 
@@ -315,5 +315,6 @@ Mốc để so: trả về cứng **dưới 0,5%**, báo thư rác **dưới 0,1
 
 ## 10. NHẬT KÝ PHIÊN BẢN
 
+- **v2.1 — 05/12/2026.** Tên người gửi chốt là `Sky Paths <support@skypaths.vn>` cho mọi thư qua Resend.
 - **v2.0 — 05/12/2026.** Thành kênh thư hàng loạt duy nhất (bỏ Brevo). Chép quy trình 7 bước, cổng kiểm, cấp tinh xảo, nghiệm thu, làm sạch danh sách và mốc thực đo từ skill Brevo v1.0. Thêm: chọn chế độ theo hạn mức gói Resend (1.000 người nhận lưu, 50.000 thư mỗi tháng), lọc sổ huỷ nhận và danh sách chặn, dòng huỷ nhận bắt buộc, gửi làm quen tên miền mới, địa chỉ gửi đổi sang `support@skypaths.vn`.
 - v1.1 — 28/07/2026. Tách từ skill thư sinh nhật; chỉ có công cụ gửi lô.
