@@ -1,0 +1,11 @@
+{
+  "_note": "Chỉ tiêu KPI số lượng đăng ký theo cự ly từng giải + ngày tổ chức (nguồn: bảng KPI của Hoà). Distance key khớp norm_dist: 10KM/25KM/42KM/70KM/75KM/100KM/160KM. Key bắt đầu bằng _ KHÔNG phải mã giải. Cập nhật khi có giải/KPI mới.",
+  "_race_day": {
+    "UTCB2026": "27–29/11/2026",
+    "CPJP2026": "26–27/12/2026",
+    "FSP2026": "27–29/11/2026"
+  },
+  "FSP2026": {"25KM": 120},
+  "UTCB2026": {"10KM": 380, "25KM": 650, "42KM": 350, "70KM": 250, "100KM": 220, "160KM": 150},
+  "CPJP2026": {"10KM": 400, "25KM": 730, "42KM": 500, "75KM": 350, "100KM": 220}
+}
