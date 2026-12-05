@@ -443,7 +443,7 @@ Sau giải có năm dòng việc chạy song song trong 30 ngày; việc cùng c
 - Trong nhóm có nhà tài trợ: không tự trả lời, chuyển qua người phụ trách tài trợ.
 - Tin cho chủ nhà trạm không ghi giờ xe tải.
 - Không tự sửa dữ liệu trên hệ thống tính giờ; không tự quyết không xuất phát, dừng hay loại vận động viên.
-- Xong việc đóng tab trình duyệt đã mở.
+- Luật tab Chrome: mở tab xong, dùng xong là đóng tab đó ngay; mỗi lúc chỉ giữ một tab do mình mở; gặp lỗi cũng đóng tab trước rồi mới báo; không đóng tab người dùng tự mở.
 
 ## Toàn bộ đấu nối của plugin
 

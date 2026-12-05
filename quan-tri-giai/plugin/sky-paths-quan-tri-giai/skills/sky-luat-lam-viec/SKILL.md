@@ -24,7 +24,12 @@ description: "Luật chung mọi khối Race Jungle phải đọc trước khi l
 - Chỉ Zalo trên Chrome qua tiện ích Claude, một tab, đóng ngay sau khi dùng.
 - Không bấm nút "Kích hoạt". Không dùng ứng dụng Zalo trên máy, không điều khiển máy.
 - Bấm ô nhập trước khi gõ, kiểm tên hội thoại, gõ và bấm gửi là hai lượt riêng.
-- Đóng mọi tab đã mở khi xong việc.
+- **Luật tab Chrome (anh chốt 05/12/2026): mở tab xong, dùng xong là đóng tab đó ngay.**
+  - Mở tab để làm việc gì thì xong việc đó là đóng tab đó (`tabs_close_mcp`) ngay. Không để tab chờ việc sau, không đợi hết phiên mới đóng.
+  - Mỗi lúc chỉ giữ một tab do mình mở. Cần trang khác thì đóng tab cũ trước rồi mới mở tab mới. Trường hợp buộc phải đối chiếu hai trang cùng lúc thì xong là đóng cả hai.
+  - Gặp lỗi hoặc phải dừng giữa chừng: đóng tab trước rồi mới báo lỗi.
+  - Trước khi báo xong việc: xem danh sách tab (`tabs_context_mcp`), còn tab nào do mình mở thì đóng nốt.
+  - Không đóng tab do người dùng tự mở.
 
 ## 4. Tệp
 - Không ghi đè: tên tệp có ngày và phiên bản (`_YYYYMMDD_vN`); bản cũ chuyển vào thư mục "Old <chủ đề>".

@@ -28,7 +28,7 @@ Dự án CPJP2026 không đọc được bộ nhớ của dự án Race Jungle. 
 - GPX đã chia sẻ cho vận động viên không bao giờ đổi đường dẫn; cập nhật bằng Quản lý phiên bản của Google Drive, sau khi Race Director soát số.
 - Không ghi, không lưu số tài khoản ngân hàng, căn cước, hộ chiếu vào chat, bộ nhớ, tài liệu gửi ra ngoài.
 - Không in, chép, đưa nội dung tệp trong thư mục `{{SKY_SEC_DIR}}/` vào bất kỳ đâu; không sửa tệp của My Orchestrator.
-- Xong việc trên trình duyệt thì đóng tab đã mở.
+- Luật tab Chrome: mở tab xong, dùng xong là đóng tab đó ngay; mỗi lúc chỉ giữ một tab do mình mở; gặp lỗi cũng đóng tab trước rồi mới báo; không đóng tab người dùng tự mở.
 
 ## 4. Luật gửi ra ngoài
 - Không gửi bất cứ thứ gì (thư, Zalo, Telegram, đăng bài) khi anh Đức chưa bảo gửi.

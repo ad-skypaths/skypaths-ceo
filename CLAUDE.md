@@ -49,3 +49,4 @@ Khi có phiên [DẠY AI] mới: tạo thư mục mới theo tên nghiệp vụ 
 - Không động vào phần không liên quan. Đánh giá tác động lên phiên khác trước khi sửa.
 - Thay đổi ảnh hưởng tệp khác thì cập nhật luôn các tệp đó.
 - Trình bày kết quả thành danh sách.
+- **Tab Chrome: mở tab xong, dùng xong là đóng tab đó ngay** (chủ kho chốt 05/12/2026). Không để tab chờ việc sau. Mỗi lúc chỉ giữ một tab do mình mở. Gặp lỗi cũng đóng tab trước rồi mới báo. Không đóng tab người dùng tự mở. Luật đầy đủ: skill `sky-luat-lam-viec` mục 3.
