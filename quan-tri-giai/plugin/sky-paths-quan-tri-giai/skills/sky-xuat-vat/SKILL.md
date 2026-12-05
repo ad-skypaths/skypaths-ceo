@@ -13,7 +13,7 @@ Việc phải làm, đúng bảy bước dưới đây, không đảo thứ tự
 
 ## Quy trình hằng ngày đang chạy
 
-Giám đốc Sky Paths chụp ảnh giao dịch trong ngày và gửi vào nhóm kế toán. Một số khoản sẽ không có ảnh vì giám đốc sót hoặc bận quên chụp, nhưng khách thường gửi thư đối soát vào hộp support. Gần hết ngày kế toán vào khớp số đơn với hệ quản trị rồi xuất hoá đơn. Skill này làm thay phần khớp và lập danh sách.
+Giám đốc Sky Paths chụp ảnh giao dịch trong ngày và gửi vào nhóm kế toán. Một số khoản sẽ không có ảnh vì giám đốc sót hoặc bận quên chụp, nhưng khách thường gửi thư đối soát vào hộp thư hỗ trợ. Gần hết ngày kế toán vào khớp số đơn với hệ quản trị rồi xuất hoá đơn. Skill này làm thay phần khớp và lập danh sách.
 
 ---
 
