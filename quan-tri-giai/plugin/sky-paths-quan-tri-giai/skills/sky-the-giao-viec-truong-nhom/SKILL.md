@@ -79,3 +79,13 @@ Quét bảng tổng, lập danh sách mọi người có việc mà chưa có th
 1. Nộp Race Director: tệp in duyệt chung, thẻ rời, tài liệu kèm thẻ, và báo cáo ngắn (đổi gì, số nào đổi, chỗ tự suy ra cần xác nhận, câu hỏi còn treo, người chưa có thẻ, cỡ chữ từng thẻ).
 2. Mở sẵn tệp trên máy và đưa đường dẫn đầy đủ.
 3. Chỉ sau khi từng thẻ được duyệt mới gửi thẻ đó cho đúng nhóm đó. Khối không tự gửi ra ngoài; chưa có lệnh gửi thì ghi rõ "chưa gửi".
+
+## 9. Thẻ theo khung nhân sự triển khai (từ plugin 1.1.4, chủ giải tạm duyệt 06/12/2026)
+
+Khi Race Director đã dựng "Sổ tay triển khai <MÃ GIẢI>" (sky-race-director mục 6B), mỗi leader trong khung `sky-race-director/references/khung-nhan-su-trien-khai.md` có một thẻ. Thẻ vẫn theo bố cục mục 4 và luật mục 5. Phần "Việc của đội" thêm đúng những dòng sau theo vai:
+- **CP-leader:** tên và mã trạm, ki lô mét, loại trạm; giờ mở, giờ đóng, giờ COT; giờ người nhanh nhất và người cuối tới; số người địa phương theo ca; thực đơn, nước; danh sách đồ nhận theo biên bản; sổ qua trạm; giờ báo zone-leader; cách đóng trạm khi người quét cuối qua.
+- **Zone-leader:** các trạm của vùng; lộ trình đi vòng và thời gian xe giữa các trạm; giờ báo Leader đường đua; thứ tự cuốn trạm (đóng, dọn, gom rác, gom đồ về kho); việc thay CP-leader khi cần.
+- **Route-marker:** chặng từ km … đến km …; ngày đánh dấu, ngày gỡ dấu; vật liệu đánh dấu (số lượng theo độ dài chặng); điểm nguy hiểm, điểm thoát hiểm, trạm gần nhất; việc ngày đua (đi tuần, sửa dấu, sơ cứu, báo người lạc); người dẫn đường địa phương đi kèm.
+- **Leader khu đích và hậu phương** (hậu cần, kho bãi, logistic, tính giờ và trọng tài, racekit và gửi đồ, dinh dưỡng đích, an ninh đích, y tế và cứu hộ): số người tuyển theo định mức kèm phép tính; ca; giao nhận theo biên bản kèm thẻ.
+
+Số người trên thẻ lấy từ bảng định biên của sổ tay triển khai. Định mức nào đang là "tạm" thì ghi "dự kiến".

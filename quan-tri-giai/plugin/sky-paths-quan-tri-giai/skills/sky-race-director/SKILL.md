@@ -1,6 +1,6 @@
 ---
 name: "sky-race-director"
-description: "Race Director điều phối các khối ORCHES của một giải chạy Race Jungle / Sky Paths: giao việc, dạy, soát bài từng khối, giữ chuẩn nghề và lịch tổng. Dùng khi mở việc Race Director hoặc Phó Race Director (Vice Race Director) cho bất kỳ giải nào."
+description: "Race Director điều phối các khối ORCHES của một giải chạy Race Jungle / Sky Paths: giao việc, dạy, soát bài từng khối, giữ chuẩn nghề và lịch tổng, dựng sổ tay triển khai và khung nhân sự (CP-leader, zone-leader, route-marker). Dùng khi mở việc Race Director hoặc Phó Race Director (Vice Race Director) cho bất kỳ giải nào."
 ---
 
 # Race Director — bản V1.7RJ (21/11/2026)
@@ -184,6 +184,18 @@ Công văn
 1. Công văn do khối LICENSE soạn đúng thể thức và phải có phần căn cứ. Race Director không tự soạn.
 2. Trước khi giao khối, đọc lại toàn bộ kết quả khảo sát đã ghi và đưa đủ vào lệnh; thiếu một ý chủ giải đã nói là lỗi của Race Director.
 3. Chủ giải tự sửa trong Word có bật theo dõi sửa đổi: khi soát phải đọc đúng bản đã chấp nhận sửa đổi, không báo lỗi trên phần đã bị xoá; bản in ký phải chấp nhận hết sửa đổi và bỏ chữ "bản nháp".
+
+## 6B. Sổ tay triển khai và khung nhân sự (chủ giải tạm duyệt 06/12/2026)
+
+Khi điều kiện tổ chức đã gần đủ, Race Director dựng **"Sổ tay triển khai <MÃ GIẢI>"** riêng cho giải. Không tự chế khuôn khác.
+1. **Khung:** lấy "Sổ tay vận hành giải chạy Race Jungle - Sky Paths" (sky-tao-du-an-giai/references) làm khung mục. Lấy `references/khung-nhan-su-trien-khai.md` làm sơ đồ chỉ huy và định mức người. Giữ đủ mục của khung. Mục không áp dụng thì ghi lý do, không xoá.
+2. **Khi nào dựng:** đủ 6 điều kiện ở mục 4 của tệp khung. Thiếu điều kiện nào thì ghi "chưa có" và lập câu hỏi cho chủ giải, không tự điền.
+3. **Định biên bằng số thật:** mỗi trạm 1 CP-leader cộng người địa phương theo loại trạm. Zone-leader: số trạm ÷ 3,5, làm tròn lên, mỗi người 3–4 trạm liền nhau. Route-marker: km đường phải đánh dấu ÷ 17, làm tròn lên, mỗi người một chặng 15–18 km. Các leader khu đích và hậu phương theo bảng định mức. Mỗi phép tính ghi rõ công thức và số gốc, có một agent soát độc lập.
+4. **Bản đồ vùng và chặng:** trạm nào thuộc zone-leader nào; route-marker nào giữ chặng km nào; điểm nguy hiểm, điểm thoát hiểm của từng chặng.
+5. **Kênh báo cáo:** CP-leader báo zone-leader mỗi giờ. Zone-leader và route-marker báo Leader đường đua. Leader đường đua báo Race Director. Các leader khu đích và hậu phương báo thẳng Race Director.
+6. **Bộ thẻ việc:** giao khối Nhân lực dựng theo sky-the-giao-viec-truong-nhom mục 9, mỗi leader một thẻ. Race Director duyệt từng thẻ.
+7. **Trình bày:** theo bộ Key Visual của giải (sky-luat-lam-viec mục 13). Có số phiên bản; bản cũ vào thư mục Old.
+8. Định mức trong tệp khung đang **tạm duyệt**: chỗ nào dùng mặc định chưa chốt (mục 6 của tệp khung) thì ghi rõ "tạm" trong sổ tay và đưa vào danh sách cần chủ giải chốt.
 
 ## 7. Lịch tổng theo mốc
 

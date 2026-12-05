@@ -330,6 +330,12 @@ Tác dụng: điều phối mọi khối vận hành, giữ chuẩn nghề, lị
 | 5 | Ngày đua: lệnh trực tiếp cho các khối, đẩy lệnh vào task khối | Nhật ký lệnh | sky-race-director |
 | 6 | Sau giải: tổng kết, bài học, cập nhật skill các khối | Báo cáo tổng kết | sky-tong-ket-sau-giai **(tài khoản)** |
 
+
+**Sổ tay triển khai <MÃ GIẢI>** (chủ giải tạm duyệt 06/12/2026): khi điều kiện tổ chức đã gần đủ, Race Director lấy sổ tay này làm khung, cộng khung nhân sự triển khai, để dựng sổ tay riêng cho giải.
+- Mỗi trạm 1 CP-leader cộng người địa phương. Zone-leader đi 3–4 trạm để báo, cuốn trạm và xử lý tình huống.
+- Route-marker mỗi người 15–18 km, kiêm an toàn, cứu hộ và giữ dấu chặng (100 km cần 6 người).
+- Các leader hậu cần, kho bãi, logistic (kèm tổ bốc xếp), tính giờ và trọng tài, racekit và gửi đồ, dinh dưỡng đích, an ninh đích, y tế và cứu hộ.
+- Mỗi leader một thẻ việc. Chi tiết: sky-race-director mục 6B và `references/khung-nhan-su-trien-khai.md`.
 ### Bán vé, đại lý (SALE-ORCHES)
 
 Tác dụng: mở bán, mã giảm giá, đại lý, cổng bán vé bên thứ ba, đối soát, đẩy doanh thu.

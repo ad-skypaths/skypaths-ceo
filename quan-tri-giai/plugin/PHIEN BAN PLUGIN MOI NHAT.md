@@ -2,17 +2,16 @@
 
 | Mục | Giá trị |
 |---|---|
-| Số bản | **1.1.3** |
-| Ngày giờ phát hành (giờ Việt Nam) | 06/12/2026 03:30 |
-| Tệp plugin | `sky-paths-quan-tri-giai_20261206_v1.1.3.plugin` |
+| Số bản | **1.1.4** |
+| Ngày giờ phát hành (giờ Việt Nam) | 06/12/2026 03:27 |
+| Tệp plugin | `sky-paths-quan-tri-giai_20261206_v1.1.4.plugin` |
 | Nơi lấy tệp | GitHub `ad-skypaths/skypaths-ceo`, nhánh `main`, thư mục `quan-tri-giai/plugin/` |
-| Phiên giữ plugin | [DẠY AI] HỆ THỐNG (bản 1.1.3 do [DẠY AI] QUẢN TRỊ GIẢI ghép theo lệnh chủ kho) |
+| Phiên giữ plugin | [DẠY AI] HỆ THỐNG (bản 1.1.3 và 1.1.4 do [DẠY AI] QUẢN TRỊ GIẢI làm theo lệnh chủ kho) |
 | Số skill | 57 |
 
-## Thay đổi của bản 1.1.3
-- Ghép luật Key Visual (bản 1.0.1) vào nền 1.1.2: `sky-luat-lam-viec` mục 13.
-- Luật mới `sky-luat-lam-viec` mục 14: luôn ghi bản mới nhất ở hai tệp này (trên máy và trên GitHub), hai tệp phải khớp, mất mạng thì theo tệp trên máy; Race Director, Business Director, mọi o kiểm số bản đang cài trước khi dùng.
-- Không in dòng "chưa có bộ nhận diện chính thức" hay ghi chú nội bộ lên sản phẩm.
+## Thay đổi của bản 1.1.4
+- Sổ tay triển khai <MÃ GIẢI> và khung nhân sự (chủ giải tạm duyệt, còn cập nhật): `sky-race-director` mục 6B, tệp `references/khung-nhan-su-trien-khai.md`.
+- Thẻ việc cho CP-leader, zone-leader, route-marker và các leader khu đích: `sky-the-giao-viec-truong-nhom` mục 9.
 
 ## Cách kiểm (sky-luat-lam-viec mục 14)
 1. Đọc số bản đang cài (`.claude-plugin/plugin.json`).
@@ -22,6 +21,7 @@
 ## Lịch sử
 | Bản | Ngày | Phiên làm | Nội dung chính |
 |---|---|---|---|
+| 1.1.4 | 06/12/2026 | QUẢN TRỊ GIẢI | Sổ tay triển khai, khung nhân sự (tạm duyệt) |
 | 1.1.3 | 06/12/2026 | QUẢN TRỊ GIẢI | Ghép Key Visual, luật kiểm bản plugin |
 | 1.1.2 | 05/12/2026 | HỆ THỐNG | Chữ ký "Bộ phận hỗ trợ Sky Paths" |
 | 1.1.1 | 05/12/2026 | HỆ THỐNG | Người gửi Sky Paths <support@skypaths.vn> |

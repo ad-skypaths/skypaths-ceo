@@ -1,6 +1,19 @@
-# sky-paths-quan-tri-giai (bản 1.1.3, 06/12/2026)
+# sky-paths-quan-tri-giai (bản 1.1.4, 06/12/2026)
 
 Từ bản 1.1.0, plugin do phiên **[DẠY AI] HỆ THỐNG** giữ và sửa (chủ kho giao ngày 05/12/2026).
+
+## Bản 1.1.4 (06/12/2026) — sổ tay triển khai và khung nhân sự (tạm duyệt)
+Do phiên [DẠY AI] QUẢN TRỊ GIẢI làm theo lệnh chủ kho. Chủ kho tạm duyệt, còn cập nhật.
+- `sky-race-director` thêm mục 6B: khi điều kiện tổ chức gần đủ, dựng "Sổ tay triển khai <MÃ GIẢI>" lấy sổ tay vận hành làm khung, không tự chế khuôn khác.
+- Tệp mới `sky-race-director/references/khung-nhan-su-trien-khai.md`:
+  - sơ đồ chỉ huy;
+  - mỗi trạm 1 CP-leader cộng người địa phương theo loại trạm (3, 5, 8);
+  - zone-leader đi 3–4 trạm để báo, cuốn trạm và xử lý tình huống;
+  - route-marker mỗi người 15–18 km, kiêm an toàn, cứu hộ và giữ dấu chặng;
+  - các leader khu đích và hậu phương kèm định mức người tuyển;
+  - 6 điều kiện để dựng sổ tay, ví dụ tính 137 người cho giải 100 km, các điểm chưa chốt.
+- `sky-the-giao-viec-truong-nhom` thêm mục 9: phần thẻ riêng cho CP-leader, zone-leader, route-marker và các leader khu đích.
+- Sổ tay vận hành thêm đoạn "Sổ tay triển khai" ở mục Race Director.
 
 ## Bản 1.1.3 (06/12/2026) — ghép nhánh, luật kiểm bản plugin
 Do phiên [DẠY AI] QUẢN TRỊ GIẢI làm theo lệnh chủ kho, trên nền 1.1.2 của phiên HỆ THỐNG.
