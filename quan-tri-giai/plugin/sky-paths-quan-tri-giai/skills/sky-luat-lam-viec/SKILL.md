@@ -83,7 +83,7 @@ Mỗi luồng (task) của một giải do một orchestrator ("o") điều ph�
 
 ## 12. Thông tin nhạy cảm nằm trong Sky's SEC, skill chỉ ghi biến (anh chốt 05/12/2026)
 
-Số tài khoản, số điện thoại, email cá nhân, tên và ngày sinh người bị loại trừ, cùng mọi tệp khoá đều nằm trong thư mục **Sky's SEC** trên máy. Mặc định thư mục là `~/Documents/Sky's SEC`; nếu đặt chỗ khác thì khai biến môi trường `SKY_SEC_DIR`. Skill, tài liệu và git chỉ ghi biến, không ghi giá trị thật.
+Số tài khoản, số điện thoại, email cá nhân, tên và ngày sinh người bị loại trừ, cùng mọi tệp khoá đều nằm trong thư mục **Sky's SEC** trên máy. Mặc định thư mục là `~/Documents/Sky Paths/[DẠY AI]/Sky's SEC`; nếu đặt chỗ khác thì khai biến môi trường `SKY_SEC_DIR`. Skill, tài liệu và git chỉ ghi biến, không ghi giá trị thật.
 
 | Cách ghi trong skill | Nghĩa | Lấy giá trị ở đâu |
 |---|---|---|

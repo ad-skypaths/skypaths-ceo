@@ -1,6 +1,6 @@
-# Khung nhân sự triển khai giải (tạm duyệt 06/12/2026, còn cập nhật)
+# Khung nhân sự triển khai giải (tạm chốt 06/12/2026, còn cập nhật)
 
-Nguồn: chủ giải tạm duyệt đề xuất ngày 06/12/2026. Đây là khung chung. Số thật của từng giải tính bằng bảng số chung (tuyến, trạm, giờ, số vận động viên). Race Director dùng khung này để dựng **Sổ tay triển khai <MÃ GIẢI>** (sky-race-director mục 6B). Khối Nhân lực dựng thẻ theo sky-the-giao-viec-truong-nhom mục 9.
+Nguồn: chủ giải tạm duyệt đề xuất ngày 06/12/2026, rồi tạm chốt cả các điểm mặc định và 4 leader bổ sung (bản 1.1.5). Đây là khung chung. Số thật của từng giải tính bằng bảng số chung (tuyến, trạm, giờ, số vận động viên). Race Director dùng khung này để dựng **Sổ tay triển khai <MÃ GIẢI>** (sky-race-director mục 6B). Khối Nhân lực dựng thẻ theo sky-the-giao-viec-truong-nhom mục 9.
 
 ## 1. Sơ đồ chỉ huy
 
@@ -11,8 +11,9 @@ Race Director (+ Vice RD)
 │   │   ├── Zone-leader: mỗi người 3–4 trạm (đi xe máy giữa các trạm)
 │   │   │   └── CP-leader: mỗi trạm 1 người
 │   │   │       └── Người địa phương của trạm
-│   │   └── Route-marker (kiêm zone-marker): mỗi người 15–18 km đường mòn
-│   │       └── 1 người dẫn đường địa phương
+│   │   ├── Route-marker (kiêm zone-marker): mỗi người 15–18 km đường mòn
+│   │   │   └── 1 người dẫn đường địa phương
+│   │   └── Đội quét cuối: 2 người mỗi cự ly, đi sau người cuối
 │   └── Leader y tế và cứu hộ (khối An toàn): y tế trạm, xe cứu thương
 └── KHU XUẤT PHÁT, ĐÍCH VÀ HẬU PHƯƠNG
     ├── Leader hậu cần: ăn, ở, xe đi lại, nước cho nhân sự
@@ -21,7 +22,11 @@ Race Director (+ Vice RD)
     ├── Leader tính giờ và trọng tài
     ├── Leader racekit và gửi đồ
     ├── Leader dinh dưỡng đích
-    └── Leader an ninh đích (kiêm khu xuất phát nếu xuất phát trùng đích)
+    ├── Leader an ninh đích (kiêm khu xuất phát nếu xuất phát trùng đích)
+    ├── Leader khu xuất phát (chỉ khi có điểm xuất phát khác đích)
+    ├── Leader lễ (khai mạc, từ thiện, trao giải)
+    ├── Leader media (ảnh, phim)
+    └── Leader trực tổng đài và bộ đàm (trung tâm điều hành, 2 ca)
 ```
 
 ## 2. Vai và định mức người
@@ -40,10 +45,15 @@ Race Director (+ Vice RD)
 | **Leader dinh dưỡng đích** | 1 | Nước, đồ ăn, khu hồi sức sau đích | **4 + 1 mỗi 500 vận động viên** |
 | **Leader an ninh đích** | 1 | Cổng đích, hàng rào, khu xuất phát, phối hợp công an và dân quân | **4 + 1 mỗi 500 vận động viên** (bảo vệ thuê, ngoài lực lượng công an) |
 | **Leader y tế và cứu hộ** | 1 (khối An toàn) | Bác sĩ đích, y tế trạm, xe cứu thương, đội tìm người | Theo phương án y tế: 2 ở đích + 1 mỗi trạm chính và trạm đồ gửi |
+| **Đội quét cuối** (dưới Leader đường đua) | 0 | Đi sau người cuối của từng cự ly; báo qua trạm; báo CP-leader đóng trạm; đưa người bỏ cuộc về trạm gần nhất | **2 người mỗi cự ly**, thay người theo đoạn nếu cự ly trên 50 km |
+| **Leader khu xuất phát** | 1 mỗi điểm xuất phát khác đích (xuất phát trùng đích thì Leader an ninh đích kiêm) | Cổng xuất phát, xếp hàng theo cự ly, kiểm số đeo, loa, phối hợp trọng tài kiểm đồ | **4 + 1 mỗi 500 vận động viên xuất phát tại điểm đó** |
+| **Leader lễ** | 1 | Lễ khai mạc, lễ từ thiện, lễ trao giải: sân khấu, dẫn khách, kịch bản, hậu đài | 4 (người dẫn chương trình, âm thanh, ánh sáng thuê ngoài không tính) |
+| **Leader media** | 1 | Ảnh, phim tại xuất phát, trạm, đích; nộp kho ảnh theo sky-danh-muc-kho-anh | 2 ở đích + 1 mỗi 3 trạm (làm tròn lên). Đơn vị quay chụp thuê trọn gói thì chỉ giữ leader |
+| **Leader trực tổng đài và bộ đàm** | 1 | Trung tâm điều hành: đường dây nóng, bộ đàm, đọc nhóm Zalo trạm, y tế, quét cuối; ghi sổ sự cố; ca đêm không bỏ trống | **2 ca × 2 người = 4** |
 
 ## 3. Ví dụ tính cho một giải mẫu (số giả định, để anh nhìn quy mô)
 
-Giả định: đường phải đánh dấu 100 km; 10 trạm (3 trạm nước, 5 trạm chính, 2 trạm đồ gửi); 1.500 vận động viên; xuất phát trùng đích; 2 xe tải chạy cùng lúc.
+Giả định: đường phải đánh dấu 100 km; 10 trạm (3 trạm nước, 5 trạm chính, 2 trạm đồ gửi); 4 cự ly; 1.500 vận động viên; xuất phát trùng đích; 2 xe tải chạy cùng lúc; media không thuê trọn gói.
 
 | Vai | Leader | Người tuyển thêm | Cách tính |
 |---|---|---|---|
@@ -59,7 +69,12 @@ Giả định: đường phải đánh dấu 100 km; 10 trạm (3 trạm nước
 | Leader dinh dưỡng đích | 1 | 7 | 4 + 1.500 ÷ 500 |
 | Leader an ninh đích | 1 | 7 | 4 + 1.500 ÷ 500 |
 | Leader y tế và cứu hộ | 1 | 9 | 2 đích + 7 trạm |
-| **Cộng** | **28** | **109** | **137 người** (chưa tính đơn vị tính giờ, tài xế, công an) |
+| Đội quét cuối | 0 | 8 | 4 cự ly × 2 |
+| Leader khu xuất phát | 0 | 0 | xuất phát trùng đích, Leader an ninh đích kiêm |
+| Leader lễ | 1 | 4 | |
+| Leader media | 1 | 6 | 2 + 10 ÷ 3 = 3,3 → 4 |
+| Leader trực tổng đài và bộ đàm | 1 | 4 | 2 ca × 2 |
+| **Cộng** | **31** | **131** | **162 người** (chưa tính đơn vị tính giờ, tài xế, công an, đơn vị thuê trọn gói) |
 
 So sánh: lịch ca của Cao Bằng 2026 có 54 người, 13 tổ, và chưa chia theo vùng và chặng.
 
@@ -78,16 +93,17 @@ Race Director chỉ dựng khi đã có đủ 6 điều kiện. Thiếu điều 
 1. Sơ đồ chỉ huy (mục 1), bản đồ vùng và chặng (trạm nào thuộc zone nào, chặng km nào của route-marker nào).
 2. Bảng định biên theo mục 2, tính bằng số thật của giải.
 3. Lịch tổng từ N−7 tới ngày gỡ dấu.
-4. Kênh báo cáo: CP-leader báo zone-leader mỗi giờ; zone-leader và route-marker báo Leader đường đua; Leader đường đua báo Race Director. Các leader khu đích báo thẳng Race Director.
+4. Kênh báo cáo: CP-leader báo zone-leader mỗi giờ. Zone-leader, route-marker và đội quét cuối báo Leader đường đua. Leader đường đua báo Race Director. Các leader khu đích và hậu phương báo thẳng Race Director. Leader trực tổng đài và bộ đàm ghi sổ sự cố cho mọi kênh và chuyển ngay ca khẩn cho Race Director và khối An toàn.
 5. Bộ thẻ việc: mỗi leader một thẻ theo khuôn `sky-the-giao-viec-truong-nhom` (một trang A4: người của đội, kinh phí dự kiến, việc của đội, cách làm việc, ô ký). Thêm phần riêng cho từng vai:
    - CP-leader: giờ mở và giờ đóng, giờ COT, giờ người nhanh nhất và người cuối, thực đơn, danh sách đồ nhận, sổ qua trạm;
    - zone-leader: các trạm của vùng, lộ trình đi vòng, thứ tự cuốn;
    - route-marker: chặng km từ … đến …, điểm nguy hiểm, vật liệu đánh dấu, điểm thoát hiểm.
 6. Tình huống và cách xử lý theo cấp: trạm, vùng, tuyến, Race Director.
 
-## 6. Điểm chưa chốt (tạm làm theo mặc định dưới đây, ghi rõ là tạm trong sổ tay)
-1. Định mức người địa phương mỗi loại trạm: tạm theo 3, 5, 8; trạm mở quá 12 giờ cộng 1 ca.
-2. Quét cuối: tạm GIỮ đội quét riêng theo người cuối, như chuẩn Cao Bằng 2026. Route-marker hỗ trợ trong chặng mình. Chủ giải chưa chốt cách quét tiếp sức theo chặng.
-3. Route-marker: tạm là người của Ban Tổ chức, mỗi người kèm 1 người dẫn đường địa phương.
-4. Leader khác (khu xuất phát riêng, lễ, media, trực tổng đài và bộ đàm): chưa chốt. Giải nào cần thì Race Director đề xuất, chờ chủ giải duyệt.
-5. Định mức nào chủ giải sửa thì sửa tệp này trước (bản mới, ghi ngày), rồi mới sửa sổ tay và thẻ.
+## 6. Điểm đã tạm chốt (06/12/2026, bản 1.1.5) — còn cập nhật
+1. Định mức người địa phương mỗi loại trạm: trạm nước 3, trạm chính 5, trạm đồ gửi 8; trạm mở quá 12 giờ cộng 1 ca.
+2. Quét cuối: giữ đội quét riêng (2 người mỗi cự ly) đi sau người cuối, như chuẩn Cao Bằng 2026. Route-marker hỗ trợ trong chặng mình.
+3. Route-marker là người của Ban Tổ chức, mỗi người kèm 1 người dẫn đường địa phương.
+4. Thêm 4 leader: khu xuất phát (khi xuất phát khác đích), lễ, media, trực tổng đài và bộ đàm.
+5. Số thật của từng giải chưa có: Race Director tính khi dựng sổ tay triển khai, ghi công thức và số gốc, agent soát độc lập.
+6. Định mức nào chủ giải sửa thì sửa tệp này trước (bản plugin mới, ghi ngày), rồi mới sửa sổ tay và thẻ.

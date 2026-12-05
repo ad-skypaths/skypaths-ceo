@@ -1,6 +1,20 @@
-# sky-paths-quan-tri-giai (bản 1.1.4, 06/12/2026)
+# sky-paths-quan-tri-giai (bản 1.1.5, 06/12/2026)
 
 Từ bản 1.1.0, plugin do phiên **[DẠY AI] HỆ THỐNG** giữ và sửa (chủ kho giao ngày 05/12/2026).
+
+## Bản 1.1.5 (06/12/2026) — chốt tạm khung nhân sự, đổi chỗ Sky's SEC
+- **Thư mục Sky's SEC mặc định đổi thành `~/Documents/Sky Paths/[DẠY AI]/Sky's SEC`** (anh chốt 06/12/2026). Đã sửa ở:
+  - `sky-luat-lam-viec` mục 12 và tệp mẫu;
+  - mã đọc khoá của `sky-cap-nhat-danh-sach-van-dong-vien`, `sky-ho-so-tai-tro`, `sky-gui-zns-oa`, `sky-ket-thuc-chien-dich`.
+
+  Biến môi trường `SKY_SEC_DIR` vẫn đổi chỗ được. Các ghi chú bản cũ bên dưới còn ghi đường dẫn cũ, chỉ để tra lịch sử.
+- **Khung nhân sự triển khai chuyển từ tạm duyệt sang tạm chốt:**
+  - định mức trạm 3, 5, 8;
+  - giữ đội quét cuối riêng, 2 người mỗi cự ly;
+  - route-marker là người của Ban Tổ chức, kèm 1 người dẫn đường;
+  - thêm 4 leader: khu xuất phát (khi khác đích), lễ, media, trực tổng đài và bộ đàm.
+
+  Ví dụ giải 100 km thành 31 leader + 131 người = 162 người. Thẻ việc thêm phần cho đội quét cuối và trực tổng đài.
 
 ## Bản 1.1.4 (06/12/2026) — sổ tay triển khai và khung nhân sự (tạm duyệt)
 Do phiên [DẠY AI] QUẢN TRỊ GIẢI làm theo lệnh chủ kho. Chủ kho tạm duyệt, còn cập nhật.

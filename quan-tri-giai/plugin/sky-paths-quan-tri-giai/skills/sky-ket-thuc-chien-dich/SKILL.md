@@ -75,7 +75,7 @@ Khung đăng nhập dùng chung cho mọi script trong skill này:
 ```python
 import json, urllib.request, os
 B = "https://admin.racejungle.com/api/v1"
-c = json.load(open(os.path.join(os.path.expanduser(os.environ.get("SKY_SEC_DIR", "~/Documents/Sky's SEC")), "rj_admin_crm_secret.json")))
+c = json.load(open(os.path.join(os.path.expanduser(os.environ.get("SKY_SEC_DIR", "~/Documents/Sky Paths/[DẠY AI]/Sky's SEC")), "rj_admin_crm_secret.json")))
 r = urllib.request.Request(B+"/auth/email/login",
         data=json.dumps({"email": c["email"], "password": c["password"]}).encode(),
         headers={"Content-Type": "application/json"})

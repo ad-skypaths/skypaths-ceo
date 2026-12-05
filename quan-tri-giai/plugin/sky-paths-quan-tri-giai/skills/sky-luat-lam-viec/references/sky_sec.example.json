@@ -1,5 +1,5 @@
 {
-  "_ghi_chu": "Tệp mẫu, giá trị giả. Tệp thật tên sky_sec.json nằm trong thư mục Sky's SEC trên máy (mặc định ~/Documents/Sky's SEC, đổi bằng biến môi trường SKY_SEC_DIR). Không đưa tệp thật lên git.",
+  "_ghi_chu": "Tệp mẫu, giá trị giả. Tệp thật tên sky_sec.json nằm trong thư mục Sky's SEC trên máy (mặc định ~/Documents/Sky Paths/[DẠY AI]/Sky's SEC, đổi bằng biến môi trường SKY_SEC_DIR). Không đưa tệp thật lên git.",
   "STK_CA_NHAN_TGD_1": "0000000000",
   "STK_CA_NHAN_TGD_2": "0000000000",
   "STK_DDM_VIETCOMBANK": "0000000000000",

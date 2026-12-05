@@ -77,7 +77,7 @@ PROG        = "<TenDot>_TienDo_<YYYYMMDD>_v1.csv"       # <-- sua
 P           = ["customer_name","voucher_code","start_date","muc_giam",
                "end_date","nhan_dip","neo_gia","dien_thoai","san_pham"]  # <-- sua theo listParams
 
-sec = json.load(open(os.path.join(os.path.expanduser(os.environ.get("SKY_SEC_DIR", "~/Documents/Sky's SEC")), "zalo_oa_secret.json")))
+sec = json.load(open(os.path.join(os.path.expanduser(os.environ.get("SKY_SEC_DIR", "~/Documents/Sky Paths/[DẠY AI]/Sky's SEC")), "zalo_oa_secret.json")))
 _t = {"tok": None, "exp": 0}
 def token(force=False):
     if force or not _t["tok"] or time.time() > _t["exp"]:

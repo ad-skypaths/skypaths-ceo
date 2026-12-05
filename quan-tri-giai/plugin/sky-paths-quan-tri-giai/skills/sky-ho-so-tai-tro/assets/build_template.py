@@ -99,7 +99,7 @@ BENEFITS = [
 def _sky_sec():
     """Đọc tệp khoá sky_sec.json trong thư mục Sky's SEC (đổi chỗ bằng biến môi trường SKY_SEC_DIR)."""
     import os, json, sys
-    p = os.path.join(os.path.expanduser(os.environ.get("SKY_SEC_DIR", "~/Documents/Sky's SEC")), "sky_sec.json")
+    p = os.path.join(os.path.expanduser(os.environ.get("SKY_SEC_DIR", "~/Documents/Sky Paths/[DẠY AI]/Sky's SEC")), "sky_sec.json")
     try:
         return json.load(open(p, encoding="utf-8"))
     except Exception:

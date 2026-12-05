@@ -36,7 +36,7 @@ Khi có phiên [DẠY AI] mới: tạo thư mục mới theo tên nghiệp vụ 
 
 - Không đưa lên kho: mật khẩu, khoá, mã thông hành, tệp phiên đăng nhập, số căn cước, số hộ chiếu, số tài khoản cá nhân.
 - Tệp mẫu chỉ được mang đuôi `.example` và chứa giá trị giả.
-- Thông tin nhạy cảm (số tài khoản, số điện thoại, email cá nhân, tên và ngày sinh người cụ thể, tệp khoá) chỉ nằm trong thư mục **Sky's SEC** trên máy (mặc định `~/Documents/Sky's SEC`). Trong kho chỉ ghi biến:
+- Thông tin nhạy cảm (số tài khoản, số điện thoại, email cá nhân, tên và ngày sinh người cụ thể, tệp khoá) chỉ nằm trong thư mục **Sky's SEC** trên máy (mặc định `~/Documents/Sky Paths/[DẠY AI]/Sky's SEC`). Trong kho chỉ ghi biến:
   - `{{SKY_SEC:<TÊN BIẾN>}}`: một giá trị trong tệp `sky_sec.json` của thư mục Sky's SEC;
   - `{{SKY_SEC_DIR}}/<tên tệp>`: một tệp khoá trong thư mục Sky's SEC.
   Danh sách biến và tệp mẫu: `quan-tri-giai/plugin/sky-paths-quan-tri-giai/skills/sky-luat-lam-viec/references/sky_sec.example.json`. Luật đầy đủ: skill `sky-luat-lam-viec` mục 12.
