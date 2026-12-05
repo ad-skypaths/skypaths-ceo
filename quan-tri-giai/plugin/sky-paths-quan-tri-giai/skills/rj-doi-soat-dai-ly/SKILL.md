@@ -15,7 +15,7 @@ Viết tiếng Việt có dấu, KHÔNG VIẾT TẮT. Mọi tài liệu có bả
 ## 1. Hai khuôn biên bản (quyết định bởi pháp nhân Bên B)
 
 - **Khuôn A — đại lý CÓ PHÁP NHÂN** (ví dụ Hộ kinh doanh Happy Feet): Bên B trả Bên A = doanh thu − hoa hồng − thưởng; **Bên B xuất hóa đơn phí dịch vụ** (= hoa hồng + thưởng) cho Bên A; KHÔNG khấu trừ thuế.
-- **Khuôn B — đại lý CÁ NHÂN** (Hùng Anh, Thanh Phương): HAI chiều tiền — Bên B chuyển **TOÀN BỘ** doanh thu cho Bên A (BIDV Mỹ Đình (số tài khoản: xem tệp riêng)); rồi Bên A trả lại (hoa hồng + thưởng) − **thuế thu nhập cá nhân 10%**; chỉ khấu trừ thuế khi khoản hưởng **≥ 2.000.000 đồng**; KHÔNG có hóa đơn.
+- **Khuôn B — đại lý CÁ NHÂN** (Hùng Anh, Thanh Phương): HAI chiều tiền — Bên B chuyển **TOÀN BỘ** doanh thu cho Bên A (BIDV Mỹ Đình {{SKY_SEC:STK_DDM_BIDV_1}}); rồi Bên A trả lại (hoa hồng + thưởng) − **thuế thu nhập cá nhân 10%**; chỉ khấu trừ thuế khi khoản hưởng **≥ 2.000.000 đồng**; KHÔNG có hóa đơn.
 - Bên A luôn là: CÔNG TY CỔ PHẦN ĐƯỜNG ĐUA MỚI, mã số thuế 0108087302, địa chỉ Tầng 2, V11-B09 Khu đô thị mới An Hưng, Phường Dương Nội, Thành Phố Hà Nội (🔴 trụ sở mới chính thức từ 12/10/2026; địa chỉ cũ "C02-L14 Khu An Vượng Villa – Khu đô thị Dương Nội" ĐÃ BỎ, không dùng nữa).
 
 ## 2. Mô hình giá đã khóa (kiểm bằng phép thử)
@@ -57,9 +57,9 @@ Mỗi biên bản xuất 2 PDF: **biên bản khổ DỌC** (nén vừa 1 trang,
 
 ## 7. Cổng bên thứ ba — vòng xác nhận đối soát
 
-- iRace do **F.H.B Viet Nam Corporation** vận hành (BD: Nông Thị Phượng nongphuong@fhbvietnam.com). Phí iRace **6,6%** doanh thu; iRace hoàn phần còn lại cho Race Jungle vào BIDV (số tài khoản: xem tệp riêng). Gửi đối soát TỪNG ĐỢT vào care@/ac@/m@ kèm: Biên bản quyết toán, file đối soát doanh thu, hóa đơn nháp, danh sách đơn. ActiUp phí 7%; Pace8 chưa gửi bảng nào.
+- iRace do **F.H.B Viet Nam Corporation** vận hành (BD: Nông Thị Phượng nongphuong@fhbvietnam.com). Phí iRace **6,6%** doanh thu; iRace hoàn phần còn lại cho Race Jungle vào BIDV {{SKY_SEC:STK_DDM_BIDV_2}}. Gửi đối soát TỪNG ĐỢT vào care@/ac@/m@ kèm: Biên bản quyết toán, file đối soát doanh thu, hóa đơn nháp, danh sách đơn. ActiUp phí 7%; Pace8 chưa gửi bảng nào.
 - **Cơ chế chốt**: iRace yêu cầu "kiểm tra và xác nhận qua loop email" để họ in ký bản cứng. Race Jungle trả lời trong luồng, nêu rõ: *Xác nhận số liệu Đợt &lt;N&gt; sự kiện &lt;giải&gt; từ ngày … đến …: Tổng số vé (bib), Tổng doanh thu bán vé, Phí iRace 6,6%, Khoản iRace hoàn lại.* **Không xác nhận = iRace không chốt được công nợ** (đây là nguồn mâu thuẫn tháng 10/2026: biên bản Cao Bằng Đợt 3 gửi 01/08 không ai xác nhận sau khi anh Hòa nghỉ).
-- Đọc hộp ac@/care@/m@ (không phải ceo@): chạy TRÊN MÁY MAC qua Desktop Commander bằng `~/.rj-mailbox-venv/bin/python` với service account `Documents/(thư mục khoá riêng trên máy)/rj_mailbox_agent_sa.json`, **scope `https://www.googleapis.com/auth/gmail.modify`** (readonly CHƯA được uỷ quyền), `subject='<hộp>@racejungle.com'`. Máy ảo device_bash và container đám mây đều bị chặn ra googleapis — phải đi đường Desktop Commander. Mọi thư gửi ra ngoài cần Giám đốc duyệt trước khi bấm gửi; đầu mối liên hệ đối ngoại nay là Mr Đặng Đức, Giám đốc.
+- Đọc hộp ac@/care@/m@ (không phải ceo@): chạy TRÊN MÁY MAC qua Desktop Commander bằng `~/.rj-mailbox-venv/bin/python` với service account `{{SKY_SEC_DIR}}/rj_mailbox_agent_sa.json`, **scope `https://www.googleapis.com/auth/gmail.modify`** (readonly CHƯA được uỷ quyền), `subject='<hộp>@racejungle.com'`. Máy ảo device_bash và container đám mây đều bị chặn ra googleapis — phải đi đường Desktop Commander. Mọi thư gửi ra ngoài cần Giám đốc duyệt trước khi bấm gửi; đầu mối liên hệ đối ngoại nay là Mr Đặng Đức, Giám đốc.
 
 ## Bẫy đã sập, đừng lặp lại
 

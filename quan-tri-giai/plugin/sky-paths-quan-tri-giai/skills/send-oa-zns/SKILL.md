@@ -21,7 +21,7 @@ description: "GỬI TIN ZNS hàng loạt từ Zalo Official Account Race Jungle 
 | 1 | `TEMPLATE_ID` | `632880` |
 | 2 | `FILE_NGUOI_NHAN` — đường dẫn tuyệt đối tới file CSV | `…/Email & ZNS/KM29_ZNS_DS_…csv` |
 | 3 | `GIA_TRI_THAM_SO` — giá trị cố định cho mọi người | `nhan_dip = "Quốc khánh"` |
-| 4 | `SO_TEST` — số quản trị để gửi thử | `SDT_XEM_TEP_RIENG` |
+| 4 | `SO_TEST` — số quản trị để gửi thử | `{{SKY_SEC:SDT_TGD}}` |
 | 5 | `CAP_TINH_XAO` | `1` \| `2` \| `3` (mặc định `2`) |
 
 ### ĐẦU RA CAM KẾT
@@ -43,7 +43,7 @@ Agent độc lập hoặc orchestrator. Skill **tự đủ** — mã nguồn cô
 
 | Nguyên liệu | Nguồn chính xác | Cách kiểm đúng | Thiếu thì |
 |---|---|---|---|
-| Secret Official Account | `(thư mục khoá riêng trên máy)/zalo_oa_secret.json` — có `token_server`, `token_secret` | `GET <token_server>/token?key=<token_secret>` trả `access_token` | dừng, báo thiếu |
+| Secret Official Account | `{{SKY_SEC_DIR}}/zalo_oa_secret.json` — có `token_server`, `token_secret` | `GET <token_server>/token?key=<token_secret>` trả `access_token` | dừng, báo thiếu |
 | Danh sách người nhận | `FILE_NGUOI_NHAN` do người giao việc chỉ định | cột `phone` 10 chữ số bắt đầu `0` | dừng, **không tự chọn danh sách** |
 | Bộ tham số template | `GET /template/info/v2?template_id=` | có `listParams` | dừng |
 | Thân template | `previewUrl` trong kết quả trên | bóc chữ, thấy `<ten_tham_so>` | dừng |
@@ -77,7 +77,7 @@ PROG        = "<TenDot>_TienDo_<YYYYMMDD>_v1.csv"       # <-- sua
 P           = ["customer_name","voucher_code","start_date","muc_giam",
                "end_date","nhan_dip","neo_gia","dien_thoai","san_pham"]  # <-- sua theo listParams
 
-sec = json.load(open(os.path.expanduser("(thư mục khoá riêng trên máy)/zalo_oa_secret.json")))
+sec = json.load(open(os.path.join(os.path.expanduser(os.environ.get("SKY_SEC_DIR", "~/Documents/Sky's SEC")), "zalo_oa_secret.json")))
 _t = {"tok": None, "exp": 0}
 def token(force=False):
     if force or not _t["tok"] or time.time() > _t["exp"]:

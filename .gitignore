@@ -1,0 +1,15 @@
+# Không bao giờ đưa lên git: tệp khoá và thư mục Sky's SEC
+sky_sec.json
+Sky's SEC/
+Duc's Sec/
+*secret*.json
+!*.example.json
+*.env
+.env*
+*.pem
+*.key
+*_sa.json
+*token*.txt
+.brevo_key
+__pycache__/
+.DS_Store

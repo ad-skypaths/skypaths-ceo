@@ -55,8 +55,8 @@ Trong giai đoạn chuyển giao sang Sky Paths có **hai** tài khoản cùng n
 
 | Pháp nhân | Tài khoản | Nội dung chuyển khoản thường gặp |
 |---|---|---|
-| Công ty Cổ phần Sky Paths | Techcombank **(số tài khoản: xem tệp riêng)** | `RJ-T-xxxxxxxxxx` — mã chuyển khoản của suất chạy |
-| Công ty Cổ phần Đường Đua Mới | BIDV **(số tài khoản: xem tệp riêng)** | `DOICULY <mã đơn>`, hoặc mã đơn của cổng bán vé ngoài |
+| Công ty Cổ phần Sky Paths | Techcombank **{{SKY_SEC:STK_SKYPATHS_TECHCOMBANK}}** | `RJ-T-xxxxxxxxxx` — mã chuyển khoản của suất chạy |
+| Công ty Cổ phần Đường Đua Mới | BIDV **{{SKY_SEC:STK_DDM_BIDV_1}}** | `DOICULY <mã đơn>`, hoặc mã đơn của cổng bán vé ngoài |
 
 **Khoản về Đường Đua Mới thì Sky Paths không được xuất hoá đơn.** Khách mua qua cổng ngoài (ActiUp) có nội dung chuyển khoản là mã đơn của cổng, không phải mã `RJ-T-`, nên rất dễ bị xếp lẫn vào Sky Paths. Tách riêng, ghi rõ tài khoản nhận và giờ tiền về, để kế toán tự quyết pháp nhân nào xuất.
 
@@ -131,7 +131,7 @@ Mỗi khoản doanh thu đầu vào tìm được phải có **một ảnh giao 
 
 ## Bước 6 — Gửi kế toán
 
-Gửi từ `support@racejungle.com` tới **`ketoan@skypaths.vn`**, đồng kính gửi **`(email cá nhân: xem tệp riêng)`**. Đây là ngoại lệ có chỉ định rõ của luật một đối một — `gui_moi()` chặn nhiều người nhận, nên dùng mã gửi riêng tự dựng `EmailMessage` có trường đồng kính gửi.
+Gửi từ `support@racejungle.com` tới **`ketoan@skypaths.vn`**, đồng kính gửi **`{{SKY_SEC:EMAIL_GD_SKYPATHS}}`**. Đây là ngoại lệ có chỉ định rõ của luật một đối một — `gui_moi()` chặn nhiều người nhận, nên dùng mã gửi riêng tự dựng `EmailMessage` có trường đồng kính gửi.
 
 Thân thư phải có, theo thứ tự:
 
@@ -145,7 +145,7 @@ Khuôn thư dùng `DUNG_THU.py`. Chữ ký chuẩn sáu dòng và dòng *"Hệ t
 
 **Cổng rắn trong mã gửi**, phải có đủ, mặc định chạy thử, thêm `--yes` mới gửi thật:
 
-- Chặn chuỗi cấm trong thân thư: `(số tài khoản cá nhân: xem tệp riêng)`, `(số tài khoản cá nhân: xem tệp riêng)`, `DANG QUANG DUC`. Số tài khoản cá nhân của Tổng giám đốc tuyệt đối không vào thân thư.
+- Chặn chuỗi cấm trong thân thư: `{{SKY_SEC:STK_CA_NHAN_TGD_1}}`, `{{SKY_SEC:STK_CA_NHAN_TGD_2}}`, `DANG QUANG DUC`. Số tài khoản cá nhân của Tổng giám đốc tuyệt đối không vào thân thư.
 - Kiểm thân thư có đúng con số tổng đã đối chiếu.
 - Kiểm đủ tệp đính kèm, tệp thân thư và ảnh biểu trưng.
 - Ghi vào sổ `DA_GUI_v3.txt` sau khi gửi.

@@ -1,0 +1,20 @@
+{
+  "_ghi_chu": "Tệp mẫu, giá trị giả. Tệp thật tên sky_sec.json nằm trong thư mục Sky's SEC trên máy (mặc định ~/Documents/Sky's SEC, đổi bằng biến môi trường SKY_SEC_DIR). Không đưa tệp thật lên git.",
+  "STK_CA_NHAN_TGD_1": "0000000000",
+  "STK_CA_NHAN_TGD_2": "0000000000",
+  "STK_DDM_VIETCOMBANK": "0000000000000",
+  "STK_DDM_BIDV_1": "0000000000",
+  "STK_DDM_BIDV_2": "0000000000",
+  "STK_SKYPATHS_TECHCOMBANK": "000000000",
+  "SDT_TGD": "0900000000",
+  "SDT_CMO": "0900000000",
+  "SDT_LOAI_TRU_1": "0900000000",
+  "SDT_LOAI_TRU_2": "0900000000",
+  "EMAIL_CHROME_TGD": "vi-du@example.com",
+  "EMAIL_LOAI_TRU_1": "vi-du@example.com",
+  "EMAIL_GD_SKYPATHS": "vi-du@example.com",
+  "EMAIL_CA_NHAN_GD_SKYPATHS": "vi-du@example.com",
+  "EMAIL_QUAN_TRI_RJ": "vi-du@example.com",
+  "MAT_KHAU_QUAN_TRI_RJ": "khong-ghi-o-day-dung-tep-rj_admin_crm_secret.json",
+  "DS_LOAI_TRU_TEN_NGAY_SINH": [["vandaonguyen", "01/01/1990"]]
+}

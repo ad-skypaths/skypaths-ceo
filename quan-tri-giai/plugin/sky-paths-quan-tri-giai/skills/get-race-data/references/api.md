@@ -5,7 +5,7 @@ Base: `https://admin.racejungle.com`, prefix `/api/v1`. **Chạy trên MÁY HOST
 ## 1. Đăng nhập
 `POST /api/v1/auth/email/login`  `Content-Type: application/json`
 ```json
-{ "email": "<email quản trị>", "password": "<mật khẩu>" }
+{ "email": "{{SKY_SEC:EMAIL_QUAN_TRI_RJ}}", "password": "{{SKY_SEC:MAT_KHAU_QUAN_TRI_RJ}}" }
 ```
 → 200: `{ "token": "<JWT>", "refreshToken": "<JWT>", "tokenExpires": <epoch ms>, "user": {...} }`
 Lưu cả `token`, `refreshToken`, `tokenExpires`. `tokenExpires` = mốc hết hạn access token (epoch millisecond) → refresh sớm ~60s.

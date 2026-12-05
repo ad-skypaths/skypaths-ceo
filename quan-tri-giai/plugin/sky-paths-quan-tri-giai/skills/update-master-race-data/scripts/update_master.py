@@ -81,9 +81,18 @@ def namekey(full):
     toks=[x for x in re.split(r"[^a-z0-9]+",t) if x]
     return "".join(sorted(toks))
 
-ND_EXCLUDE={("chimaipham","30/06/1984"),("binhminhnguyen","09/08/1997"),
- ("congkhanhnguyen","12/02/1999"),("daothoaivan","22/12/2001"),("hungnguyentien","20/03/1984")}
-EMAIL_EXCLUDE={"(email cá nhân: xem tệp riêng)"}; PHONE_EXCLUDE={"SDT_XEM_TEP_RIENG","SDT_XEM_TEP_RIENG"}
+def _sky_sec():
+    """Đọc tệp khoá sky_sec.json trong thư mục Sky's SEC (đổi chỗ bằng biến môi trường SKY_SEC_DIR)."""
+    import os, json, sys
+    p = os.path.join(os.path.expanduser(os.environ.get("SKY_SEC_DIR", "~/Documents/Sky's SEC")), "sky_sec.json")
+    try:
+        return json.load(open(p, encoding="utf-8"))
+    except Exception:
+        print("CẢNH BÁO: không đọc được " + p + " - các giá trị lấy từ Sky's SEC sẽ để trống", file=sys.stderr)
+        return {}
+_S=_sky_sec()
+ND_EXCLUDE={(a,b) for a,b in _S.get("DS_LOAI_TRU_TEN_NGAY_SINH",[])}
+EMAIL_EXCLUDE={e.lower() for e in [_S.get("EMAIL_LOAI_TRU_1")] if e}; PHONE_EXCLUDE={re.sub(r"\D","",p)[-9:] for p in [_S.get("SDT_LOAI_TRU_1"),_S.get("SDT_LOAI_TRU_2")] if p}
 def excluded(r):
     em=s(r["email"]).lower()
     if em.endswith("@racejungle.com") or em.endswith("@5bib.com"): return True

@@ -49,8 +49,8 @@ Agent độc lập, hoặc orchestrator giao việc. Skill này **tự đủ**: 
 
 | Nguyên liệu | Nguồn chính xác | Cách lấy | Cách kiểm đúng | Thiếu thì |
 |---|---|---|---|---|
-| Khoá quản trị Race Jungle | `(thư mục khoá riêng trên máy)/rj_admin_crm_secret.json` | đọc JSON `{email, password}` | đăng nhập trả `token` | dừng, báo thiếu khoá |
-| Token Meta | `(thư mục khoá riêng trên máy)/meta_system_user_token_RJA_20260901.txt` | `grep -o 'EAA[A-Za-z0-9]*' <file> \| head -1` | gọi `/me` trả 200 | bỏ qua mục 3.2, ghi rõ "chưa kiểm được" |
+| Khoá quản trị Race Jungle | `{{SKY_SEC_DIR}}/rj_admin_crm_secret.json` | đọc JSON `{email, password}` | đăng nhập trả `token` | dừng, báo thiếu khoá |
+| Token Meta | `{{SKY_SEC_DIR}}/meta_system_user_token_RJA_20260901.txt` | `grep -o 'EAA[A-Za-z0-9]*' <file> \| head -1` | gọi `/me` trả 200 | bỏ qua mục 3.2, ghi rõ "chưa kiểm được" |
 | Khoá Brevo | `.../RJ Marketing/Email & ZNS/RJ Birthday Mail/.brevo_key` | `cat \| tr -d '\n\r '` | `GET /v3/account` trả 200 | bỏ qua phần email |
 | Danh mục scheduled task | công cụ `list_triggers` | gọi trực tiếp | có trường `id` bắt đầu `trig_` | dừng mục 3.3 |
 | Đường dẫn tài sản công khai | `https://chat.racejungle.com/<tien-to-chien-dich>/` | `curl -o /dev/null -w "%{http_code}"` | 200 = còn, 404 = đã gỡ | hỏi người giao việc đường dẫn |
@@ -75,7 +75,7 @@ Khung đăng nhập dùng chung cho mọi script trong skill này:
 ```python
 import json, urllib.request, os
 B = "https://admin.racejungle.com/api/v1"
-c = json.load(open(os.path.expanduser("(thư mục khoá riêng trên máy)/rj_admin_crm_secret.json")))
+c = json.load(open(os.path.join(os.path.expanduser(os.environ.get("SKY_SEC_DIR", "~/Documents/Sky's SEC")), "rj_admin_crm_secret.json")))
 r = urllib.request.Request(B+"/auth/email/login",
         data=json.dumps({"email": c["email"], "password": c["password"]}).encode(),
         headers={"Content-Type": "application/json"})

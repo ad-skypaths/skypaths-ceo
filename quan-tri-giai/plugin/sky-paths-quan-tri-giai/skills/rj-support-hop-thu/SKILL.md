@@ -31,7 +31,7 @@ Thư mục gốc trên máy Tổng giám đốc:
 
 **Chạy mã lệnh**: `~/.rj-mailbox-venv/bin/python <tệp>` — **phải chạy trên máy Tổng giám đốc**, không chạy trong máy ảo đám mây (đường dẫn `/Users/dangduc/...` không tồn tại ở đó).
 
-**Khoá**: Gmail `(thư mục khoá riêng trên máy)/rj_mailbox_agent_sa.json`, phạm vi `gmail.modify`, dùng `.with_subject("support@racejungle.com")`. Hệ quản trị: `RJ App/RJ AI Skill/get-race-data/references/secret.local.json` — tệp này chứa `email` và `password`, **không** chứa khoá; phải `POST /auth/email/login` lấy mã thông hành.
+**Khoá**: Gmail `{{SKY_SEC_DIR}}/rj_mailbox_agent_sa.json`, phạm vi `gmail.modify`, dùng `.with_subject("support@racejungle.com")`. Hệ quản trị: `RJ App/RJ AI Skill/get-race-data/references/secret.local.json` — tệp này chứa `email` và `password`, **không** chứa khoá; phải `POST /auth/email/login` lấy mã thông hành.
 
 ---
 
@@ -59,9 +59,9 @@ Một luồng, một lượt, một thư. Đứt kết nối thì **tuyệt đ�
 
 | Ngân hàng | Số tài khoản | Chủ tài khoản |
 |---|---|---|
-| Vietcombank | (số tài khoản: xem tệp riêng) | Công ty Cổ phần Đường Đua Mới |
-| BIDV Mỹ Đình | (số tài khoản: xem tệp riêng) | Công ty Cổ phần Đường Đua Mới |
-| BIDV Mỹ Đình | (số tài khoản: xem tệp riêng) | Công ty Cổ phần Đường Đua Mới |
+| Vietcombank | {{SKY_SEC:STK_DDM_VIETCOMBANK}} | Công ty Cổ phần Đường Đua Mới |
+| BIDV Mỹ Đình | {{SKY_SEC:STK_DDM_BIDV_1}} | Công ty Cổ phần Đường Đua Mới |
+| BIDV Mỹ Đình | {{SKY_SEC:STK_DDM_BIDV_2}} | Công ty Cổ phần Đường Đua Mới |
 
 **Nhãn thư**: không bao giờ gắn `Đã xử lý` hoặc `Cho Tong giam doc quyet` hàng loạt bằng máy — đó là phán đoán của người, chỉ gắn từng ca sau khi đọc. **Không tự tạo nhãn mới** trừ thư quảng cáo chào hàng và thư lừa đảo; mã lệnh phải dừng nếu nhãn đích chưa tồn tại.
 

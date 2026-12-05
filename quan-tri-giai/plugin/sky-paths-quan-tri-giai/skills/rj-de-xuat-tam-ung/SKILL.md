@@ -60,7 +60,7 @@ Luôn dùng bản công cụ có số phiên bản lớn nhất trong thư mục
    - Soát lại: kính gửi Ban Giám đốc, chức danh Cố vấn, ô ký Giám đốc, không có số phiên bản trong nội dung, không có số tài khoản.
 6. **Dọn tệp:** bản cũ vào thư mục "Old …"; tệp tạm của LibreOffice (đuôi .tmp) vào `_to_delete`.
 7. **Trình anh Đức duyệt:** mở PDF ở ô bên, kèm đường dẫn bấm được tới tệp Word và PDF, liệt kê từng tờ với tổng và số đề nghị.
-8. **Chỉ gửi khi anh Đức bảo gửi.** Nơi gửi mặc định: Zalo "Chị Ngoan Kế Toán Sky" (Zalo cá nhân Đặng Đức trên Chrome) và thư tới ketoan@skypaths.vn, đồng gửi (email cá nhân: xem tệp riêng). Nếu tờ mới thay một tờ đã gửi, nói rõ tờ nào thay tờ nào.
+8. **Chỉ gửi khi anh Đức bảo gửi.** Nơi gửi mặc định: Zalo "Chị Ngoan Kế Toán Sky" (Zalo cá nhân Đặng Đức trên Chrome) và thư tới ketoan@skypaths.vn, đồng gửi {{SKY_SEC:EMAIL_GD_SKYPATHS}}. Nếu tờ mới thay một tờ đã gửi, nói rõ tờ nào thay tờ nào.
 
 ## 4. Nơi lưu tờ đã dựng
 

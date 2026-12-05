@@ -24,7 +24,7 @@ description: "GỬI MAIL HÀNG LOẠT qua Brevo, hai chế độ: chiến dịch
 | 4 | `NGUOI_GUI` — địa chỉ gửi, chọn theo mục 5.2 | `support@racejungle.com` |
 | 5 | `DANH_SACH` — `listId` đã có, hoặc đường dẫn tuyệt đối tới file CSV cần nạp | `5` hoặc `…/Danh sach chan email/….csv` |
 | 6 | `GIO_GUI` — giờ Việt Nam, hoặc `NGAY` | `09/09/2026 07:35` |
-| 7 | `MAIL_THU` — hộp thư của người duyệt | `(email cá nhân: xem tệp riêng)` |
+| 7 | `MAIL_THU` — hộp thư của người duyệt | `{{SKY_SEC:EMAIL_CHROME_TGD}}` |
 | 8 | `CAP_TINH_XAO` | `1` \| `2` \| `3` — **mặc định `3`**, xem mục 6 |
 
 ### ĐẦU RA CAM KẾT
@@ -46,7 +46,7 @@ Agent độc lập hoặc orchestrator. Skill **tự đủ** — mọi mã số 
 
 | Nguyên liệu | Nguồn chính xác | Cách kiểm đúng | Thiếu thì |
 |---|---|---|---|
-| Khoá Brevo v3 | `(thư mục khoá riêng trên máy)/.brevo_key` (dự phòng: `…/RJ Marketing/RJ MKT EMAIL/.brevo_key`) | `GET /v3/account` trả `email` của tài khoản | dừng, báo thiếu — **tuyệt đối không tạo khoá mới** |
+| Khoá Brevo v3 | `{{SKY_SEC_DIR}}/.brevo_key` (dự phòng: `…/RJ Marketing/RJ MKT EMAIL/.brevo_key`) | `GET /v3/account` trả `email` của tài khoản | dừng, báo thiếu — **tuyệt đối không tạo khoá mới** |
 | Thân mail | `NOI_DUNG` do người giao việc cung cấp | có đủ lời chào, thông điệp chính, nút bấm, chân trang | dừng, **không tự viết** |
 | Danh sách người nhận | `listId` có sẵn, hoặc CSV do người giao việc chỉ định | mục 3.2 | dừng, **không tự chọn danh sách** |
 | Bộ nhận diện Race Jungle | nền `#eef1ed` · đầu thư `#12352a` · màu nhấn cam `#e2622a` · bảng rộng 600px · CSS viết thẳng trong thẻ | mục 3.3 | dùng đúng bộ này, không đổi màu |
@@ -85,7 +85,7 @@ curl -s -X PUT https://api.brevo.com/v3/emailCampaigns/4 \
 # Gửi thử vào hộp thư người duyệt
 curl -s -X POST https://api.brevo.com/v3/emailCampaigns/4/sendTest \
   -H "api-key: $K" -H "Content-Type: application/json" \
-  -d '{"emailTo":["(email cá nhân: xem tệp riêng)"]}'
+  -d '{"emailTo":["{{SKY_SEC:EMAIL_CHROME_TGD}}"]}'
 
 # Đọc kết quả sau khi gửi
 curl -s "https://api.brevo.com/v3/emailCampaigns/4?statistics=globalStats" -H "api-key: $K"

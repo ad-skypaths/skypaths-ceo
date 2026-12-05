@@ -3,11 +3,11 @@
 Project CPJP2026 không đọc được bộ nhớ của project Race Jungle. Tài liệu này chép lại những gì mọi task của giải cần biết. Skill, plugin và kết nối (Gmail, Drive, Chrome, máy tính…) là của tài khoản nên dùng chung, không cần cài lại.
 
 ## 1. Người và pháp nhân
-- **Đặng Quang Đức** (anh Đức) — chủ giải. Trên tờ đề xuất tạm ứng, thanh toán gửi Sky Paths ghi chức danh **"Cố vấn"**. Zalo, điện thoại công ty: SDT_XEM_TEP_RIENG.
+- **Đặng Quang Đức** (anh Đức) — chủ giải. Trên tờ đề xuất tạm ứng, thanh toán gửi Sky Paths ghi chức danh **"Cố vấn"**. Zalo, điện thoại công ty: {{SKY_SEC:SDT_TGD}}.
 - **Công ty Cổ phần Sky Paths** — đứng tên tổ chức giải (đã mua bốn giải Ultra Trail Cao Bằng, Ultra Trail Hà Giang, Cúc Phương Jungle Paths, Fansipan Sky Paths từ Đường Đua Mới, hợp đồng 29–30/10/2026). Xuất hoá đơn: Công ty Cổ phần Sky Paths · SKY PATHS JSC. · mã số thuế 0111667649 · Số 153 Vũ Tông Phan, phường Thanh Xuân, thành phố Hà Nội. Gửi hoá đơn: Zalo 0383830356 và ketoan@skypaths.vn. Đứng tên ban tổ chức trên ITRA, UTMB.
-- **Công ty Cổ phần Đường Đua Mới** (pháp nhân Race Jungle): Tầng 2, V11-B09 Khu đô thị mới An Hưng, Phường Dương Nội, Thành phố Hà Nội; điện thoại SDT_XEM_TEP_RIENG.
-- **Hải Vĩ Đại** (Nguyễn Minh Hải) — Giám đốc Sky Paths. Mọi thư gửi anh Hải gửi CẢ HAI địa chỉ: (email cá nhân: xem tệp riêng) và (email cá nhân: xem tệp riêng).
-- **Chị Ngoan** — kế toán Sky Paths. Đề nghị thanh toán gửi qua Zalo và ketoan@skypaths.vn, đồng gửi (email cá nhân: xem tệp riêng).
+- **Công ty Cổ phần Đường Đua Mới** (pháp nhân Race Jungle): Tầng 2, V11-B09 Khu đô thị mới An Hưng, Phường Dương Nội, Thành phố Hà Nội; điện thoại {{SKY_SEC:SDT_TGD}}.
+- **Hải Vĩ Đại** (Nguyễn Minh Hải) — Giám đốc Sky Paths. Mọi thư gửi anh Hải gửi CẢ HAI địa chỉ: {{SKY_SEC:EMAIL_GD_SKYPATHS}} và {{SKY_SEC:EMAIL_CA_NHAN_GD_SKYPATHS}}.
+- **Chị Ngoan** — kế toán Sky Paths. Đề nghị thanh toán gửi qua Zalo và ketoan@skypaths.vn, đồng gửi {{SKY_SEC:EMAIL_GD_SKYPATHS}}.
 - **Lê Tiến Đức** (Zalo "D Lê Tiến Đức Runner", 0393 943 222) — đầu mối nhà tài trợ, bán vé đại lý.
 - **Lã Minh Lý** — hậu cần, mua sắm, thi công, tài chính, ký và thực thi hợp đồng tài trợ.
 - **Hoàng Hùng** — Vice Race Director (tính giờ, dữ liệu, thiết kế, hậu cần, thi công); hội thoại Telegram với Hùng do task VICE RD lo.
@@ -27,7 +27,7 @@ Project CPJP2026 không đọc được bộ nhớ của project Race Jungle. T�
 - Trước khi sửa tệp trên máy hay Drive: kiểm tệp có ai sửa sau lần cuối Claude làm không; khác thì hỏi anh Đức dùng bản nào.
 - GPX đã chia sẻ cho vận động viên không bao giờ đổi đường dẫn; cập nhật bằng Quản lý phiên bản của Google Drive, sau khi Race Director soát số.
 - Không ghi, không lưu số tài khoản ngân hàng, căn cước, hộ chiếu vào chat, bộ nhớ, tài liệu gửi ra ngoài.
-- Không in, chép, đưa nội dung tệp trong thư mục `Documents/(thư mục khoá riêng trên máy)/` vào bất kỳ đâu; không sửa tệp của My Orchestrator.
+- Không in, chép, đưa nội dung tệp trong thư mục `{{SKY_SEC_DIR}}/` vào bất kỳ đâu; không sửa tệp của My Orchestrator.
 - Xong việc trên trình duyệt thì đóng tab đã mở.
 
 ## 4. Luật gửi ra ngoài

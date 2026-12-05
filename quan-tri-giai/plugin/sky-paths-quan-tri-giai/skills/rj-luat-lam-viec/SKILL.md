@@ -75,3 +75,20 @@ Mỗi luồng (task) của một giải do một orchestrator ("o") điều ph�
 - Đọc theo đường rẻ nhất: tệp trong `00 Dieu phoi/` trước; chỉ mở cuộc trò chuyện của luồng khác (bằng Chrome, CHỈ ĐỌC, không gõ gì) khi hồ sơ thiếu thông tin, và ghi lại vào yêu cầu liên khối rằng hồ sơ đang thiếu.
 
 **Mỗi lần mở việc**, o đọc: bảng trạng thái → hồ sơ của các luồng nộp đầu vào cho mình → yêu cầu liên khối gửi tới mình. **Mỗi lần nộp kết quả**, o cập nhật: hồ sơ luồng của mình → dòng của mình trong bảng trạng thái → trả lời yêu cầu liên khối (nếu có) → báo Director theo khuôn: đã xong (đường dẫn) · chưa xong · cần luồng khác · cần chốt · đề xuất skill.
+
+## 12. Thông tin nhạy cảm nằm trong Sky's SEC, skill chỉ ghi biến (anh chốt 05/12/2026)
+
+Số tài khoản, số điện thoại, email cá nhân, tên và ngày sinh người bị loại trừ, cùng mọi tệp khoá đều nằm trong thư mục **Sky's SEC** trên máy. Mặc định thư mục là `~/Documents/Sky's SEC`; nếu đặt chỗ khác thì khai biến môi trường `SKY_SEC_DIR`. Skill, tài liệu và git chỉ ghi biến, không ghi giá trị thật.
+
+| Cách ghi trong skill | Nghĩa | Lấy giá trị ở đâu |
+|---|---|---|
+| `{{SKY_SEC_DIR}}/<tên tệp>` | Một tệp khoá, ví dụ `{{SKY_SEC_DIR}}/zalo_oa_secret.json` | Tệp cùng tên trong thư mục Sky's SEC |
+| `{{SKY_SEC:<TÊN BIẾN>}}` | Một giá trị, ví dụ `{{SKY_SEC:STK_DDM_BIDV_1}}` | Khoá cùng tên trong tệp `sky_sec.json` của thư mục Sky's SEC |
+
+Danh sách biến và tệp mẫu (giá trị giả): `references/sky_sec.example.json`.
+
+Khi dùng:
+1. Đọc giá trị ngay lúc làm việc. Không chép giá trị vào tài liệu, tin nhắn, bộ nhớ, git hay câu trả lời, trừ khi việc đó bắt buộc phải có số. Ví dụ: thư hướng dẫn khách chuyển khoản vào tài khoản công ty, và chỉ khi chủ giải đã duyệt.
+2. Số tài khoản cá nhân của Tổng giám đốc (`STK_CA_NHAN_TGD_*`) chỉ dùng để chặn. Tuyệt đối không đưa vào thân thư.
+3. Không có tệp hay thiếu biến: dừng việc cần số đó, báo chủ giải thiếu biến nào. Không đoán, không lấy số từ chỗ khác.
+4. Thêm thông tin nhạy cảm mới: thêm biến vào `sky_sec.json` trên máy, cập nhật `sky_sec.example.json` bằng giá trị giả, rồi trong skill chỉ ghi biến.

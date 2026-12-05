@@ -96,9 +96,23 @@ BENEFITS = [
   "Quay/chụp tại giải, hậu kỳ & bàn giao ảnh + clip gắn nhận diện.","Tư liệu tái sử dụng mọi kênh trong 12 tháng.","yt:MVwvakoghkk",True,None),
 ]
 # 4 đầu mối liên hệ (role, tên, email, sđt hiển thị, số quốc tế cho link)
+def _sky_sec():
+    """Đọc tệp khoá sky_sec.json trong thư mục Sky's SEC (đổi chỗ bằng biến môi trường SKY_SEC_DIR)."""
+    import os, json, sys
+    p = os.path.join(os.path.expanduser(os.environ.get("SKY_SEC_DIR", "~/Documents/Sky's SEC")), "sky_sec.json")
+    try:
+        return json.load(open(p, encoding="utf-8"))
+    except Exception:
+        print("CẢNH BÁO: không đọc được " + p + " - các giá trị lấy từ Sky's SEC sẽ để trống", file=sys.stderr)
+        return {}
+def _sdt(k):
+    d = __import__("re").sub(r"\D", "", _sky_sec().get(k, "") or "")
+    if d.startswith("84"): d = "0" + d[2:]
+    if len(d) < 10: return ("", "")
+    return ("+84 " + d[1:3] + " " + d[3:6] + " " + d[6:], "84" + d[1:])
 CONTACTS = [
- ("CEO","Mr Đặng Đức","ceo@racejungle.com","(số điện thoại: xem tệp riêng)","SDT_XEM_TEP_RIENG"),
- ("CMO","Ms Đông Anh","info@racejungle.com","(số điện thoại: xem tệp riêng)","SDT_XEM_TEP_RIENG"),
+ ("CEO","Mr Đặng Đức","ceo@racejungle.com",*_sdt("SDT_TGD")),
+ ("CMO","Ms Đông Anh","info@racejungle.com",*_sdt("SDT_CMO")),
 ]
 
 # ===================== DỮ LIỆU CHUẨN RJ (GIỐNG trang partner — dùng chung mọi nhãn) =====================

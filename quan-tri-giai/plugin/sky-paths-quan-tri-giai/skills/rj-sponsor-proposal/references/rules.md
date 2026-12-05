@@ -20,8 +20,8 @@ Từ 23/07/2026 trang liên hệ chỉ còn **hai đầu mối**. Trương Hoài
 
 | Vai trò | Tên | Thư điện tử | Điện thoại / Zalo / WhatsApp |
 |---|---|---|---|
-| Tổng giám đốc | Mr Đặng Đức | ceo@racejungle.com | (số điện thoại: xem tệp riêng) |
-| Giám đốc marketing | Ms Đông Anh | info@racejungle.com | (số điện thoại: xem tệp riêng) |
+| Tổng giám đốc | Mr Đặng Đức | ceo@racejungle.com | {{SKY_SEC:SDT_TGD}} |
+| Giám đốc marketing | Ms Đông Anh | info@racejungle.com | {{SKY_SEC:SDT_CMO}} |
 
 Số 333… chỉ là đường dây nóng cho vận động viên — KHÔNG dùng làm liên hệ trong hồ sơ tài trợ.
 

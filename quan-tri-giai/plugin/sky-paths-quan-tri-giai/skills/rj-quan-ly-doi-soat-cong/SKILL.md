@@ -17,7 +17,7 @@ Viết tiếng Việt có dấu, KHÔNG VIẾT TẮT. Mọi tài liệu có bả
 | RaceOffice (Worldsmarathons) | | khách QUỐC TẾ, giá EUR | | |
 | 5BIB | | đang thu hẹp, tranh chấp cổ phần | | ketoan@5bib.com |
 
-Cơ chế chung: cổng thu tiền trên nền tảng riêng, giữ phí dịch vụ, **hoàn phần còn lại cho Race Jungle** (iRace hoàn vào BIDV (số tài khoản: xem tệp riêng)). Hệ quản trị admin.racejungle.com KHÔNG có dữ liệu của bốn cổng iRace/ActiUp/Pace8/RaceOffice (trường `source` không mang tên cổng) — phải rút từ cổng rồi nhập tay.
+Cơ chế chung: cổng thu tiền trên nền tảng riêng, giữ phí dịch vụ, **hoàn phần còn lại cho Race Jungle** (iRace hoàn vào BIDV {{SKY_SEC:STK_DDM_BIDV_2}}). Hệ quản trị admin.racejungle.com KHÔNG có dữ liệu của bốn cổng iRace/ActiUp/Pace8/RaceOffice (trường `source` không mang tên cổng) — phải rút từ cổng rồi nhập tay.
 
 ## 1. Rút dữ liệu từng cổng (cần Chrome đã đăng nhập sẵn; KHÔNG tự gõ mật khẩu cổng bên thứ ba)
 
@@ -54,7 +54,7 @@ Cơ chế chung: cổng thu tiền trên nền tảng riêng, giữ phí dịch 
 
 ## 5. Mở hộp ac@/care@/m@ để đọc thư cổng (không phải ceo@)
 
-- Chạy TRÊN MÁY MAC qua Desktop Commander: `~/.rj-mailbox-venv/bin/python` + service account `Documents/(thư mục khoá riêng trên máy)/rj_mailbox_agent_sa.json`, **scope `https://www.googleapis.com/auth/gmail.modify`** (readonly CHƯA được uỷ quyền → unauthorized_client), `subject='<hộp>@racejungle.com'`. Máy ảo device_bash và container đám mây đều bị proxy chặn ra googleapis (403) — bắt buộc đi Desktop Commander.
+- Chạy TRÊN MÁY MAC qua Desktop Commander: `~/.rj-mailbox-venv/bin/python` + service account `{{SKY_SEC_DIR}}/rj_mailbox_agent_sa.json`, **scope `https://www.googleapis.com/auth/gmail.modify`** (readonly CHƯA được uỷ quyền → unauthorized_client), `subject='<hộp>@racejungle.com'`. Máy ảo device_bash và container đám mây đều bị proxy chặn ra googleapis (403) — bắt buộc đi Desktop Commander.
 
 ## 6. Nơi lưu
 

@@ -76,7 +76,7 @@ Khi Đức gửi ảnh vẽ tay hoặc tệp sửa một đoạn tuyến đã c�
 
 ### Tải phiên bản mới cho tệp GPX đã chia sẻ cho vận động viên
 
-Thư mục "GPX UTCB" của chủ mkt@skypaths.vn. Tài khoản Chrome (email cá nhân: xem tệp riêng) có quyền sửa, nên Claude tự làm được. Tài khoản kết nối Drive ceo@racejungle.com chỉ được xem.
+Thư mục "GPX UTCB" của chủ mkt@skypaths.vn. Tài khoản Chrome {{SKY_SEC:EMAIL_CHROME_TGD}} có quyền sửa, nên Claude tự làm được. Tài khoản kết nối Drive ceo@racejungle.com chỉ được xem.
 
 Cách tay: chuột phải vào tệp → Thông tin về tệp → Quản lý phiên bản → Tải phiên bản mới lên.
 
