@@ -138,9 +138,9 @@ Lọc, theo đúng thứ tự:
 
 Báo năm con số trước khi gửi: tổng dòng · số dòng thiếu họ tên · số trùng · số bị loại vì huỷ nhận · số bị loại vì danh sách chặn.
 
-Chế độ CHIEN_DICH: nạp tệp đã lọc vào một segment mới mang tên đợt (công cụ `create-segment`, rồi `create-contact` hoặc `create-contact-import`).
+Chế độ CHIEN_DICH: nạp tệp đã lọc vào một segment mới mang tên đợt (công cụ `create-segment`, rồi `create-contact` hoặc `create-contact-import`). Khi nạp, đổi tên cột: `EMAIL` → `email`, `FIRSTNAME` → `first_name`, `LASTNAME` → `last_name` (tên trường của Resend).
 
-**CỔNG KIỂM 3.2:** số địa chỉ sau lọc = tổng − trùng − huỷ nhận − chặn − trả về cứng (lệch không quá 5). Với segment: `list-contacts` theo segment đếm ra đúng số đó (lệch không quá 5).
+**CỔNG KIỂM 3.2:** số địa chỉ sau lọc = tổng − trùng − huỷ nhận − chặn − trả về cứng (lệch không quá 5). Với segment: `list-contacts` theo segment (tối đa 100 người mỗi lần, **lấy hết các trang**) đếm ra đúng số đó (lệch không quá 5).
 
 ### Bước 3.3 — Dựng thân thư theo bộ nhận diện
 
@@ -162,7 +162,9 @@ Bảng ngoài rộng 100%, bảng nội dung rộng 600px, căn giữa. Nền tr
 
 ### Bước 3.5 — Gửi thử và chờ duyệt
 
-Gửi **đúng thư sẽ gửi** (cùng tiêu đề, cùng thân, cùng địa chỉ gửi) vào `MAIL_THU` bằng công cụ MCP `send-email`, thêm `[THU] ` ở đầu tiêu đề. Rồi **dừng lại và hỏi**:
+Gửi **đúng thư sẽ gửi** (cùng tiêu đề, cùng thân, cùng địa chỉ gửi) vào `MAIL_THU` bằng công cụ MCP `send-email`, thêm `[THU] ` ở đầu tiêu đề.
+
+🔴 **BẪY:** các biến `{{{FIRST_NAME}}}`, `{{{LAST_NAME}}}`, `{{{EMAIL}}}`, `{{{RESEND_UNSUBSCRIBE_URL}}}` **chỉ được thay giá trị khi gửi bằng broadcast**. Gửi thư thử bằng `send-email` thì phải thay tay trước: họ tên bằng một người thật trong danh sách, đường dẫn huỷ nhận bằng `https://skypaths.vn` kèm ghi chú cho người duyệt "đường huỷ nhận chỉ chạy trong thư thật". Muốn thử đúng như thật thì gửi broadcast vào một segment thử chỉ có hộp thư người duyệt. Rồi **dừng lại và hỏi**:
 
 > Đã gửi thư thử vào `<MAIL_THU>`. Anh kiểm giúp: tiêu đề, lời chào có ra đủ họ tên không, các đường dẫn bấm có đúng không, thư có vào hộp chính hay vào thư rác. Anh duyệt thì tôi hẹn giờ gửi.
 
@@ -172,7 +174,7 @@ Gửi **đúng thư sẽ gửi** (cùng tiêu đề, cùng thân, cùng địa c
 
 ### Bước 3.6 — Gửi hoặc hẹn giờ
 
-- CHIEN_DICH: `send-broadcast` với giờ hẹn. Giờ Việt Nam = UTC + 7: gửi 07:35 ngày 09/09 giờ Việt Nam ⇒ `2026-09-09T00:35:00Z`. Gửi ngay thì bỏ giờ hẹn.
+- CHIEN_DICH: `send-broadcast` với giờ hẹn. Đã hẹn giờ mà cần sửa nội dung: `cancel-broadcast`, sửa bằng `update-broadcast`, gửi thư thử lại (bước 3.5), rồi `send-broadcast` hẹn đúng giờ cũ. Giờ Việt Nam = UTC + 7: gửi 07:35 ngày 09/09 giờ Việt Nam ⇒ `2026-09-09T00:35:00Z`. Gửi ngay thì bỏ giờ hẹn.
 - CA_NHAN_HOA: chạy lại công cụ mục 2.3 **có `--yes`** đúng giờ hẹn (dùng lịch tác vụ hẹn giờ nếu không chạy tay).
 
 **CỔNG KIỂM 3.6:** CHIEN_DICH: `get-broadcast` có `status` là `scheduled` (hoặc `sent`), giờ hẹn đổi ra giờ Việt Nam đúng `GIO_GUI`. CA_NHAN_HOA: nhật ký có dòng bắt đầu đúng giờ.
@@ -186,11 +188,12 @@ Sau khi gửi xong, lấy số từ Resend (`get-email-metrics`, `list-emails` l
 | Số gửi đi | số thư có mã thư (id) trả về |
 | Số tới nơi | trạng thái `delivered` |
 | Trả về cứng (địa chỉ chết) | trạng thái `bounced`, và **tỉ lệ phần trăm** |
+| Chậm tới nơi (giống "trả về mềm" của Brevo) | trạng thái `delivery_delayed` |
 | Báo là thư rác | trạng thái `complained` |
 | Số huỷ nhận | CHIEN_DICH: số người `unsubscribed` trong segment · CA_NHAN_HOA: số dòng mới trong sổ huỷ nhận |
 | Số lượt mở, nhấp | **chỉ có khi tên miền đã bật theo dõi mở và nhấp.** Tính đến 05/12/2026 tên miền skypaths.vn **chưa bật**; ghi "chưa đo", không ghi 0 |
 
-**CỔNG KIỂM 3.7:** tới nơi + trả về ≈ số gửi đi. Lệch lớn ⇒ số liệu chưa chốt, đợi thêm.
+**CỔNG KIỂM 3.7:** tới nơi + trả về + chậm tới nơi ≈ số gửi đi. Lệch lớn ⇒ số liệu chưa chốt, đợi thêm.
 
 ---
 
