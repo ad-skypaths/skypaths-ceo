@@ -1,6 +1,9 @@
-# sky-paths-quan-tri-giai (bản 1.1.1, 05/12/2026)
+# sky-paths-quan-tri-giai (bản 1.1.2, 05/12/2026)
 
 Từ bản 1.1.0, plugin do phiên **[DẠY AI] HỆ THỐNG** giữ và sửa (chủ kho giao ngày 05/12/2026).
+
+## Bản 1.1.2 (05/12/2026) — chữ ký hộp hỗ trợ là Sky Paths
+- `sky-hop-thu-ho-tro`: chữ ký thư trả lời khách đổi từ "Bộ phận hỗ trợ Race Jungle" thành **"Bộ phận hỗ trợ Sky Paths"** (bản tiếng Anh: "Sky Paths Support Team"). Khuôn thư và mã gửi thư nằm trên máy Mac còn ghi tên cũ thì sửa theo khi dùng tới.
 
 ## Bản 1.1.1 (05/12/2026) — tên người gửi thư là Sky Paths
 - Mọi thư gửi qua Resend dùng tên người gửi `Sky Paths <support@skypaths.vn>` (anh chốt 05/12/2026): `sky-gui-mail-hang-loat-resend` lên bản 2.1, thư xác nhận đăng ký của `sky-tao-dang-ky-van-dong-vien`.

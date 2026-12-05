@@ -225,9 +225,9 @@ Mỗi lượt quét còn phải **rà lại những luồng mà bộ phận hỗ
 
 Mọi thư gửi ra phải dùng khuôn, **ngắn gọn, có bảng biểu, trình bày đẹp, không lặp ý**, và **hiển thị được trên điện thoại** (có khối `@media` cho dưới 600 và dưới 420 điểm ảnh).
 
-Chữ ký chuẩn sáu dòng, bản tiếng Anh khớp từng dòng:
+Chữ ký chuẩn sáu dòng, bản tiếng Anh khớp từng dòng (dòng thứ hai bản tiếng Anh: **Sky Paths Support Team**). Từ 05/12/2026 anh chốt tên bộ phận là **Bộ phận hỗ trợ Sky Paths**; khuôn thư và mã gửi thư trên máy còn ghi "Race Jungle" thì sửa theo khi dùng tới:
 
-> Trân trọng, / **Bộ phận hỗ trợ Race Jungle** / Điện thoại: (+84) 33 355 4242 / Thư điện tử: support@skypaths.vn / Zalo Official Account: zalo.me/racejungle / Hướng dẫn đầy đủ: racejungle.com
+> Trân trọng, / **Bộ phận hỗ trợ Sky Paths** / Điện thoại: (+84) 33 355 4242 / Thư điện tử: support@skypaths.vn / Zalo Official Account: zalo.me/racejungle / Hướng dẫn đầy đủ: racejungle.com
 
 Dòng *"Hệ thống support được hỗ trợ bởi AI Agents"* có mặt ở **mọi** thư, giữ nguyên cách trình bày: cỡ chữ 50%, màu `#B6BBC0`, không in đậm, không đường kẻ. **Không tự ý đổi cỡ chữ hay thêm đường kẻ.**
 
