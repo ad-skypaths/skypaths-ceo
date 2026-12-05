@@ -42,7 +42,7 @@ description: "Luật chung mọi khối Race Jungle phải đọc trước khi l
 ## 7. Trình bày
 - Chân trang chỉ: tên tài liệu, phiên bản, ngày, số trang. Không tên, không số cá nhân của chủ giải; không ghi "anh X chốt".
 - Đường dây nóng chính thức của giải được in.
-- Đúng bộ Key Visual "CHUAN" của giải; giải chưa có thì dùng logo của chính giải, ghi "chưa có bộ nhận diện chính thức".
+- Mọi tài liệu phát hành theo đúng bộ Key Visual "CHUAN" của giải và qua cổng kiểm ở mục 13.
 
 ## 8. Hợp đồng và pháp nhân
 - Hợp đồng luôn sửa từ khuôn đã ký, không tự viết mới; chỗ chưa biết tô vàng.
@@ -92,3 +92,22 @@ Khi dùng:
 2. Số tài khoản cá nhân của Tổng giám đốc (`STK_CA_NHAN_TGD_*`) chỉ dùng để chặn. Tuyệt đối không đưa vào thân thư.
 3. Không có tệp hay thiếu biến: dừng việc cần số đó, báo chủ giải thiếu biến nào. Không đoán, không lấy số từ chỗ khác.
 4. Thêm thông tin nhạy cảm mới: thêm biến vào `sky_sec.json` trên máy, cập nhật `sky_sec.example.json` bằng giá trị giả, rồi trong skill chỉ ghi biến.
+
+## 13. Key Visual bắt buộc cho mọi tài liệu phát hành (anh chốt 05/12/2026)
+
+**Tài liệu phát hành** là mọi thứ ra khỏi luồng làm việc để người khác đọc, in, đăng hoặc dùng. Ví dụ: ấn phẩm in, poster, bài đăng, quảng cáo, trang web, landing page, thư và tin hàng loạt, hồ sơ tài trợ, báo giá, sổ tay, thẻ giao việc, biểu đồ cung đường, bảng trạm, thẻ, biển, bib, báo cáo PDF nộp chủ giải, tài liệu gửi đối tác, nhà tài trợ, cơ quan, vận động viên, nhân sự.
+
+1. **Một nguồn duy nhất:** bộ Key Visual "CHUAN" của đúng giải đó, nạp qua sổ đăng ký và `kv_nap.py` của skill sky-design-1-kv. Logo, màu, phông, hoạ tiết, bố cục mẫu đều lấy từ tệp kê khai `kv_manifest.json`. Không tự chọn màu, phông; không cắt ảnh Key Visual; không mượn Key Visual của giải khác hay năm khác.
+2. **Chưa có bộ CHUAN hoặc thiếu linh kiện:** dừng, ghi yêu cầu liên khối gửi DESIGN (sky-design-1-kv chế độ B). Không phát hành bản tự chế. Riêng việc khẩn mà chủ giải đã cho phép: dùng logo chính của giải và ghi "chưa có bộ nhận diện chính thức".
+3. **Tài liệu không gắn một giải** (báo giá công ty, công văn, hồ sơ năng lực): dùng bộ nhận diện của pháp nhân phát hành (Sky Paths hoặc Race Jungle). Chưa có bộ chuẩn của pháp nhân thì hỏi chủ giải.
+4. **Logo nhà tài trợ:** đúng hạng, đúng vị trí theo ma trận quyền lợi (sky-design-6-sponsor-art), không đặt lên vùng cấm của Key Visual.
+5. **Bản in nền trắng:** chỉ giữ đường kẻ và nền dòng tiêu đề theo Key Visual.
+6. **Cổng kiểm trước khi phát hành.** Người làm tự kiểm trước, rồi người soát kiểm lại: Race Director cho khối vận hành, Business Director cho khối kinh doanh, DESIGN khi cần đo. Kết quả ĐẠT hoặc CHƯA ĐẠT ghi vào hồ sơ luồng. Các mục kiểm:
+   - logo đúng bản, đúng nền, không méo, đủ vùng an toàn, không nhỏ hơn cỡ nhỏ nhất;
+   - mọi mã màu thuộc bảng màu, không có màu cấm, không vượt trần tỷ lệ phần tối;
+   - đúng phông Key Visual, chữ có dấu hiển thị đúng;
+   - không dùng thứ trong danh mục `khong_dung` (dãy số cự ly, ngày cũ, logo nhà tài trợ cũ);
+   - đúng bố cục mẫu theo khổ giấy hoặc kích thước.
+
+   CHƯA ĐẠT thì không phát hành, không gửi, không in, không đăng.
+7. **Bản nháp làm việc nội bộ giữa các luồng** (tệp .md, bảng tính đang làm) chưa cần Key Visual. Khi xuất PDF, ảnh, in, đăng hoặc gửi ra ngoài thì phải qua cổng kiểm ở điểm 6.

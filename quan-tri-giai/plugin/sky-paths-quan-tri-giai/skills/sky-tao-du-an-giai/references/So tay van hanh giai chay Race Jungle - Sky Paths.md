@@ -427,6 +427,7 @@ Sau giải có năm dòng việc chạy song song trong 30 ngày; việc cùng c
 - Nói và viết "giờ COT" thay "giờ cắt"; giờ COT là giờ muộn nhất phải RỜI trạm.
 - Tài liệu gửi ra ngoài không có số phiên bản và không ghi "anh Đức chốt"; số phiên bản chỉ nằm ở cuối tên tệp.
 - Tin Zalo: mỗi ý một dòng có gạch đầu dòng, xuống dòng bằng Shift+Enter.
+- Mọi tài liệu phát hành (in, đăng, gửi người ngoài luồng, nộp chủ giải bằng PDF hay ảnh) theo đúng bộ Key Visual "CHUAN" của giải, nạp qua sky-design-1-kv, và qua cổng kiểm Key Visual trước khi phát hành (luật đầy đủ: sky-luat-lam-viec mục 13). Chưa có bộ chuẩn thì dừng, xin DESIGN bóc tách, không tự chế.
 
 **Tệp và dữ liệu**
 

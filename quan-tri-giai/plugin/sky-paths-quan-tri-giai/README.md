@@ -1,4 +1,7 @@
-# sky-paths-quan-tri-giai (bản 1.0.0, 05/12/2026)
+# sky-paths-quan-tri-giai (bản 1.0.1, 05/12/2026)
+
+## Bản 1.0.1 (05/12/2026)
+- Thêm luật Key Visual bắt buộc cho mọi tài liệu phát hành: sky-luat-lam-viec mục 13 (một nguồn duy nhất là bộ Key Visual "CHUAN" nạp qua sky-design-1-kv, chưa có bộ thì dừng xin DESIGN, cổng kiểm năm mục trước khi phát hành). Race Director thêm điểm soát 5.11; Business Director thêm vào mục 8 Luật chung; sổ tay thêm vào Luật chung cho mọi khối.
 
 ## Bản 1.0.0 (05/12/2026)
 - Toàn bộ câu chữ tiếng Anh trong 58 skill đã đổi sang tiếng Việt, sát nghĩa và gọn. Giữ nguyên: mã chạy (lệnh, đường dẫn, tên trường, khoá), từ nghề quen dùng (checkpoint, DNF, KV, GPX, landing page, deploy, booth, bib, dropbag, token...), tên riêng, và nội dung tiếng Anh viết cho khách nước ngoài hoặc nhà tài trợ.

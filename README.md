@@ -6,10 +6,10 @@ Kho lưu trữ lâu dài các phiên [DẠY AI] của Sky Paths / Race Jungle. L
 
 - [BANG PHIEN DAY AI.md](BANG%20PHIEN%20DAY%20AI.md): phiên nào đang dạy gì, bản mới nhất, đang chờ gì
 - [quan-tri-giai/](quan-tri-giai/): phiên [DẠY AI] QUẢN TRỊ GIẢI
-  - `plugin/sky-paths-quan-tri-giai/`: mã nguồn plugin bản 1.0.0 (tiếng Việt, tên skill tiền tố sky-)
-  - `plugin/sky-paths-quan-tri-giai_20261205_v1.0.0.plugin`: tệp đóng gói để tải lên claude.ai; các bản cũ ở `plugin/Old Plugin/`
+  - `plugin/sky-paths-quan-tri-giai/`: mã nguồn plugin bản 1.0.1 (tiếng Việt, tên skill tiền tố sky-, luật Key Visual cho mọi tài liệu phát hành)
+  - `plugin/sky-paths-quan-tri-giai_20261205_v1.0.1.plugin`: tệp đóng gói để tải lên claude.ai; các bản cũ ở `plugin/Old Plugin/`
   - `quy-trinh/`: tài liệu luồng vận hành, các o và báo cáo Giám đốc (bản 4); bản cũ ở `Old Luong van hanh/`
-  - `prompt-mo-luong/`: câu lệnh mở luồng cho giải (bản 3); bản cũ ở `Old Prompt mo luong/`
+  - `prompt-mo-luong/`: câu lệnh mở luồng cho giải (bản 3) và lệnh cập nhật plugin trên máy Mac (bản 2); bản cũ ở `Old Prompt mo luong/`
   - `loi-mo-luong/`: 50 lời mở luồng UTHG và CPJP (bản 1, đã cũ, dùng câu lệnh bản 2 thay)
   - `hop-trien-khai/05122026/`: bài dạy luồng Đường đua chuẩn Cao Bằng, lệnh Race Director
 - [kinh-doanh/](kinh-doanh/): phiên [DẠY AI] KINH DOANH

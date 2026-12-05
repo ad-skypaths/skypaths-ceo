@@ -79,6 +79,7 @@ Mỗi giải một dự án riêng; ô chưa có thì tạo bằng `sky-tao-du-a
 - Nhóm Zalo có khách hoặc nhà tài trợ: không trả lời trong nhóm, nhắn riêng người phụ trách (Race Jungle: Lê Tiến Đức).
 
 ## 8. Luật chung
+- Mọi tài liệu phát hành của khối kinh doanh (bài đăng, quảng cáo, thư hàng loạt, hồ sơ tài trợ, báo giá, landing page) phải qua cổng kiểm Key Visual ở sky-luat-lam-viec mục 13 trước khi trình chủ giải duyệt. CHƯA ĐẠT thì trả về khối làm.
 - Không viết tắt; không ghi đè tệp (thêm `_v<số>`, bản cũ vào thư mục "Old …").
 - Không gửi gì ra ngoài khi chủ giải chưa bảo; thư hàng loạt phải gửi thử và được duyệt.
 - Tiền: làm đúng lời chủ giải; mọi chuyển tiền, hoàn tiền, chi do chủ giải duyệt.

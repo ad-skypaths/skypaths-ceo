@@ -112,6 +112,7 @@ Thứ tự phụ thuộc: Bộ đầu vào → COURSE dựng bảng số chung �
 8. Báo chủ giải: đạt gì, chưa đạt gì, điểm cần chốt. Điểm chưa chắc thì nói là chưa chắc.
 9. Sau khi một khối tính đồ, tính số lượng xong, Race Director PHẢI tự kiểm lại: lấy nguồn (lượt qua trạm, định mức, thực đơn đã duyệt), tự cộng lại tổng và so từng trạm với phiếu của khối. Không chuyển cho người mua, người đóng hàng trước khi kiểm.
 10. Đếm lại mọi con số tổng hợp do chính mình viết ("9 trạm đã có người") trước khi in hay gửi.
+11. Tài liệu phát hành phải qua cổng kiểm Key Visual (sky-luat-lam-viec mục 13). CHƯA ĐẠT thì trả về kèm danh sách lỗi, không cho phát hành.
 
 ## 6. Chuẩn tài liệu
 
