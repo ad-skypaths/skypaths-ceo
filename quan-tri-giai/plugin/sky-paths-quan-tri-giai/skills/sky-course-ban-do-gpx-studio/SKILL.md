@@ -1,6 +1,6 @@
 ---
 name: "sky-course-ban-do-gpx-studio"
-description: "Làm bản đồ cung đường và tệp GPS giải chạy Race Jungle bằng gpx.studio/app cùng các script đọc, ghép GPS. Dùng khi vẽ, sửa, ghép, cắt tuyến, gắn checkpoint, tính độ cao leo."
+description: "Làm bản đồ cung đường và tệp GPS giải chạy Race Jungle bằng gpx.studio/app cùng các script đọc, ghép GPS. Dùng khi vẽ, sửa, ghép, cắt tuyến, gắn checkpoint, tính độ cao leo, dựng hoặc cập nhật bản đồ My Maps (bắt buộc có lớp checkpoint có tên)."
 ---
 
 # Bản đồ cung đường và tệp GPS giải chạy (lớp Đường đua — task "[p] RJ P - Layer: Course")
@@ -68,11 +68,24 @@ Khi Đức gửi ảnh vẽ tay hoặc tệp sửa một đoạn tuyến đã c�
    Nếu giờ mở trạm tính ra khác giờ đã gửi ra ngoài, giữ giờ cũ và hỏi Đức.
 5. **Soát độc lập** bằng một agent trước khi đưa ra ngoài.
 6. **Lưu máy.** Bản mới có số phiên bản; bản cũ chuyển vào thư mục Old.
-7. **Cập nhật ba bản đồ My Maps**, giữ đường dẫn cũ:
+7. **Cập nhật ba bản đồ My Maps**, giữ đường dẫn cũ, theo đúng mục 5B:
    - Ba bản đồ: Prepare, Public, Đánh dấu đường.
+   - Kiểm lại lớp checkpoint có tên theo mục 5B; trạm dời chỗ thì dời điểm, giữ tên.
    - Thay lớp đường: xoá lớp cũ → Thêm lớp → Nhập từ tệp KMZ đã đưa lên Drive. Lệnh "Nhập lại → Thay thế" lỗi với lớp tạo từ KML.
    - Đổi tên lớp "Đường chạy 160KM" và đổi màu đỏ trên Public và Đánh dấu đường.
    - Sửa số ki lô mét trong mô tả các trạm và các biển chỉ đường bằng JavaScript, mỗi lần khoảng 4 điểm.
+
+## 5B. Hồ sơ đường chạy trên My Maps: BẮT BUỘC có checkpoint có tên (chủ giải chốt 06/12/2026)
+
+Mẫu: các bản đồ Prepare và Public của Ultra Trail Cao Bằng. Áp cho cả ba bản đồ của mỗi giải: **Prepare** (nội bộ), **Public** (công khai), **Đánh dấu đường**.
+
+1. Mỗi bản đồ có lớp đường chạy (mỗi cự ly một lớp hoặc một nét, đặt tên theo cự ly) VÀ một lớp **Checkpoint** riêng. Không có lớp Checkpoint thì bản đồ CHƯA đạt, không gửi đường dẫn ra ngoài.
+2. Mọi trạm của mọi cự ly đều phải có điểm trên lớp Checkpoint, kể cả trạm riêng của cự ly ngắn và trạm đi qua nhiều lần (một điểm cho một trạm). Thêm điểm **START** và **FINISH**; xuất phát và về đích chung chỗ thì một điểm tên `START / FINISH`.
+3. **Tên điểm chỉ ghi mã trạm**: `CP1`, `CP2`, `CP4`… (trạm riêng cự ly ngắn giữ mã của nó, ví dụ `CP1.1`). Không để tên mặc định như "Điểm 1", "Untitled", tên tệp hay toạ độ. Phần mô tả không bắt buộc.
+4. Toạ độ điểm lấy từ tệp checkpoint bản mới nhất `<GIẢI><NĂM>_Checkpoint_v<n>.gpx`, không chấm tay trên bản đồ. Điểm phải cách tuyến không quá 200 mét.
+5. Nhập nhanh: đưa tệp checkpoint (GPX hoặc KML) vào lớp Checkpoint bằng Nhập; nhập xong soát tên từng điểm đúng mã trạm, sửa tên nào sai.
+6. Bản Public không ghi số điện thoại, tên chủ nhà hay ghi chú nội bộ trên điểm.
+7. Kiểm trước khi báo xong: đếm số điểm trên lớp Checkpoint bằng số trạm trong bảng trạm cộng START và FINISH; mở ngẫu nhiên vài điểm xem tên đúng mã. Ghi kết quả đếm vào báo cáo.
 
 ### Tải phiên bản mới cho tệp GPX đã chia sẻ cho vận động viên
 

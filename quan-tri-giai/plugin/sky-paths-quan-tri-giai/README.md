@@ -1,6 +1,15 @@
-# sky-paths-quan-tri-giai (bản 1.1.5, 06/12/2026)
+# sky-paths-quan-tri-giai (bản 1.1.6, 06/12/2026)
 
 Từ bản 1.1.0, plugin do phiên **[DẠY AI] HỆ THỐNG** giữ và sửa (chủ kho giao ngày 05/12/2026).
+
+## Bản 1.1.6 (06/12/2026) — My Maps bắt buộc có checkpoint có tên
+- `sky-course-ban-do-gpx-studio` thêm mục 5B (chủ giải chốt 06/12/2026, mẫu là bản đồ Prepare và Public của Cao Bằng):
+  - cả ba bản đồ Prepare, Public, Đánh dấu đường phải có lớp Checkpoint riêng;
+  - mọi trạm của mọi cự ly một điểm, thêm START và FINISH;
+  - tên điểm chỉ ghi mã trạm (`CP1`, `CP4`, `CP1.1`), mô tả không bắt buộc;
+  - toạ độ lấy từ tệp checkpoint bản mới nhất; bản Public không ghi thông tin nội bộ;
+  - đếm điểm khớp bảng trạm trước khi báo xong.
+- Sổ tay vận hành, bước 10 của Đường đua: ghi rõ yêu cầu trên.
 
 ## Bản 1.1.5 (06/12/2026) — chốt tạm khung nhân sự, đổi chỗ Sky's SEC
 - **Thư mục Sky's SEC mặc định đổi thành `~/Documents/Sky Paths/[DẠY AI]/Sky's SEC`** (anh chốt 06/12/2026). Đã sửa ở:
