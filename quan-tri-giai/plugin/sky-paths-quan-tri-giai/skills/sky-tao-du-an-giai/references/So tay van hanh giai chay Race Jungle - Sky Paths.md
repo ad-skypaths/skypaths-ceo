@@ -137,7 +137,7 @@ Tác dụng: biến tệp GPS thành tuyến, trạm, giờ COT, dịch vụ tr�
 | 7 | Đánh dấu đường, biển chỉ dẫn dưới 30 tấm tại chỗ quan trọng, dấu đánh đường phản quang | Thẻ đội đánh dấu | rj-course-marker, rj-posm-signage |
 | 8 | Dựng trạm, thu dọn sau giải | Danh mục dựng trạm | rj-course-setup, rj-logistic-clean |
 | 9 | Quét cuối: người quét đi sau người cuối mỗi cự ly, báo qua trạm | Thẻ đội quét | rj-course-sweep |
-| 10 | Nhập bản đồ nội bộ và công khai (Prepare, Public, Đánh dấu đường), BẮT BUỘC có lớp Checkpoint, mỗi trạm một điểm tên đúng mã (CP1, CP2…, START, FINISH); cập nhật GPX đã chia sẻ bằng chức năng phiên bản, không đổi đường dẫn | My Maps có checkpoint có tên, GPX | sky-course-ban-do-gpx-studio |
+| 10 | Nhập bản đồ nội bộ và công khai (Prepare, Public, Đánh dấu đường), BẮT BUỘC có lớp Checkpoint: tên trạm đủ vị trí (`CP4 - Giốc Rùng`), biểu tượng mỗi trạm là hình có chữ mã trạm (CP4), không dùng chấm giống nhau; cập nhật GPX đã chia sẻ bằng chức năng phiên bản, không đổi đường dẫn | My Maps có checkpoint tên đủ vị trí và biểu tượng có chữ, GPX | sky-course-ban-do-gpx-studio |
 
 ### Hậu cần (LOGISTIC-ORCHES)
 

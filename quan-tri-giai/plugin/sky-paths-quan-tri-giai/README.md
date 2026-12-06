@@ -1,8 +1,16 @@
-# sky-paths-quan-tri-giai (bản 1.1.6, 06/12/2026)
+# sky-paths-quan-tri-giai (bản 1.1.7, 06/12/2026)
 
 Từ bản 1.1.0, plugin do phiên **[DẠY AI] HỆ THỐNG** giữ và sửa (chủ kho giao ngày 05/12/2026).
 
-## Bản 1.1.6 (06/12/2026) — My Maps bắt buộc có checkpoint có tên
+## Bản 1.1.7 (06/12/2026) — sửa luật My Maps của 1.1.6 theo đúng ý chủ giải
+- Bản 1.1.6 hiểu sai: ghi tên điểm chỉ mã trạm và vẫn để chấm giống nhau. Chủ giải chốt lại:
+  1. Tên trạm trên MỌI bảng biểu, sản phẩm và My Maps phải có cả vị trí, như UTCB: `CP4 - Giốc Rùng`.
+  2. Trên My Maps, biểu tượng mỗi trạm là hình có chữ mã trạm (CP3, CP4…), không dùng chấm giống nhau cho mọi trạm.
+- `sky-course-ban-do-gpx-studio`: viết lại mục 5B; thêm `scripts/tao_icon_checkpoint.py` tạo hình có chữ theo màu và phông bộ nhận diện của giải.
+- `sky-course-lam-duong-chay`: luật tên trạm ghi rõ áp cho mọi bảng biểu và sản phẩm.
+- Sổ tay vận hành, bước 10 phần Đường đua: sửa theo luật mới.
+
+## Bản 1.1.6 (06/12/2026, đã thay bằng 1.1.7) — My Maps bắt buộc có checkpoint có tên
 - `sky-course-ban-do-gpx-studio` thêm mục 5B (chủ giải chốt 06/12/2026, mẫu là bản đồ Prepare và Public của Cao Bằng):
   - cả ba bản đồ Prepare, Public, Đánh dấu đường phải có lớp Checkpoint riêng;
   - mọi trạm của mọi cự ly một điểm, thêm START và FINISH;

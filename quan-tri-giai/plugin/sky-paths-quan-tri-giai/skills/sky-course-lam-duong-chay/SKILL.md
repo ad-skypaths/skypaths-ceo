@@ -134,7 +134,7 @@ Thư mục sâu quá 7 tầng thì không chuyển tệp vào phiên được (t
 
 - **LỖI ĐÃ MẮC, ĐỨC BẮT:** tệp "Main Checkpoint" chỉ có trạm chính. Trạm riêng của cự ly ngắn (Cao Bằng: CP1.1 của 10KM, CP2.1 của 25KM) nằm BÊN TRONG tệp tuyến. Phải đọc điểm của MỌI tệp, không chỉ tệp checkpoint chung.
 - Điểm bắt đầu bằng chữ M là của 160KM và 100KM, làm riêng.
-- Tên trạm chuẩn hoá một kiểu: `CP4 - Giốc Rùng`. Trạm chưa có tên địa danh thì tra theo toạ độ (công cụ reverse_geocode) rồi báo Đức là tên đề xuất.
+- Tên trạm chuẩn hoá một kiểu: `CP4 - Giốc Rùng`, dùng ĐỦ mã và vị trí trên MỌI bảng biểu và sản phẩm (bảng trạm, bảng đọc hiểu, biểu đồ, thẻ trạm, GPX, My Maps), như UTCB; không ghi riêng `CP4`. Trạm chưa có tên địa danh thì tra theo toạ độ (công cụ reverse_geocode) rồi báo Đức là tên đề xuất.
 - Trạm phải nằm cách tuyến dưới 200 mét; một trạm có thể bị đi qua nhiều lần.
 
 ## Việc 3 — Ghép GPS phát vận động viên

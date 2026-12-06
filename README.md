@@ -6,15 +6,15 @@ Kho lưu trữ lâu dài các phiên [DẠY AI] của Sky Paths / Race Jungle. L
 
 - [BANG PHIEN DAY AI.md](BANG%20PHIEN%20DAY%20AI.md): phiên nào đang dạy gì, bản mới nhất, đang chờ gì
 - [quan-tri-giai/](quan-tri-giai/): phiên [DẠY AI] QUẢN TRỊ GIẢI
-  - `plugin/sky-paths-quan-tri-giai/`: mã nguồn plugin bản 1.1.6 (phiên HỆ THỐNG giữ)
+  - `plugin/sky-paths-quan-tri-giai/`: mã nguồn plugin bản 1.1.7 (phiên HỆ THỐNG giữ)
   - `plugin/PHIEN BAN PLUGIN MOI NHAT.md`: số bản mới nhất, mọi luồng kiểm trước khi dùng
-  - `plugin/sky-paths-quan-tri-giai_20261206_v1.1.6.plugin`: tệp đóng gói để tải lên claude.ai; các bản cũ ở `plugin/Old Plugin/`
+  - `plugin/sky-paths-quan-tri-giai_20261206_v1.1.7.plugin`: tệp đóng gói để tải lên claude.ai; các bản cũ ở `plugin/Old Plugin/`
   - `quy-trinh/`: tài liệu luồng vận hành, các o và báo cáo Giám đốc (bản 5); bản cũ ở `Old Luong van hanh/`
-  - `prompt-mo-luong/`: câu lệnh mở luồng cho giải (bản 4) và lệnh cập nhật plugin trên máy Mac (bản 6); bản cũ ở `Old Prompt mo luong/`
+  - `prompt-mo-luong/`: câu lệnh mở luồng cho giải (bản 4) và lệnh cập nhật plugin trên máy Mac (bản 7); bản cũ ở `Old Prompt mo luong/`
   - `loi-mo-luong/`: 50 lời mở luồng UTHG và CPJP (bản 2); bản cũ ở `Old Loi mo luong/`
   - `de-xuat/`: đề xuất chờ hoặc đã duyệt (khung nhân sự triển khai bản 2); bản cũ ở `Old De xuat/`
-  - `hop-trien-khai/05122026/`: bài dạy luồng Đường đua chuẩn Cao Bằng (bản 3), lệnh Race Director; bản cũ ở `Old Bai day COURSE/`
-  - `hop-trien-khai/06122026/`: lệnh làm lại My Maps có checkpoint cho COURSE UTHG và CPJP
+  - `hop-trien-khai/05122026/`: bài dạy luồng Đường đua chuẩn Cao Bằng (bản 4), lệnh Race Director; bản cũ ở `Old Bai day COURSE/`
+  - `hop-trien-khai/06122026/`: lệnh tên trạm đủ vị trí và biểu tượng CP trên My Maps cho COURSE UTHG và CPJP (bản 2); bản cũ ở `Old Lenh My Maps/`
 - [kinh-doanh/](kinh-doanh/): phiên [DẠY AI] KINH DOANH
 - [chung/](chung/): tài liệu dùng chung
 - `yeu-cau-lien-phien/`: yêu cầu phiên này gửi phiên kia

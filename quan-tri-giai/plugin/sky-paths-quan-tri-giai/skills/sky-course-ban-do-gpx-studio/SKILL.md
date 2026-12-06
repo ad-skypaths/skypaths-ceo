@@ -1,6 +1,6 @@
 ---
 name: "sky-course-ban-do-gpx-studio"
-description: "Làm bản đồ cung đường và tệp GPS giải chạy Race Jungle bằng gpx.studio/app cùng các script đọc, ghép GPS. Dùng khi vẽ, sửa, ghép, cắt tuyến, gắn checkpoint, tính độ cao leo, dựng hoặc cập nhật bản đồ My Maps (bắt buộc có lớp checkpoint có tên)."
+description: "Làm bản đồ cung đường và tệp GPS giải chạy Race Jungle bằng gpx.studio/app cùng các script đọc, ghép GPS. Dùng khi vẽ, sửa, ghép, cắt tuyến, gắn checkpoint, tính độ cao leo, dựng hoặc cập nhật bản đồ My Maps (trạm tên đủ vị trí, biểu tượng có chữ CP)."
 ---
 
 # Bản đồ cung đường và tệp GPS giải chạy (lớp Đường đua — task "[p] RJ P - Layer: Course")
@@ -35,7 +35,7 @@ Danh sách đủ mười sáu việc nằm trong bộ nhớ task `rj-p-layer-cou
 1. **Lấy mẫu UTMB** (ví dụ chiangmai.utmb.world/races/CHIANGDAO160). Từ trang cự ly lấy tệp GPS có trạm và ảnh bảng thời gian giới hạn.
 2. **Kiểm kê GPS của giải trên máy Đức.** Tìm `*.gpx`, `*.kml`, `*.kmz` trong Downloads, Documents, Shared drives. Chọn bộ có ngày sửa MỚI NHẤT. Hỏi Đức nếu hai bộ cùng tên.
 3. **Dò checkpoint trên từng tuyến**: điểm checkpoint cách tuyến dưới hoặc bằng 200 mét thì tính là đi qua. Một trạm có thể đi qua NHIỀU lần.
-4. **Ghép**: một tuyến, một đoạn liền, độ cao từng điểm; điểm START (cờ xanh), các CP (cờ xanh dương), FINISH (cờ đỏ). Tên điểm thống nhất dạng `CP1 - Bồng Sơn`. Phần mô tả của điểm ghi `Km x | Cao y m | D+ | D-`.
+4. **Ghép**: một tuyến, một đoạn liền, độ cao từng điểm; điểm START (cờ xanh), các CP (cờ xanh dương), FINISH (cờ đỏ). Tên điểm thống nhất dạng `CP1 - Bồng Sơn` (có cả vị trí, xem mục 5B). Phần mô tả của điểm ghi `Km x | Cao y m | D+ | D-`.
 5. **Bảng đọc hiểu** theo đúng các cột bảng thời gian giới hạn của UTMB: từ điểm trước, cộng dồn, độ cao, leo và xuống từ điểm trước, leo và xuống cộng dồn, giờ người nhanh nhất, giờ người chậm nhất, giờ đóng trạm, dịch vụ.
 
 Script dùng lại trên máy Đức: `~/rjtools/gpxsum.py` (tóm tắt nhiều tệp), `~/rjtools/cpmatch.py` (dò checkpoint), `~/rjtools/dplus.py` (độ cao leo theo nhiều ngưỡng), `~/rjtools/merge.py` (ghép và xuất bảng), `~/rjtools/xlsx1.py` (Excel). Lưu ý: các script nằm ngoài thư mục đã kết nối nên có thể mất khi đổi phiên. Mất thì dựng lại theo mô tả ở trên.
@@ -70,22 +70,28 @@ Khi Đức gửi ảnh vẽ tay hoặc tệp sửa một đoạn tuyến đã c�
 6. **Lưu máy.** Bản mới có số phiên bản; bản cũ chuyển vào thư mục Old.
 7. **Cập nhật ba bản đồ My Maps**, giữ đường dẫn cũ, theo đúng mục 5B:
    - Ba bản đồ: Prepare, Public, Đánh dấu đường.
-   - Kiểm lại lớp checkpoint có tên theo mục 5B; trạm dời chỗ thì dời điểm, giữ tên.
+   - Kiểm lại lớp Checkpoint theo mục 5B (tên đủ vị trí, biểu tượng có chữ); trạm dời chỗ thì dời điểm, giữ tên và biểu tượng.
    - Thay lớp đường: xoá lớp cũ → Thêm lớp → Nhập từ tệp KMZ đã đưa lên Drive. Lệnh "Nhập lại → Thay thế" lỗi với lớp tạo từ KML.
    - Đổi tên lớp "Đường chạy 160KM" và đổi màu đỏ trên Public và Đánh dấu đường.
    - Sửa số ki lô mét trong mô tả các trạm và các biển chỉ đường bằng JavaScript, mỗi lần khoảng 4 điểm.
 
-## 5B. Hồ sơ đường chạy trên My Maps: BẮT BUỘC có checkpoint có tên (chủ giải chốt 06/12/2026)
+## 5B. Hồ sơ đường chạy trên My Maps: checkpoint có tên và biểu tượng có chữ (chủ giải chốt 06/12/2026, sửa lại bản 1.1.6)
 
 Mẫu: các bản đồ Prepare và Public của Ultra Trail Cao Bằng. Áp cho cả ba bản đồ của mỗi giải: **Prepare** (nội bộ), **Public** (công khai), **Đánh dấu đường**.
 
-1. Mỗi bản đồ có lớp đường chạy (mỗi cự ly một lớp hoặc một nét, đặt tên theo cự ly) VÀ một lớp **Checkpoint** riêng. Không có lớp Checkpoint thì bản đồ CHƯA đạt, không gửi đường dẫn ra ngoài.
-2. Mọi trạm của mọi cự ly đều phải có điểm trên lớp Checkpoint, kể cả trạm riêng của cự ly ngắn và trạm đi qua nhiều lần (một điểm cho một trạm). Thêm điểm **START** và **FINISH**; xuất phát và về đích chung chỗ thì một điểm tên `START / FINISH`.
-3. **Tên điểm chỉ ghi mã trạm**: `CP1`, `CP2`, `CP4`… (trạm riêng cự ly ngắn giữ mã của nó, ví dụ `CP1.1`). Không để tên mặc định như "Điểm 1", "Untitled", tên tệp hay toạ độ. Phần mô tả không bắt buộc.
-4. Toạ độ điểm lấy từ tệp checkpoint bản mới nhất `<GIẢI><NĂM>_Checkpoint_v<n>.gpx`, không chấm tay trên bản đồ. Điểm phải cách tuyến không quá 200 mét.
-5. Nhập nhanh: đưa tệp checkpoint (GPX hoặc KML) vào lớp Checkpoint bằng Nhập; nhập xong soát tên từng điểm đúng mã trạm, sửa tên nào sai.
-6. Bản Public không ghi số điện thoại, tên chủ nhà hay ghi chú nội bộ trên điểm.
-7. Kiểm trước khi báo xong: đếm số điểm trên lớp Checkpoint bằng số trạm trong bảng trạm cộng START và FINISH; mở ngẫu nhiên vài điểm xem tên đúng mã. Ghi kết quả đếm vào báo cáo.
+### Tên trạm: luôn có cả vị trí, giống UTCB
+1. Ở MỌI sản phẩm (bảng trạm, bảng đọc hiểu GPS, thẻ trạm, thẻ CP giao việc, biểu đồ cung đường, course profile, tệp GPX, điểm trên My Maps), tên trạm viết đủ `CP4 - Giốc Rùng`: mã trạm, gạch ngang, địa danh. KHÔNG được chỉ ghi `CP4`.
+2. Trạm chưa có tên địa danh: tra theo toạ độ, ghi tên đề xuất và báo Race Director; không để trống phần vị trí.
+3. START và FINISH cũng ghi vị trí: `START - <địa danh>`, `FINISH - <địa danh>` (chung chỗ: `START / FINISH - <địa danh>`).
+
+### Biểu tượng trạm trên My Maps: có chữ CP3, CP4…, không dùng chấm giống nhau
+4. Mỗi bản đồ có lớp đường chạy và một lớp **Checkpoint** riêng. Mọi trạm của mọi cự ly một điểm (trạm đi qua nhiều lần vẫn một điểm), cộng START và FINISH. Toạ độ lấy từ tệp checkpoint bản mới nhất `<GIẢI><NĂM>_Checkpoint_v<n>.gpx`, không chấm tay; cách tuyến không quá 200 mét.
+5. Tên điểm theo điểm 1 (`CP4 - Giốc Rùng`). Biểu tượng của điểm là **hình có chữ mã trạm** (`CP4`), mỗi trạm một hình riêng. CẤM để chấm hay ghim mặc định giống nhau cho mọi trạm.
+6. Tạo hình bằng `scripts/tao_icon_checkpoint.py`: thẻ bo góc có chữ, mũi nhọn chỉ xuống đúng vị trí trạm, nền trong suốt. Màu và phông lấy theo vai trò từ bộ nhận diện của ĐÚNG giải (`kv_nap.py`, tệp `NhanDien_<MaGiai><Nam>`), không chép cứng mã màu. Lưu vào `Icon CP <GIẢI><NĂM>/` trong thư mục lớp Đường đua; không ghi đè, bản cũ vào Old.
+7. Gắn hình lên từng điểm trên My Maps: bấm điểm → biểu tượng sơn (Kiểu) → Thêm biểu tượng → Biểu tượng tuỳ chỉnh → tải tệp PNG của đúng trạm đó. Làm cho đủ ba bản đồ. **CHƯA THỬ trên tài khoản của giải**: lần đầu làm phải kiểm trên một điểm trước. Không có mục biểu tượng tuỳ chỉnh thì dừng, báo Race Director, không thay bằng chấm màu.
+8. Bật nhãn tên trạm trên lớp Checkpoint (Kiểu → Đặt nhãn theo tên) nếu chữ không đè lấp đường chạy; đè lấp thì tắt và ghi vào báo cáo.
+9. Bản Public không ghi số điện thoại, tên chủ nhà, ghi chú nội bộ.
+10. Kiểm trước khi báo xong: số điểm trên lớp Checkpoint = số trạm trong bảng trạm + START + FINISH; mỗi điểm tên đủ vị trí và có hình đúng mã (mở ngẫu nhiên 3 điểm, chụp ảnh màn hình một đoạn bản đồ). Ghi kết quả vào báo cáo.
 
 ### Tải phiên bản mới cho tệp GPX đã chia sẻ cho vận động viên
 
