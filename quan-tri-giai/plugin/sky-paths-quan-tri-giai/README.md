@@ -1,6 +1,16 @@
-# sky-paths-quan-tri-giai (bản 1.1.7, 06/12/2026)
+# sky-paths-quan-tri-giai (bản 1.1.8, 06/12/2026)
 
 Từ bản 1.1.0, plugin do phiên **[DẠY AI] HỆ THỐNG** giữ và sửa (chủ kho giao ngày 05/12/2026).
+
+## Bản 1.1.8 (06/12/2026) — sổ tay triển khai gọn, thẻ giao việc đủ kinh phí
+- Lý do: Race Director từng lập sổ tay hơn 300 trang, không đọc và áp dụng được.
+- `sky-race-director`: thêm tệp `references/chuan-so-tay-trien-khai.md`, mục 6B có thêm điểm 7 (sửa) và điểm 9 (mới):
+  - sổ tay triển khai tối đa 40 trang kể cả bìa và bộ thẻ, thường 30 đến 35; danh sách dài để tệp Excel rời;
+  - hình hoá tương tác giữa các ô: ô "làm việc với" (Nhận từ, Giao cho), cột "Tương tác với ô" có mũi tên, sơ đồ và dòng thời gian;
+  - thiếu thông tin ba mức: điền; "Đề xuất chờ duyệt" nói đủ hoàn cảnh và lý do; không gợi ý được thì chữ đỏ `……` cho Giám đốc điền; trang "Câu hỏi chờ Giám đốc chốt".
+- Tệp mẫu `references/Mau so tay va the giao viec - Sky Paths v10 (than va phu luc A).pdf`: 43 trang đầu của sổ tay chủ giải gửi (thân và bộ thẻ khuôn). Phụ lục B (thẻ thật có tên và số điện thoại) và Phụ lục C không đưa vào plugin.
+- `sky-the-giao-viec-truong-nhom`: mục 10 mới (thẻ một trang đủ 8 phần, kinh phí bắt buộc, khoản chưa có số thì chữ đỏ `……`); sửa điểm 6 mục 3 và điểm 9 mục 5 theo luật mới.
+- Khung nhân sự mục 5 và Sổ tay vận hành trỏ về chuẩn mới.
 
 ## Bản 1.1.7 (06/12/2026) — sửa luật My Maps của 1.1.6 theo đúng ý chủ giải
 - Bản 1.1.6 hiểu sai: ghi tên điểm chỉ mã trạm và vẫn để chấm giống nhau. Chủ giải chốt lại:

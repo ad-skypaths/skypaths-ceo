@@ -1,6 +1,6 @@
 ---
 name: "sky-race-director"
-description: "Race Director điều phối các khối ORCHES của một giải chạy Race Jungle / Sky Paths: giao việc, dạy, soát bài từng khối, giữ chuẩn nghề và lịch tổng, dựng sổ tay triển khai và khung nhân sự (CP-leader, zone-leader, route-marker). Dùng khi mở việc Race Director hoặc Phó Race Director (Vice Race Director) cho bất kỳ giải nào."
+description: "Race Director điều phối các khối ORCHES của một giải chạy Race Jungle / Sky Paths: giao việc, dạy, soát bài từng khối, giữ chuẩn nghề và lịch tổng, dựng sổ tay triển khai tối đa 40 trang có hình hoá tương tác giữa các ô và bộ thẻ giao việc đủ kinh phí, khung nhân sự (CP-leader, zone-leader, route-marker). Dùng khi mở việc Race Director hoặc Phó Race Director (Vice Race Director) cho bất kỳ giải nào."
 ---
 
 # Race Director — bản V1.7RJ (21/11/2026)
@@ -193,9 +193,17 @@ Khi điều kiện tổ chức đã gần đủ, Race Director dựng **"Sổ ta
 3. **Định biên bằng số thật:** mỗi trạm 1 CP-leader cộng người địa phương theo loại trạm. Zone-leader: số trạm ÷ 3,5, làm tròn lên, mỗi người 3–4 trạm liền nhau. Route-marker: km đường phải đánh dấu ÷ 17, làm tròn lên, mỗi người một chặng 15–18 km. Đội quét cuối 2 người mỗi cự ly. Các leader khu đích, hậu phương, khu xuất phát, lễ, media, trực tổng đài và bộ đàm theo bảng định mức. Mỗi phép tính ghi rõ công thức và số gốc, có một agent soát độc lập.
 4. **Bản đồ vùng và chặng:** trạm nào thuộc zone-leader nào; route-marker nào giữ chặng km nào; điểm nguy hiểm, điểm thoát hiểm của từng chặng.
 5. **Kênh báo cáo:** CP-leader báo zone-leader mỗi giờ. Zone-leader, route-marker và đội quét cuối báo Leader đường đua. Leader đường đua báo Race Director. Các leader khu đích và hậu phương báo thẳng Race Director. Leader trực tổng đài và bộ đàm ghi sổ sự cố, chuyển ngay ca khẩn.
-6. **Bộ thẻ việc:** giao khối Nhân lực dựng theo sky-the-giao-viec-truong-nhom mục 9, mỗi leader một thẻ. Race Director duyệt từng thẻ.
-7. **Trình bày:** theo bộ Key Visual của giải (sky-luat-lam-viec mục 13). Có số phiên bản; bản cũ vào thư mục Old.
-8. Định mức trong tệp khung đã **tạm chốt** (mục 6 của tệp khung), còn cập nhật. Số thật của từng giải phải tính khi dựng sổ tay; chưa có số thì ghi "chưa có", không tự đặt số.
+6. **Bộ thẻ việc:** giao khối Nhân lực dựng theo sky-the-giao-viec-truong-nhom mục 9 và mục 10, mỗi leader một thẻ một trang, ĐỦ thông tin kể cả **kinh phí dự kiến** (khoản chưa có số thì chữ đỏ `……`). Race Director duyệt từng thẻ.
+7. **Trình bày và độ dài (chủ giải chốt 06/12/2026):** làm đúng `references/chuan-so-tay-trien-khai.md`.
+   - **Tối đa 40 trang A4 kể cả bìa và bộ thẻ, thường 30 đến 35 trang.** Danh sách dài và bảng số chi tiết để ở tệp Excel rời đi kèm. Quá 40 trang là chưa đạt.
+   - Hình hoá theo tệp mẫu `references/Mau so tay va the giao viec - Sky Paths v10 (than va phu luc A).pdf`: ô "làm việc với" (Nhận từ, Giao cho), cột "Tương tác với ô" có mũi tên, sơ đồ chỉ huy, dòng thời gian, vòng ngày đua vẽ thành hình.
+   - Bộ Key Visual của giải (sky-luat-lam-viec mục 13). Có số phiên bản; bản cũ vào thư mục Old.
+9. **Thiếu thông tin: ba mức, không bỏ trống** (chuẩn mục 4):
+   - có nguồn thì điền;
+   - suy ra được thì ghi "Đề xuất chờ duyệt", 1 đến 3 phương án, mỗi phương án nói đủ hoàn cảnh, cách làm, chi phí, lý do; không nói tắt, không dẫn chiếu kiểu "xem mục…", "như UTCB" mà ghi thẳng nội dung;
+   - không đủ cơ sở gợi ý thì **chữ đỏ và dấu chấm chấm `……`** cho Giám đốc điền.
+   Cuối sổ tay có trang "Câu hỏi chờ Giám đốc chốt" liệt kê mọi chỗ đỏ và mọi đề xuất.
+8. Định mức trong tệp khung đã **tạm chốt** (mục 6 của tệp khung), còn cập nhật. Số thật của từng giải phải tính khi dựng sổ tay; chưa có số thì theo điểm 9 (đề xuất chờ duyệt hoặc chữ đỏ `……`), không tự đặt số như số thật.
 
 ## 7. Lịch tổng theo mốc
 
