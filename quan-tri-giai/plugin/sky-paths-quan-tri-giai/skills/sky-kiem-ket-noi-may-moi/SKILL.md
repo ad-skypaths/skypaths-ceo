@@ -25,6 +25,7 @@ Không đoán. Kiểm bằng cách tìm công cụ thật trong phiên (ToolSear
 | 10 | Lịch tác vụ hẹn giờ | Có | `create_trigger`, `send_later` | liệt kê tác vụ hẹn giờ | quét an toàn, báo cáo ngày |
 | 11 | Resend (mọi thư gửi tự động và thư hàng loạt) | Khi gửi thư | `Resend` | liệt kê tên miền, phải thấy `skypaths.vn` trạng thái đã xác minh | Marketing, Hỗ trợ, Bán vé |
 | 12 | Khoá Resend trên máy | Khi gửi thư hàng loạt | dòng lệnh máy người dùng | chỉ kiểm có hay không tệp `.resend_key` trong thư mục Sky's SEC, không mở tệp | Marketing, Hỗ trợ |
+| 12b | Khoá Haravan, hệ quản trị Race Jungle, CRM Sky Paths | Khi làm vé, mã, dữ liệu khách | dòng lệnh | chạy `python3 sky-luat-lam-viec/scripts/sky_khoa.py kiem`: chỉ báo CÓ hay CHƯA CÓ, không in giá trị. Có khoá thì chạy thêm `sky-haravan-api` lệnh `kiem` và `sky-crm-skypaths` lệnh `kiem` | Bán vé, Marketing, Hỗ trợ, Tài chính |
 | 13 | Canva / Adobe / Figma | Tuỳ khối | `Canva`, `Adobe`, `Figma` | liệt kê thiết kế | Thiết kế |
 | 14 | Bản đồ (Mapbox) | Nên có | `racejungle__` hoặc công cụ bản đồ | tìm một địa danh | Đường đua |
 
@@ -33,7 +34,7 @@ Kiểm thêm trên máy (qua dòng lệnh máy người dùng, chỉ đọc):
 - Script Telegram `rj-telegram` và phiên đăng nhập Telegram: chỉ kiểm CÓ hay KHÔNG, không mở nội dung tệp phiên.
 - Thư mục Google Drive trên máy (ứng dụng Google Drive) có bộ nhớ dùng chung của giải.
 
-Kết nối KHÔNG có công cụ Claude, chỉ nhắc người dùng tự kiểm: Zalo cá nhân đã đăng nhập trên Chrome; Zalo Official Account; Facebook Messenger và Meta quảng cáo; hệ quản trị giải; Haravan; trang đơn vị tính giờ; tên miền web.
+Kết nối KHÔNG có công cụ Claude, chỉ nhắc người dùng tự kiểm: Zalo cá nhân đã đăng nhập trên Chrome; Zalo Official Account; Facebook Messenger và Meta quảng cáo; trang đơn vị tính giờ; tên miền web.
 
 ## 2. Tệp cấu hình giải
 

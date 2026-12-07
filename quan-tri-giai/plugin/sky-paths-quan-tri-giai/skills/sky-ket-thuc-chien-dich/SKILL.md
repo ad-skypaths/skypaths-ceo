@@ -61,9 +61,9 @@ Agent độc lập, hoặc orchestrator giao việc. Skill này **tự đủ**: 
 
 ## 2. CÔNG CỤ — chạy ở đâu, lệnh gì, bẫy gì
 
-### 2.1 API quản trị Race Jungle — chạy trên MÁY THẬT (Desktop Commander)
+### 2.1 API quản trị Race Jungle — máy Mac hoặc máy ảo đám mây
 
-Máy chủ đám mây và máy ảo cục bộ đều bị chặn ra `admin.racejungle.com`. BẮT BUỘC dùng `Desktop_Commander__start_process`.
+Từ 07/12/2026 máy ảo đám mây đã gọi được `admin.racejungle.com` (trước đó bị chặn, phải dùng `Desktop_Commander__start_process`). Trên máy Mac vẫn chạy qua Desktop Commander như cũ. Khoá: ưu tiên dùng `get_race_data.py` của skill `sky-lay-du-lieu-he-quan-tri` (tự lấy khoá qua `sky_khoa.py`: biến môi trường → Keychain → tệp Sky's SEC); khung dưới đây chỉ đọc tệp Sky's SEC.
 
 Mỗi lệnh **không quá 45 giây**, nếu lâu hơn thì chạy nền rồi đọc tệp kết quả:
 ```bash

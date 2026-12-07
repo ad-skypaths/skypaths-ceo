@@ -20,10 +20,10 @@ Cấp 1=**15%** · Cấp 2=**18%** · Cấp 3=**20%** · Cấp 4=**22%** · Cấ
 | `RJ Marketing/RJ Birthday Mail/birthday_codes_v2.csv` | Cấu trúc dữ liệu `date,level,percent,code,start,end,status` (PENDING_HARAVAN → CREATED:<id>). Tệp v1 + script worker v1 chỉ còn tham khảo |
 | `RJ Marketing/RJ Birthday Mail/template_vn_v3.html` / `template_en_v3.html` | Khuôn mẫu mail; ô thay thế `{{FIRST_NAME}} {{CODE}} {{PERCENT}} {{TODAY}} {{TOMORROW}} {{QUOTE_BLOCK}} {{WISHES}}` (v2 không có PERCENT — không dùng nữa) |
 | `RJ Marketing/RJ Birthday Mail/pools.json` | Kho tiêu đề + câu chúc (Tổng giám đốc duyệt 26/07): subjects_vn/en (`{name}`, luôn nhắc quà) + wishes_vn/en (`{{WISHES}}`) |
-| Skill `sky-tao-ma-giam-gia` | **TẠO MÃ QUA API**: `make_discount.py --preset birthday --value <15/18/20/22/25> --code …` chạy trên MÁY THẬT |
+| Skill `sky-tao-ma-giam-gia` | **TẠO MÃ QUA API**: `make_discount.py --preset birthday --value <15/18/20/22/25> --code …` chạy trên máy Mac hoặc máy ảo đám mây (khoá qua `sky_khoa.py`) |
 | Skill `sky-gui-mail-hang-loat-resend` | Bộ máy gửi mail hàng loạt (messages.json → Resend, curl trên máy thật, Idempotency-Key) |
 | Skill `sky-gui-zns-oa` | Bộ máy gửi ZNS — khuôn mẫu **614136 rev3**, 8 tham số bắt buộc (chi tiết sky-gui-zns-oa/references/zns_template_birthday.md) |
-| `RJ Marketing/RJ Birthday Mail/HARAVAN_UI_PLAYBOOK.md` | ĐƯỜNG DỰ PHÒNG tạo mã trên giao diện Haravan qua Chrome (điền % đúng cấp; BẪY: ô Mô tả làm treo trang, bấm ra ngoài ô trước khi Lưu, ô chọn tải chậm) |
+| `RJ Marketing/RJ Birthday Mail/HARAVAN_UI_PLAYBOOK.md` | ĐƯỜNG DỰ PHÒNG CUỐI (chỉ khi cả `sky-tao-ma-giam-gia` lẫn `sky-haravan-api` không chạy được, và phải báo chủ giải lý do) tạo mã trên giao diện Haravan qua Chrome (điền % đúng cấp; BẪY: ô Mô tả làm treo trang, bấm ra ngoài ô trước khi Lưu, ô chọn tải chậm) |
 | `RJ Marketing/RJ Birthday Mail/.resend_key` | Khoá API Resend chỉ có quyền gửi — ĐỌC, không tạo khoá mới |
 | Bộ nhớ `project-rj-birthday-mail` | Trạng thái hiện hành của hệ — đọc trước khi làm |
 

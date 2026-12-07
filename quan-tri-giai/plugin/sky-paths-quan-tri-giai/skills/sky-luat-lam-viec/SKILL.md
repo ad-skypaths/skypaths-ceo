@@ -98,6 +98,18 @@ Khi dùng:
 3. Không có tệp hay thiếu biến: dừng việc cần số đó, báo chủ giải thiếu biến nào. Không đoán, không lấy số từ chỗ khác.
 4. Thêm thông tin nhạy cảm mới: thêm biến vào `sky_sec.json` trên máy, cập nhật `sky_sec.example.json` bằng giá trị giả, rồi trong skill chỉ ghi biến.
 
+**Khoá API và mật khẩu hệ thống (anh chốt 07/12/2026, bản 1.1.10):** mọi script lấy khoá qua MỘT chỗ là `scripts/sky_khoa.py` của skill này. Thứ tự tìm: biến môi trường → Keychain máy Mac (lưu bằng `luu-key.sh` trong Sky's SEC) → tệp trong thư mục Sky's SEC.
+
+| Hệ | Mục Keychain | Tệp trong Sky's SEC | Biến môi trường |
+|---|---|---|---|
+| Haravan (ứng dụng riêng "Admin Skypaths") | `haravan-token` | `haravan_token.txt` (một dòng) | `HARAVAN_TOKEN` |
+| CRM Sky Paths (admin.skypaths.vn) | `skypaths-crm-email`, `skypaths-crm` | `sp_admin_crm_secret.json` | `SP_ADMIN_EMAIL`, `SP_ADMIN_PASSWORD` |
+| Hệ quản trị Race Jungle (admin.racejungle.com) | `rj-admin-email`, `rj-admin` | `rj_admin_crm_secret.json` | `RJ_ADMIN_EMAIL`, `RJ_ADMIN_PASSWORD` |
+
+- Kiểm có khoá chưa: `python3 scripts/sky_khoa.py kiem` (chỉ báo CÓ hay CHƯA CÓ).
+- Có API thì đi API; Chrome chỉ là đường dự phòng khi API không làm được việc đó, và phải nói lý do.
+- Claude không tự tạo, xem hay xoá token trong trang quản trị Haravan; chủ giải tự lấy và lưu.
+
 ## 13. Key Visual bắt buộc cho mọi tài liệu phát hành (anh chốt 05/12/2026)
 
 **Tài liệu phát hành** là mọi thứ ra khỏi luồng làm việc để người khác đọc, in, đăng hoặc dùng. Ví dụ: ấn phẩm in, poster, bài đăng, quảng cáo, trang web, landing page, thư và tin hàng loạt, hồ sơ tài trợ, báo giá, sổ tay, thẻ giao việc, biểu đồ cung đường, bảng trạm, thẻ, biển, bib, báo cáo PDF nộp chủ giải, tài liệu gửi đối tác, nhà tài trợ, cơ quan, vận động viên, nhân sự.

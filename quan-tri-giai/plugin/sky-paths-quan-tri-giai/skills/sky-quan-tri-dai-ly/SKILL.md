@@ -1,6 +1,6 @@
 ---
 name: sky-quan-tri-dai-ly
-description: 'Agent QUẢN TRỊ ĐẠI LÝ Race Jungle qua API phía máy chủ admin.racejungle.com (gọi thẳng API, KHÔNG cần Chrome). Làm được: TẠO / xem danh sách / xem chi tiết / SỬA / XOÁ đại lý; TẠO và xem MÃ GIẢM GIÁ của đại lý (nhiều giải cùng lúc); dựng ĐƯỜNG DẪN ĐĂNG KÝ của đại lý cho khách (runner.racejungle.com/registration-runner/AGENCYCODE/race/RACEID) + rút gọn đường dẫn; liệt kê giải và vận động viên đã đăng ký. Dùng khi cần "tạo đại lý", "sửa/xoá đại lý", "cập nhật ngân hàng/affiliate đại lý", "tạo mã giảm giá đại lý", "lấy link đăng ký của đại lý", "rút gọn link đăng ký", "danh sách đại lý/giải". Tự đăng nhập + làm mới token. Hành động GHI (tạo/sửa/xoá/mã/rút gọn đường dẫn) = cần xác nhận (--yes). Cần quyền Admin. Chạy TRÊN MÁY GỐC.'
+description: 'Agent QUẢN TRỊ ĐẠI LÝ Race Jungle qua API phía máy chủ admin.racejungle.com (gọi thẳng API, KHÔNG cần Chrome). Làm được: TẠO / xem danh sách / xem chi tiết / SỬA / XOÁ đại lý; TẠO và xem MÃ GIẢM GIÁ của đại lý (nhiều giải cùng lúc); dựng ĐƯỜNG DẪN ĐĂNG KÝ của đại lý cho khách (runner.racejungle.com/registration-runner/AGENCYCODE/race/RACEID) + rút gọn đường dẫn; liệt kê giải và vận động viên đã đăng ký. Dùng khi cần "tạo đại lý", "sửa/xoá đại lý", "cập nhật ngân hàng/affiliate đại lý", "tạo mã giảm giá đại lý", "lấy link đăng ký của đại lý", "rút gọn link đăng ký", "danh sách đại lý/giải". Tự đăng nhập + làm mới token. Hành động GHI (tạo/sửa/xoá/mã/rút gọn đường dẫn) = cần xác nhận (--yes). Cần quyền Admin. Chạy trên máy Mac hoặc máy ảo đám mây.'
 ---
 
 # sky-quan-tri-dai-ly — Quản trị Đại lý Race Jungle qua API
@@ -8,11 +8,11 @@ description: 'Agent QUẢN TRỊ ĐẠI LÝ Race Jungle qua API phía máy chủ
 Agent gọi **API phía máy chủ `admin.racejungle.com`** (mọi API dưới `/api/v1`) để quản trị đại lý. Trang web công khai cho đường dẫn đăng ký: **`runner.racejungle.com`**. Không cần trình duyệt.
 
 ## ⚠️ Chạy Ở ĐÂU
-Chạy `scripts/agency_admin.py` **trên MÁY GỐC** (Desktop Commander `start_process` hoặc cửa sổ dòng lệnh của máy). **KHÔNG chạy trong môi trường cách ly (sandbox)** — môi trường cách ly bị bộ trung chuyển mạng chặn admin.racejungle.com (403 Tunnel). Script chỉ dùng thư viện chuẩn (urllib) nên chạy bằng `python3` là được.
+Chạy `scripts/agency_admin.py`: Máy Mac hoặc máy ảo đám mây đều được (07/12/2026 đã thử: máy chủ trả lời từ đám mây, không còn bị chặn 403 Tunnel; trước đó phải chạy trên máy Tổng giám đốc). Trên máy ảo đám mây không có Keychain: cần biến môi trường hoặc tệp khoá. Script chỉ dùng thư viện chuẩn (urllib) nên chạy bằng `python3` là được.
 
 ## Thông tin đăng nhập và bảo mật
-- Đọc theo thứ tự: biến môi trường `RJ_ADMIN_EMAIL` / `RJ_ADMIN_PASSWORD` → nếu không có thì `references/secret.local.json` `{ "email": "...", "password": "..." }`.
-- **secret.local.json để RIÊNG trên máy, KHÔNG đưa vào bản .skill, coi như mật khẩu.** Không ghi token/refreshToken đầy đủ vào nhật ký. Không lưu mật khẩu vào bộ nhớ.
+- Bản 1.1.10: khoá lấy qua `sky-luat-lam-viec/scripts/sky_khoa.py`: biến môi trường `RJ_ADMIN_EMAIL` / `RJ_ADMIN_PASSWORD` → Keychain máy Mac → tệp `{{SKY_SEC_DIR}}/rj_admin_crm_secret.json` `{ "email": "...", "password": "..." }` → tệp cũ `references/secret.local.json` (vẫn đọc để máy đang chạy không gãy). Đặt `RJ_API_BASE=https://admin.skypaths.vn/api/v1` thì làm trên CRM Sky Paths, script tự dùng tài khoản Sky Paths.
+- **Tệp khoá không bao giờ đưa vào plugin hay git.** Không ghi token/refreshToken đầy đủ vào nhật ký. Không lưu mật khẩu vào bộ nhớ.
 - Cần tài khoản **quyền Admin** cho các thao tác đại lý/mã giảm giá (403 = không đủ quyền → không thử lại).
 
 ## Xác thực (script tự lo)

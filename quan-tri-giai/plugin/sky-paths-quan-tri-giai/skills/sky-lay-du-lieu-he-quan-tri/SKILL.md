@@ -8,11 +8,12 @@ description: "Agent gọi API máy chủ Race Jungle (admin.racejungle.com) đ�
 Agent gọi **API máy chủ admin.racejungle.com** (gọi thẳng kiểu REST) để lấy danh sách người đăng ký 1 giải. **Không cần Chrome** — nhanh, ổn định hơn móc qua trình duyệt. Là nền dữ liệu cho các skill khác (sky-cap-nhat-danh-sach-van-dong-vien, thư sinh nhật, hỗ trợ, đối soát đại lý).
 
 ## ⚠️ Chạy ở đâu
-Gọi API **trên máy Tổng giám đốc** (Desktop Commander `start_process`, hoặc cửa sổ dòng lệnh trên máy). **Không chạy trong máy ảo đám mây** — bị máy trung gian chặn admin.racejungle.com (403 Tunnel). `scripts/get_race_data.py` chỉ dùng thư viện chuẩn (urllib) nên chạy được bằng `python3` trên máy.
+Máy Mac hoặc máy ảo đám mây đều được (07/12/2026 đã thử: máy chủ trả lời từ đám mây, không còn bị chặn 403 Tunnel; trước đó phải chạy trên máy Tổng giám đốc). Trên máy ảo đám mây không có Keychain: cần biến môi trường hoặc tệp khoá. `scripts/get_race_data.py` chỉ dùng thư viện chuẩn (urllib) nên chạy được bằng `python3` trên máy.
 
 ## Cấu hình & bảo mật
 - Đường dẫn gốc: `https://admin.racejungle.com`, mọi API dưới `/api/v1`.
-- **Không ghi cứng mật khẩu trong tệp chia sẻ.** Script đọc theo thứ tự: biến môi trường `RJ_ADMIN_EMAIL` / `RJ_ADMIN_PASSWORD`, nếu không có thì đọc **`references/secret.local.json`** `{ "email": "...", "password": "..." }` (để RIÊNG trên máy, KHÔNG đưa vào bản .skill, coi như mật khẩu).
+- **Không ghi cứng mật khẩu trong tệp chia sẻ.** Bản 1.1.10: khoá lấy qua `sky-luat-lam-viec/scripts/sky_khoa.py`: biến môi trường `RJ_ADMIN_EMAIL` / `RJ_ADMIN_PASSWORD` → Keychain máy Mac → tệp `{{SKY_SEC_DIR}}/rj_admin_crm_secret.json` `{ "email": "...", "password": "..." }` → tệp cũ `references/secret.local.json` (vẫn đọc để máy đang chạy không gãy). Kiểm có khoá chưa (không in giá trị): `python3 ../sky-luat-lam-viec/scripts/sky_khoa.py kiem`.
+- **CRM Sky Paths (admin.skypaths.vn) cùng nền:** gọi `dung_he("sp")` hoặc đặt `RJ_ADMIN_BASE=https://admin.skypaths.vn`; script tự dùng tài khoản Sky Paths. Xem skill `sky-crm-skypaths`.
 - Không in token/refreshToken đầy đủ; cần gỡ lỗi chỉ hiện vài ký tự đầu. `refreshToken` hạn rất dài → nhạy cảm như mật khẩu.
 
 ## Luồng đăng nhập (script tự lo)

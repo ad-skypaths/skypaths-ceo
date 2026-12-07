@@ -50,4 +50,4 @@ loop:
 
 ## Bảo mật
 - Không in token/refreshToken đầy đủ (chỉ vài ký tự đầu khi dò lỗi). `refreshToken` hạn nhiều năm → nhạy cảm như mật khẩu.
-- Mật khẩu KHÔNG lưu trong tệp chia sẻ/bộ nhớ. Script đọc từ biến môi trường `RJ_ADMIN_EMAIL`/`RJ_ADMIN_PASSWORD` hoặc `references/secret.local.json` (không đóng gói vào .skill).
+- Mật khẩu KHÔNG lưu trong tệp chia sẻ/bộ nhớ. Bản 1.1.10: khoá lấy qua `sky-luat-lam-viec/scripts/sky_khoa.py`: biến môi trường `RJ_ADMIN_EMAIL` / `RJ_ADMIN_PASSWORD` → Keychain máy Mac → tệp `{{SKY_SEC_DIR}}/rj_admin_crm_secret.json` `{ "email": "...", "password": "..." }` → tệp cũ `references/secret.local.json` (vẫn đọc để máy đang chạy không gãy).

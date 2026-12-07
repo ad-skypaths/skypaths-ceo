@@ -41,7 +41,7 @@ Cơ chế chung: cổng thu tiền trên nền tảng riêng, giữ phí dịch 
 - **KHÔNG gửi thư xác nhận của Race Jungle** (họ đã nhận xác nhận từ cổng). Chỉ tạo ghi danh.
 - **Ca chuyển nhượng lỗi trên cổng**: KHÔNG đụng — Giám đốc đẩy sang task Support xử lý.
 - Đường nhập: `POST /api/v1/orders/agency` (không mất thư điện tử như `POST /registrations`). Mỗi người MỘT lệnh → mỗi người một đơn. Đường này sinh HAI đơn: `agency-manual` (có ghi chú) + `agency-buyer` (gắn tài khoản người chạy).
-- Chạy TRÊN MÁY THẬT qua Desktop Commander (máy ảo đám mây bị chặn admin.racejungle.com). Dùng phần xác thực của skill sky-lay-du-lieu-he-quan-tri / sky-quan-tri-dai-ly.
+- Chạy trên máy Mac (Desktop Commander) hoặc máy ảo đám mây (07/12/2026 đã gọi được admin.racejungle.com từ đám mây). Dùng phần xác thực của skill sky-lay-du-lieu-he-quan-tri / sky-quan-tri-dai-ly.
 - **Quy trình bắt buộc**: đọc CSV cổng → khử trùng 4 khoá với hệ → **xem trước** (liệt kê ai sẽ tạo, cự ly, giá) → **soi lỗi độc lập** → **Giám đốc duyệt** → ghi thật (tham số `THAT`/`--yes`) → **kiểm lại độc lập** lọc theo `agencyId` ở CẤP GHI DANH.
 - Bẫy dữ liệu: bảng tính rụng số 0 đầu (căn cước còn 10–11 số thay vì 12, điện thoại còn 9) — thêm lại số 0; kiểm 3 lớp (3 số đầu = mã tỉnh, số thứ 4 = giới tính 0 nam 1 nữ, hai số kế = năm sinh). Giấy tờ có đuôi `-1`/ký tự lạ = đặt suất trống → dừng, hỏi. Khách nước ngoài (RaceOffice) không căn cước → dùng hộ chiếu/quốc tịch, giá quy đổi từ EUR.
 

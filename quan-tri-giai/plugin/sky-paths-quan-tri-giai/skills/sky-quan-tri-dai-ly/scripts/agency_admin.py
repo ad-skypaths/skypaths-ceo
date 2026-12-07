@@ -2,9 +2,9 @@
 # -*- coding: utf-8 -*-
 """
 Race Jungle — Quản trị ĐẠI LÝ qua API phía máy chủ admin.racejungle.com (gọi thẳng API, urllib).
-Chạy TRÊN MÁY GỐC (môi trường cách ly bị bộ trung chuyển mạng chặn admin.racejungle.com).
-Xác thực: đăng nhập + tự làm mới token (xoay vòng refreshToken). Thông tin đăng nhập: biến môi trường RJ_ADMIN_EMAIL/PASSWORD
-hoặc references/secret.local.json {email,password} (KHÔNG ghi cứng trong mã, KHÔNG đưa vào .skill).
+Chạy trên máy Mac hoặc máy ảo đám mây (07/12/2026 đã thử: máy chủ trả lời từ đám mây).
+Xác thực: đăng nhập + tự làm mới token (xoay vòng refreshToken). Thông tin đăng nhập (bản 1.1.10): qua sky-luat-lam-viec/scripts/sky_khoa.py — biến môi trường RJ_ADMIN_EMAIL/PASSWORD
+→ Keychain máy Mac → {{SKY_SEC_DIR}}/rj_admin_crm_secret.json → tệp cũ secret.local.json (KHÔNG ghi cứng trong mã).
 Hành động GHI (create/update/delete/discount/short-link) cần cờ --yes; không có --yes = chỉ xem trước.
 """
 import argparse, json, os, sys, time, urllib.request, urllib.error, urllib.parse
@@ -17,15 +17,12 @@ SECRET = os.path.join(HERE, "..", "references", "secret.local.json")
 _state = {"token": None, "refresh": None, "expires": 0}
 
 
+sys.path.insert(0, os.path.join(HERE, "..", "..", "sky-luat-lam-viec", "scripts"))
+import sky_khoa  # một chỗ lấy khoá cho cả plugin
+
+
 def _creds():
-    e, p = os.environ.get("RJ_ADMIN_EMAIL"), os.environ.get("RJ_ADMIN_PASSWORD")
-    if e and p:
-        return e, p
-    try:
-        d = json.load(open(SECRET, encoding="utf-8"))
-        return d["email"], d["password"]
-    except Exception:
-        sys.exit("Thiếu credentials: set env RJ_ADMIN_EMAIL/RJ_ADMIN_PASSWORD hoặc tạo references/secret.local.json")
+    return sky_khoa.tai_khoan("sp" if "skypaths" in BASE else "rj")  # theo máy chủ đang trỏ
 
 
 def _raw(method, path, token=None, body=None):

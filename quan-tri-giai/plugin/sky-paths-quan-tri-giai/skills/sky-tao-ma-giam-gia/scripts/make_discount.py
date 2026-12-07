@@ -3,7 +3,7 @@
 """
 sky-tao-ma-giam-gia — tạo MÃ GIẢM GIÁ qua API admin.racejungle.com (POST /api/v1/agencies/discounts).
 Dùng lại Session + create_agency_discount trong skill sky-lay-du-lieu-he-quan-tri (một nguồn chuẩn duy nhất cho xác thực).
-CHẠY TRÊN MÁY THẬT (máy ảo bị máy trung gian chặn admin, lỗi 403). Cần quyền quản trị.
+Chạy trên máy Mac hoặc máy ảo đám mây. Khoá lấy qua sky_khoa.py (Keychain → Sky's SEC). Cần quyền quản trị.
 
 ⚠️ TẠO MÃ = HÀNH ĐỘNG GHI (tạo mã trên Haravan + lưu cơ sở dữ liệu) → mặc định chỉ IN BẢN XEM TRƯỚC; phải thêm --yes mới thực thi.
 
@@ -12,7 +12,8 @@ Mẫu cài sẵn 'birthday' = cấu hình mã sinh nhật RJ đã chốt: 20% (p
 """
 import os, sys, json, argparse, datetime
 
-GRD = "/Users/dangduc/Documents/Claude/Projects/Race Jungle/RJ App/RJ AI Skill/get-race-data/scripts"
+# 1.1.10: lấy script dùng chung từ skill anh em trong CÙNG plugin (trước đây ghi cứng đường dẫn máy Mac cũ, cài plugin là gãy)
+GRD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "sky-lay-du-lieu-he-quan-tri", "scripts")
 sys.path.insert(0, GRD)
 import get_race_data as g  # Session, load_creds, resolve_id, create_agency_discount, resolve_agency
 
@@ -32,7 +33,7 @@ def main():
     ap.add_argument("--preset", choices=["birthday"], help="Cấu hình sẵn (birthday=20%% UTCB+CPJP, đại lý nhà)")
     ap.add_argument("--agency", help="Đại lý: UUID | code (AG…/PLATFORM) | tên. Mặc định preset birthday = đại lý nhà.")
     ap.add_argument("--code", help="Mã (HOA). Trống=hệ thống tự sinh.")
-    ap.add_argument("--value", type=float, help="Số tiền VNĐ hoặc % tuỳ discount-type")
+    ap.add_argument("--value", type=float, help="Số tiền VNĐ hoặc %% tuỳ discount-type")
     ap.add_argument("--discount-type", choices=["fixed_amount","percentage"])
     ap.add_argument("--race-codes", help="CODE giải, phân tách phẩy (vd UTCB2026,CPJP2026). Trống=mọi giải.")
     ap.add_argument("--usage-limit", type=int, help="Số lần tối đa. Bỏ trống = KHÔNG giới hạn.")

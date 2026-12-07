@@ -1,6 +1,17 @@
-# sky-paths-quan-tri-giai (bản 1.1.9, 07/12/2026)
+# sky-paths-quan-tri-giai (bản 1.1.10, 07/12/2026)
 
 Từ bản 1.1.0, plugin do phiên **[DẠY AI] HỆ THỐNG** giữ và sửa (chủ kho giao ngày 05/12/2026).
+
+## Bản 1.1.10 (07/12/2026) — Haravan và CRM qua API, một chỗ lấy khoá
+Chủ giải hỏi: "Tại sao các ô không sử dụng API để nối và làm Haravan, kiểm tra xem bọn nó đang tắc chỗ nào? Ngoài ra, tôi cần kết nối cả CRM." Chỗ tắc tìm được: token Haravan chưa lưu; script hệ quản trị đọc mật khẩu ở tệp nằm trong plugin (bị gỡ khi đóng gói) thay vì Sky's SEC; hai script ghi cứng đường dẫn máy Mac cũ; luật "chỉ chạy trên máy Mac" đã cũ.
+- Mới: `sky-luat-lam-viec/scripts/sky_khoa.py`, một chỗ lấy khoá cho mọi script: biến môi trường → Keychain máy Mac (`luu-key.sh`) → tệp Sky's SEC. Lệnh `kiem` chỉ báo CÓ hay CHƯA CÓ. Luật mục 12 thêm bảng tên khoá.
+- Skill mới `sky-haravan-api`: đọc sản phẩm, mã, đơn, khách; tạo, bật, tắt, xoá mã; sửa sản phẩm. Việc ghi mặc định chỉ xem trước.
+- Skill mới `sky-crm-skypaths`: CRM Sky Paths admin.skypaths.vn (cùng nền với admin.racejungle.com).
+- `get_race_data.py`, `agency_admin.py`: lấy khoá qua `sky_khoa.py`; tự chọn tài khoản theo máy chủ đang trỏ (Race Jungle hay Sky Paths).
+- `make_discount.py`, `create_registration.py`: bỏ đường dẫn máy Mac cũ ghi cứng; sửa lỗi `make_discount.py --help` bị dừng.
+- Bỏ luật "không chạy trên máy ảo đám mây" ở các skill gọi admin.racejungle.com (07/12/2026 đã gọi được từ đám mây).
+- Thư sinh nhật: Chrome trên Haravan chỉ còn là đường dự phòng cuối. Kiểm kết nối máy mới: thêm dòng kiểm khoá. Đóng gói: thêm tên các tệp khoá phải gỡ.
+- Chưa thử với khoá thật: lần đầu có khoá phải chạy `kiem` của hai skill mới và báo kết quả.
 
 ## Bản 1.1.9 (07/12/2026) — số thẻ theo giải, sổ tay 35–40 trang
 Chủ giải sửa (lời gửi Race Director của CPJP): "Các thẻ giao việc thì tuỳ từng race, số lượng CP nên sẽ có số lượng leader khác đi, số khác đi. Đừng cố định… Số trang của sổ tay từ 35-40… infographic hoá thật dễ hiểu cách các khối tương tác."

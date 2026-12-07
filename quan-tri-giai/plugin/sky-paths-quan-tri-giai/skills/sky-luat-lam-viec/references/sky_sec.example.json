@@ -16,5 +16,22 @@
   "EMAIL_CA_NHAN_GD_SKYPATHS": "vi-du@example.com",
   "EMAIL_QUAN_TRI_RJ": "vi-du@example.com",
   "MAT_KHAU_QUAN_TRI_RJ": "khong-ghi-o-day-dung-tep-rj_admin_crm_secret.json",
-  "DS_LOAI_TRU_TEN_NGAY_SINH": [["vandaonguyen", "01/01/1990"]]
+  "DS_LOAI_TRU_TEN_NGAY_SINH": [
+    [
+      "vandaonguyen",
+      "01/01/1990"
+    ]
+  ],
+  "_tep_khoa_trong_sky_sec": {
+    "haravan_token.txt": "mot dong la token ung dung rieng Haravan Admin Skypaths (hoac Keychain muc haravan-token)",
+    "sp_admin_crm_secret.json": {
+      "email": "vi-du@example.com",
+      "password": "gia"
+    },
+    "rj_admin_crm_secret.json": {
+      "email": "vi-du@example.com",
+      "password": "gia"
+    },
+    ".resend_key": "khoa Resend"
+  }
 }

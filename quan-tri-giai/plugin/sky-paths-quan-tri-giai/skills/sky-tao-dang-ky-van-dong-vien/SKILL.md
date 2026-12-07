@@ -11,7 +11,7 @@ Tạo 1 đăng ký cho 1 vận động viên vào 1 giải. Nhập **hàng loạ
 
 ## 1. An toàn
 
-- **Chạy trên máy Tổng giám đốc** (máy ảo đám mây bị chặn `admin.racejungle.com`), cần **quyền quản trị**. Đăng nhập theo skill `sky-lay-du-lieu-he-quan-tri`.
+- **Chạy trên máy Mac hoặc máy ảo đám mây** (07/12/2026 đã thử: máy chủ trả lời từ đám mây), cần **quyền quản trị**. Đăng nhập theo skill `sky-lay-du-lieu-he-quan-tri`.
 - **TẠO = GHI** → script `scripts/create_registration.py` mặc định **chạy thử**; phải `--yes` mới tạo thật.
 - **Đọc lại sau mỗi lần ghi** — nhiều đường ghi trả 200 kể cả khi sai.
 - Không lưu mật khẩu vào bộ nhớ.

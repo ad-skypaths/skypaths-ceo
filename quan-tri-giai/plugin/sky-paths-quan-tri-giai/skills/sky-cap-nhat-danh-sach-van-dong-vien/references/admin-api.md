@@ -5,7 +5,7 @@ Gốc: `https://admin.racejungle.com/api/v1/`. Xác thực = **Bearer token**.
 ## ✅ CÁCH LẤY TOKEN CHÍNH THỨC: qua skill sky-lay-du-lieu-he-quan-tri (gọi API trực tiếp, không giao diện, KHÔNG Chrome)
 Từ 25/07/2026, agent dùng skill **`sky-lay-du-lieu-he-quan-tri`** để đăng nhập lấy token và kéo dữ liệu — chạy trên **MÁY CHÍNH** (máy thật của người dùng):
 - `POST /api/v1/auth/email/login` `{email,password}` → `{token, refreshToken, tokenExpires}`; tự làm mới qua `POST /api/v1/auth/refresh` (dòng tiêu đề `Authorization: Bearer <refreshToken>`). Xem `sky-lay-du-lieu-he-quan-tri/references/api.md`.
-- Thông tin đăng nhập: biến môi trường `RJ_ADMIN_EMAIL`/`RJ_ADMIN_PASSWORD` hoặc `get-race-data/references/secret.local.json`.
+- Thông tin đăng nhập: biến môi trường lấy qua `sky-luat-lam-viec/scripts/sky_khoa.py` (biến môi trường → Keychain → `{{SKY_SEC_DIR}}/rj_admin_crm_secret.json`), bản 1.1.10.
 - Lệnh dùng: `get_race_data.py --list-races` và `--race <CODE> --status CONFIRMED --out <CODE>.json`.
 
 ### (Cũ, không còn dùng) Bắt Bearer token trong bộ nhớ trình duyệt qua Chrome

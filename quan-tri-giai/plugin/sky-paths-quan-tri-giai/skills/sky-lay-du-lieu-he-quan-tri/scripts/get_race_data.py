@@ -4,11 +4,15 @@
 sky-lay-du-lieu-he-quan-tri — lấy đăng ký giải qua API admin.racejungle.com (gọi thẳng kiểu REST, chạy trên MÁY THẬT).
 Chỉ dùng thư viện chuẩn (urllib). Xuất xlsx cần openpyxl (chỉ khi --out *.xlsx).
 
-Thông tin đăng nhập: biến môi trường RJ_ADMIN_EMAIL/RJ_ADMIN_PASSWORD, hoặc references/secret.local.json {email,password}.
+Thông tin đăng nhập (bản 1.1.10): lấy qua sky-luat-lam-viec/scripts/sky_khoa.py theo thứ tự
+biến môi trường RJ_ADMIN_EMAIL/RJ_ADMIN_PASSWORD → Keychain máy Mac → {{SKY_SEC_DIR}}/rj_admin_crm_secret.json
+→ tệp cũ references/secret.local.json. Chạy được cả trên máy Mac lẫn máy ảo đám mây (đã thử 07/12/2026: máy chủ trả lời, không còn bị chặn).
 KHÔNG in token/refreshToken đầy đủ.
 """
 import os, sys, json, time, argparse, urllib.request, urllib.error
-BASE = "https://admin.racejungle.com"
+BASE = os.environ.get("RJ_ADMIN_BASE", "https://admin.racejungle.com")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "sky-luat-lam-viec", "scripts"))
+import sky_khoa  # một chỗ lấy khoá cho cả plugin
 
 class Session:
     def __init__(self, email, password):
@@ -72,13 +76,16 @@ class Session:
         if st not in (200,201): raise SystemExit(f"POST {path} -> {st}: {j}")
         return j
 
-def load_creds():
-    em=os.environ.get("RJ_ADMIN_EMAIL"); pw=os.environ.get("RJ_ADMIN_PASSWORD")
-    if em and pw: return em,pw
-    sec=os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","references","secret.local.json")
-    if os.path.exists(sec):
-        d=json.load(open(sec)); return d.get("email"), d.get("password")
-    raise SystemExit("Thiếu credentials: set env RJ_ADMIN_EMAIL/RJ_ADMIN_PASSWORD hoặc tạo references/secret.local.json")
+def load_creds(he=None):
+    """he='rj' = admin.racejungle.com; he='sp' = CRM Sky Paths admin.skypaths.vn.
+    Bỏ trống: tự theo máy chủ đang trỏ (BASE có 'skypaths' → tài khoản Sky Paths), tránh gửi nhầm mật khẩu hệ này sang hệ kia."""
+    return sky_khoa.tai_khoan(he or ("sp" if "skypaths" in BASE else "rj"))
+
+def dung_he(he):
+    """Đổi máy chủ đích cho cả mô-đun: 'rj' (Race Jungle) hoặc 'sp' (CRM Sky Paths). Hai hệ cùng nền, cùng đường API."""
+    global BASE
+    BASE = sky_khoa.HE_QUAN_TRI[he]["base"]
+    return BASE
 
 def races_map(s):
     rs=s.get_all("/api/v1/races",limit=50)

@@ -16,7 +16,8 @@ Luồng skill:
   3. Đủ → tạo đăng ký CONFIRMED + đơn 0 đồng + trừ tồn kho (chốt chặn --yes).
 """
 import os, sys, json, argparse
-GRD="/Users/dangduc/Documents/Claude/Projects/Race Jungle/RJ App/RJ AI Skill/get-race-data/scripts"
+# 1.1.10: lấy script dùng chung từ skill anh em trong CÙNG plugin (trước đây ghi cứng đường dẫn máy Mac cũ)
+GRD=os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","..","sky-lay-du-lieu-he-quan-tri","scripts")
 sys.path.insert(0, GRD)
 import get_race_data as g
 

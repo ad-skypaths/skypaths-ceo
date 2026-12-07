@@ -10,8 +10,8 @@ Tạo mã giảm giá bằng **API máy chủ** thay vì thao tác thủ công t
 ## ⚠️ An toàn (BẮT BUỘC)
 - **TẠO MÃ = HÀNH ĐỘNG GHI** (tạo mã giảm giá thật trên Haravan, khách dùng được ngay). Script `make_discount.py` mặc định **chỉ IN BẢN XEM TRƯỚC**; phải thêm `--yes` mới thực thi.
 - Agent/skill khác gọi phải **hỏi xác nhận trước** khi tạo. Trong tác vụ hẹn giờ: chỉ tạo mã theo cấu hình đã được Tổng giám đốc duyệt (mẫu cài sẵn), KHÔNG tự phát sinh mã ngoài phạm vi.
-- **Chạy trên MÁY THẬT** (Desktop Commander) — máy ảo bị máy trung gian chặn admin (403). Cần **quyền quản trị** (403 = không đủ quyền → dừng, không thử lại).
-- Xác thực và thông tin đăng nhập dùng chung skill sky-lay-du-lieu-he-quan-tri (`get-race-data/references/secret.local.json` hoặc biến môi trường). KHÔNG in token đầy đủ, KHÔNG lưu mật khẩu.
+- **Chạy ở đâu:** Máy Mac hoặc máy ảo đám mây đều được (07/12/2026 đã thử: máy chủ trả lời từ đám mây, không còn bị chặn 403 Tunnel; trước đó phải chạy trên máy Tổng giám đốc). Trên máy ảo đám mây không có Keychain: cần biến môi trường hoặc tệp khoá. Cần **quyền quản trị** (403 = không đủ quyền → dừng, không thử lại).
+- Xác thực và thông tin đăng nhập dùng chung skill sky-lay-du-lieu-he-quan-tri (khoá lấy qua `sky-luat-lam-viec/scripts/sky_khoa.py`: biến môi trường `RJ_ADMIN_EMAIL` / `RJ_ADMIN_PASSWORD` → Keychain máy Mac → tệp `{{SKY_SEC_DIR}}/rj_admin_crm_secret.json` `{ "email": "...", "password": "..." }` → tệp cũ `references/secret.local.json` (vẫn đọc để máy đang chạy không gãy)). KHÔNG in token đầy đủ, KHÔNG lưu mật khẩu.
 
 ## Đường dẫn API (chi tiết: sky-lay-du-lieu-he-quan-tri/references/api.md mục 2c)
 `POST /api/v1/agencies/discounts` — thân yêu cầu chính: `agencyId`✅, `discountType`✅(fixed_amount|percentage), `value`✅, `code`(trống=tự sinh, HOA), `raceIds`[](trống=mọi giải), `usageLimit`(trống=không giới hạn), `minOrderAmount`, `variantIds`[](chỉ khi raceIds đúng 1 giải), `buyerIds`[], `startsAt`/`endsAt`(ISO), `note`. → 201 `{id, code, haravanDiscountId, status:"active", …}`.
