@@ -110,4 +110,5 @@ Số người trên thẻ lấy từ bảng định biên của sổ tay triển
    - suy ra được thì ghi "Đề xuất chờ duyệt", 1 đến 3 phương án, mỗi phương án nói đủ hoàn cảnh, cách làm, chi phí, lý do khuyên chọn. Không nói tắt, không dẫn chiếu khó theo dõi ("xem mục…", "như UTCB"); ghi thẳng nội dung và số thật lấy từ tài liệu thật;
    - không đủ cơ sở gợi ý thì **chữ đỏ và dấu chấm chấm `……`**, kèm một dòng đỏ nói cần điền gì, để Giám đốc điền.
 4. Màu đỏ chỉ dùng cho chỗ chờ điền, chỉ trên bản duyệt nội bộ (ngoại lệ của luật bảng màu Key Visual). Bản phát cho người nhận việc không còn chữ đỏ.
-5. Soát thêm: mọi thẻ có bảng kinh phí; mọi khoản có số hoặc chữ đỏ; mọi đề xuất có hoàn cảnh và lý do; đếm số chỗ đỏ và số đề xuất, khớp trang câu hỏi của sổ tay.
+5. **Số thẻ không cố định** (chủ giải chốt 07/12/2026): bằng số leader thật trong bảng định biên của sổ tay triển khai, tính từ số trạm, số vùng, số chặng, số cự ly của giải. Không lấy số thẻ của giải khác hay của tệp mẫu. Bộ thẻ là tệp riêng đi kèm sổ tay, mở đầu bằng bảng "Danh sách thẻ" (số thứ tự, vai, phạm vi, người nhận).
+6. Soát thêm: tổng số thẻ khớp bảng định biên; mọi thẻ có bảng kinh phí; mọi khoản có số hoặc chữ đỏ; mọi đề xuất có hoàn cảnh và lý do; đếm số chỗ đỏ và số đề xuất, khớp trang câu hỏi của sổ tay.

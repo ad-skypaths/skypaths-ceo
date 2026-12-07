@@ -1,6 +1,13 @@
-# sky-paths-quan-tri-giai (bản 1.1.8, 06/12/2026)
+# sky-paths-quan-tri-giai (bản 1.1.9, 07/12/2026)
 
 Từ bản 1.1.0, plugin do phiên **[DẠY AI] HỆ THỐNG** giữ và sửa (chủ kho giao ngày 05/12/2026).
+
+## Bản 1.1.9 (07/12/2026) — số thẻ theo giải, sổ tay 35–40 trang
+Chủ giải sửa (lời gửi Race Director của CPJP): "Các thẻ giao việc thì tuỳ từng race, số lượng CP nên sẽ có số lượng leader khác đi, số khác đi. Đừng cố định… Số trang của sổ tay từ 35-40… infographic hoá thật dễ hiểu cách các khối tương tác."
+- Phần sổ tay 35 đến 40 trang (bỏ "tối đa 40, thường 30–35"). Bộ thẻ là tệp đi kèm riêng.
+- Số thẻ không cố định: bằng số leader thật, tính từ số trạm, vùng, chặng, cự ly; bỏ dòng "10–15 trang thẻ"; bộ thẻ mở đầu bằng bảng "Danh sách thẻ".
+- Thêm trang bắt buộc "Bản đồ tương tác giữa các khối".
+- Sửa ở `chuan-so-tay-trien-khai.md`, `sky-race-director` mục 6B, `sky-the-giao-viec-truong-nhom` mục 10, khung nhân sự mục 5, Sổ tay vận hành.
 
 ## Bản 1.1.8 (06/12/2026) — sổ tay triển khai gọn, thẻ giao việc đủ kinh phí
 - Lý do: Race Director từng lập sổ tay hơn 300 trang, không đọc và áp dụng được.

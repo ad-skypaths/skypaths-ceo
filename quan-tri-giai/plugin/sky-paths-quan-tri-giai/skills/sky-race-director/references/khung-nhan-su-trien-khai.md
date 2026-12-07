@@ -90,7 +90,7 @@ Race Director chỉ dựng khi đã có đủ 6 điều kiện. Thiếu điều 
 
 ## 5. Sổ tay triển khai gồm
 
-Độ dài, cách hình hoá, chuẩn thẻ và cách ghi chỗ thiếu thông tin: theo `chuan-so-tay-trien-khai.md` (tối đa 40 trang, thường 30 đến 35; chưa có số thì đề xuất chờ duyệt hoặc chữ đỏ `……`).
+Độ dài, cách hình hoá, chuẩn thẻ và cách ghi chỗ thiếu thông tin: theo `chuan-so-tay-trien-khai.md` (phần sổ tay 35 đến 40 trang; bộ thẻ là tệp riêng, số thẻ bằng số leader thật; chưa có số thì đề xuất chờ duyệt hoặc chữ đỏ `……`).
 
 1. Sơ đồ chỉ huy (mục 1), bản đồ vùng và chặng (trạm nào thuộc zone nào, chặng km nào của route-marker nào).
 2. Bảng định biên theo mục 2, tính bằng số thật của giải.

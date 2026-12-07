@@ -1,35 +1,39 @@
-# Chuẩn "Sổ tay triển khai <MÃ GIẢI>" và bộ thẻ giao việc (chủ giải chốt 06/12/2026)
+# Chuẩn "Sổ tay triển khai <MÃ GIẢI>" và bộ thẻ giao việc (chủ giải chốt 06/12/2026, sửa 07/12/2026)
 
 Lý do có chuẩn này: Race Director từng lập sổ tay hơn 300 trang. Chủ giải không đọc hết được, đội cũng không áp dụng được. Sổ tay phải gọn, nhìn là hiểu, và đủ thông tin để giao việc.
 
-Mẫu tham khảo: `Mau so tay va the giao viec - Sky Paths v10 (than va phu luc A).pdf` trong cùng thư mục, gồm thân sổ tay có bảng tương tác giữa các ô và bộ thẻ giao việc khuôn. Mẫu đó là sổ tay chung cho mọi giải. Sổ tay triển khai của một giải phải gọn hơn: chỉ phần của giải đó, số thật của giải đó.
+Mẫu tham khảo: `Mau so tay va the giao viec - Sky Paths v10 (than va phu luc A).pdf` trong cùng thư mục, gồm thân sổ tay có bảng tương tác giữa các ô và bộ thẻ giao việc khuôn. Mẫu đó là sổ tay chung cho mọi giải. Sổ tay triển khai của một giải chỉ có phần của giải đó, số thật của giải đó.
 
-## 1. Độ dài
+## 1. Độ dài và số thẻ (chủ giải chốt 06–07/12/2026)
 
-- **Tối đa 40 trang A4, kể cả bìa và bộ thẻ. Thường 30 đến 35 trang.**
-- Phân bổ gợi ý:
+- **Phần sổ tay: 35 đến 40 trang A4**, kể cả bìa. Dưới 35 là thiếu hình hoá hoặc thiếu khối; trên 40 là chưa đạt.
+- **Bộ thẻ giao việc là tệp đi kèm riêng, không tính vào 35–40 trang.** Mỗi leader một thẻ một trang.
+- **Số thẻ KHÔNG cố định.** Số thẻ bằng số leader thật của giải, tính theo khung nhân sự (`khung-nhan-su-trien-khai.md`) từ số thật: số trạm (mỗi trạm một CP-leader), số vùng (zone-leader), số chặng đánh dấu (route-marker), số cự ly (đội quét cuối), các leader khu đích, hậu phương, khu xuất phát, lễ, media, trực tổng đài. Giải 8 trạm và giải 25 trạm có số thẻ khác nhau. Không lấy con số của giải khác hay của tệp mẫu (bộ 16 thẻ khuôn trong tệp mẫu chỉ là khuôn từng loại vai).
+- Đầu bộ thẻ có bảng "Danh sách thẻ": số thứ tự, vai, phạm vi (trạm, vùng, chặng km, cự ly), người nhận. Tổng số thẻ phải khớp bảng định biên trong sổ tay.
+- Phân bổ gợi ý cho phần sổ tay:
 
 | Phần | Số trang |
 |---|---|
 | Bìa, mục lục | 2 |
 | Giải trong một trang: cự ly, ngày giờ, số vận động viên, trạm, kho, khu đích, đầu mối chính | 1 |
+| **Bản đồ tương tác giữa các khối** (một hình toàn cảnh: khối là ô, mũi tên là thứ giao nhận) | 1–2 |
 | Sơ đồ chỉ huy và kênh báo cáo (hình) | 1–2 |
-| Lịch tổng theo mốc N−… (hình dòng thời gian) | 1 |
-| Bản đồ vùng và chặng: trạm thuộc zone-leader nào, route-marker giữ chặng nào | 1–2 |
-| Các khối: mỗi khối nửa trang đến một trang, có ô "làm việc với" và bảng thẻ công việc có cột tương tác (mục 3) | 8–12 |
-| Ngày đua: vòng 60 phút, luồng ca khẩn, quyết định thuộc Race Director (hình) | 2 |
-| Bảng định biên và kinh phí tổng theo leader | 1–2 |
-| Bộ thẻ giao việc, mỗi leader một trang | 10–15 |
-| Câu hỏi chờ Giám đốc chốt | 1 |
+| Lịch tổng theo mốc N−… (hình dòng thời gian) | 1–2 |
+| Bản đồ vùng và chặng: trạm thuộc zone-leader nào, route-marker giữ chặng nào | 2 |
+| Các khối: mỗi khối một trang, có ô "làm việc với" và bảng thẻ công việc có cột tương tác (mục 2) | 18–22 |
+| Ngày đua: vòng 60 phút, luồng ca khẩn, quyết định thuộc Race Director (hình) | 2–3 |
+| Bảng định biên và kinh phí tổng theo leader (tổng số thẻ) | 2 |
+| Câu hỏi chờ Giám đốc chốt | 1–2 |
 
-- Vượt 40 trang: gộp thẻ của các vai nhỏ vào thẻ trưởng nhóm, chuyển danh sách dài (danh sách người, danh mục đồ từng trạm, bảng số chi tiết) ra tệp Excel rời đi kèm. Trong sổ tay chỉ ghi tên tệp đi kèm và một dòng tóm tắt. Không hạ cỡ chữ dưới 9 để nhồi trang.
-- Ghi số trang thật ở báo cáo nộp. Quá 40 trang thì chưa đạt.
+- Thừa trang: chuyển danh sách dài (danh sách người, danh mục đồ từng trạm, bảng số chi tiết) ra tệp Excel rời đi kèm, trong sổ tay chỉ ghi tên tệp và một dòng tóm tắt. Không hạ cỡ chữ dưới 9 để nhồi trang.
+- Ghi số trang phần sổ tay và số thẻ thật ở báo cáo nộp.
 
 ## 2. Hình hoá, nhìn là hiểu
 
 - Dùng bộ Key Visual chuẩn của giải (sky-luat-lam-viec mục 13). Nền tối cho dải đầu chương, màu nhấn của giải cho nhãn.
 - Mỗi chương khối mở bằng **ô "làm việc với"**: dòng "Nhận từ" là các nhãn nền tối, dòng "Giao cho" là các nhãn màu nhấn, mỗi nhãn một tên ô.
 - Bảng thẻ công việc có cột **"Tương tác với ô"**: mỗi dòng một nhãn nhỏ, `← Tên ô: nội dung nhận` (nền xám) hoặc `→ Tên ô: nội dung giao` (nền màu nhấn nhạt).
+- **Bản đồ tương tác giữa các khối** là trang quan trọng nhất: một hình toàn cảnh, mỗi khối một ô (nhóm theo Race Director và Business Director), mũi tên có nhãn ngắn ghi thứ giao nhận (ví dụ Đường đua → Tính giờ: bảng trạm, giờ COT). Người đọc nhìn một trang là biết khối nào chờ khối nào.
 - Sơ đồ chỉ huy, lịch tổng, vòng 60 phút ngày đua, luồng ca khẩn vẽ thành hình (khung, mũi tên, dòng thời gian), không viết thành đoạn văn.
 - Một ý một dòng. Không đoạn văn dài quá 4 dòng.
 
@@ -62,7 +66,7 @@ Bố cục, đúng thứ tự (theo Phụ lục A của tệp mẫu, có thêm l
 
 ## 5. Soát trước khi nộp
 
-1. Đếm trang: không quá 40.
+1. Đếm trang phần sổ tay: 35 đến 40. Đếm thẻ: bằng số leader trong bảng định biên.
 2. Mọi thẻ đủ 8 phần ở mục 3, mỗi thẻ đúng 1 trang.
 3. Mọi khoản kinh phí có số hoặc có chữ đỏ `……`. Dòng Cộng đúng phép cộng (agent soát độc lập).
 4. Mọi chỗ thiếu thông tin đã theo đúng một trong ba mức ở mục 4. Không còn ô trống không lý do.

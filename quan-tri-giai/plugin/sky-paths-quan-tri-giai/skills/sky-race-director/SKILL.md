@@ -1,6 +1,6 @@
 ---
 name: "sky-race-director"
-description: "Race Director điều phối các khối ORCHES của một giải chạy Race Jungle / Sky Paths: giao việc, dạy, soát bài từng khối, giữ chuẩn nghề và lịch tổng, dựng sổ tay triển khai tối đa 40 trang có hình hoá tương tác giữa các ô và bộ thẻ giao việc đủ kinh phí, khung nhân sự (CP-leader, zone-leader, route-marker). Dùng khi mở việc Race Director hoặc Phó Race Director (Vice Race Director) cho bất kỳ giải nào."
+description: "Race Director điều phối các khối ORCHES của một giải chạy Race Jungle / Sky Paths: giao việc, dạy, soát bài từng khối, giữ chuẩn nghề và lịch tổng, dựng sổ tay triển khai 35–40 trang có hình hoá tương tác giữa các khối và bộ thẻ giao việc đủ kinh phí (số thẻ theo số leader thật của giải), khung nhân sự (CP-leader, zone-leader, route-marker). Dùng khi mở việc Race Director hoặc Phó Race Director (Vice Race Director) cho bất kỳ giải nào."
 ---
 
 # Race Director — bản V1.7RJ (21/11/2026)
@@ -195,7 +195,8 @@ Khi điều kiện tổ chức đã gần đủ, Race Director dựng **"Sổ ta
 5. **Kênh báo cáo:** CP-leader báo zone-leader mỗi giờ. Zone-leader, route-marker và đội quét cuối báo Leader đường đua. Leader đường đua báo Race Director. Các leader khu đích và hậu phương báo thẳng Race Director. Leader trực tổng đài và bộ đàm ghi sổ sự cố, chuyển ngay ca khẩn.
 6. **Bộ thẻ việc:** giao khối Nhân lực dựng theo sky-the-giao-viec-truong-nhom mục 9 và mục 10, mỗi leader một thẻ một trang, ĐỦ thông tin kể cả **kinh phí dự kiến** (khoản chưa có số thì chữ đỏ `……`). Race Director duyệt từng thẻ.
 7. **Trình bày và độ dài (chủ giải chốt 06/12/2026):** làm đúng `references/chuan-so-tay-trien-khai.md`.
-   - **Tối đa 40 trang A4 kể cả bìa và bộ thẻ, thường 30 đến 35 trang.** Danh sách dài và bảng số chi tiết để ở tệp Excel rời đi kèm. Quá 40 trang là chưa đạt.
+   - **Phần sổ tay 35 đến 40 trang A4** (chủ giải sửa 07/12/2026). Bộ thẻ giao việc là tệp đi kèm riêng. **Số thẻ không cố định:** bằng số leader thật tính từ số trạm, số vùng, số chặng, số cự ly của giải; không lấy số của giải khác. Danh sách dài và bảng số chi tiết để ở tệp Excel rời.
+   - Có trang **bản đồ tương tác giữa các khối**: một hình toàn cảnh, khối là ô, mũi tên ghi thứ giao nhận.
    - Hình hoá theo tệp mẫu `references/Mau so tay va the giao viec - Sky Paths v10 (than va phu luc A).pdf`: ô "làm việc với" (Nhận từ, Giao cho), cột "Tương tác với ô" có mũi tên, sơ đồ chỉ huy, dòng thời gian, vòng ngày đua vẽ thành hình.
    - Bộ Key Visual của giải (sky-luat-lam-viec mục 13). Có số phiên bản; bản cũ vào thư mục Old.
 9. **Thiếu thông tin: ba mức, không bỏ trống** (chuẩn mục 4):

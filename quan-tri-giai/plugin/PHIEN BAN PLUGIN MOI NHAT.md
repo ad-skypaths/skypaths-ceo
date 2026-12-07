@@ -2,16 +2,16 @@
 
 | Mục | Giá trị |
 |---|---|
-| Số bản | **1.1.8** |
-| Ngày giờ phát hành (giờ Việt Nam) | 06/12/2026 17:53 |
-| Tệp plugin | `sky-paths-quan-tri-giai_20261206_v1.1.8.plugin` |
+| Số bản | **1.1.9** |
+| Ngày giờ phát hành (giờ Việt Nam) | 07/12/2026 16:46 |
+| Tệp plugin | `sky-paths-quan-tri-giai_20261207_v1.1.9.plugin` |
 | Nơi lấy tệp | GitHub `ad-skypaths/skypaths-ceo`, nhánh `main`, thư mục `quan-tri-giai/plugin/` |
-| Phiên giữ plugin | [DẠY AI] HỆ THỐNG (bản 1.1.3 đến 1.1.8 do [DẠY AI] QUẢN TRỊ GIẢI làm theo lệnh chủ kho) |
+| Phiên giữ plugin | [DẠY AI] HỆ THỐNG (bản 1.1.3 đến 1.1.9 do [DẠY AI] QUẢN TRỊ GIẢI làm theo lệnh chủ kho) |
 | Số skill | 57 |
 
-## Thay đổi của bản 1.1.8
-- Sổ tay triển khai của Race Director tối đa 40 trang (thường 30 đến 35), hình hoá tương tác giữa các ô (`sky-race-director/references/chuan-so-tay-trien-khai.md`).
-- Thẻ giao việc một trang đủ thông tin, bắt buộc kinh phí; chưa có số thì chữ đỏ `……`; thiếu thông tin thì đề xuất chờ duyệt có hoàn cảnh và lý do (`sky-the-giao-viec-truong-nhom` mục 10).
+## Thay đổi của bản 1.1.9
+- Sổ tay triển khai: phần sổ tay 35 đến 40 trang, có trang bản đồ tương tác giữa các khối.
+- Bộ thẻ giao việc là tệp đi kèm, số thẻ KHÔNG cố định: bằng số leader thật theo số trạm, vùng, chặng, cự ly của giải.
 
 ## Cách kiểm (sky-luat-lam-viec mục 14)
 1. Đọc số bản đang cài (`.claude-plugin/plugin.json`).
@@ -21,6 +21,7 @@
 ## Lịch sử
 | Bản | Ngày | Phiên làm | Nội dung chính |
 |---|---|---|---|
+| 1.1.9 | 07/12/2026 | QUẢN TRỊ GIẢI | Số thẻ theo số leader thật, sổ tay 35–40 trang, bản đồ tương tác giữa các khối |
 | 1.1.8 | 06/12/2026 | QUẢN TRỊ GIẢI | Sổ tay triển khai tối đa 40 trang, thẻ giao việc đủ kinh phí, chữ đỏ chờ điền |
 | 1.1.7 | 06/12/2026 | QUẢN TRỊ GIẢI | Tên trạm đủ vị trí; biểu tượng My Maps có chữ CP (sửa 1.1.6) |
 | 1.1.6 | 06/12/2026 | QUẢN TRỊ GIẢI | My Maps bắt buộc có checkpoint có tên (hiểu sai, đã thay) |
