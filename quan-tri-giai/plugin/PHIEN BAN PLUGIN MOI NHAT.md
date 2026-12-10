@@ -2,14 +2,19 @@
 
 | Mục | Giá trị |
 |---|---|
-| Số bản | **1.1.10** |
-| Ngày giờ phát hành (giờ Việt Nam) | 07/12/2026 22:10 |
-| Tệp plugin | `sky-paths-quan-tri-giai_20261207_v1.1.10.plugin` |
+| Số bản | **1.2.1** |
+| Ngày giờ phát hành (giờ Việt Nam) | 10/12/2026 |
+| Tệp plugin | `sky-paths-quan-tri-giai_20261210_v1.2.1.plugin` |
 | Nơi lấy tệp | GitHub `ad-skypaths/skypaths-ceo`, nhánh `main`, thư mục `quan-tri-giai/plugin/` |
-| Phiên giữ plugin | [DẠY AI] HỆ THỐNG (bản 1.1.3 đến 1.1.9 do [DẠY AI] QUẢN TRỊ GIẢI làm theo lệnh chủ kho; 1.1.10 do HỆ THỐNG) |
-| Số skill | 59 |
+| Phiên giữ plugin | [DẠY AI] HỆ THỐNG (bản 1.1.3 đến 1.1.9 do [DẠY AI] QUẢN TRỊ GIẢI làm theo lệnh chủ kho; 1.1.10 do HỆ THỐNG; 1.2.1 do QUẢN TRỊ GIẢI gộp theo lệnh chủ kho) |
+| Số skill | 61 |
 
-## Thay đổi của bản 1.1.10
+## Thay đổi của bản 1.2.1
+- Gộp ba bản vênh nhau: 1.1.9 nhánh chính; 1.1.10 của luồng UTHG2027 (đã cài trên claude.ai, dựng trên 1.1.8); 1.1.10 của HỆ THỐNG (dựng trên 1.1.9).
+- Thêm từ luồng UTHG2027: `sky-dang-ban-bib-haravan`, `sky-sua-trang-ban-ve-haravan`, `sky-zalo` 1.2 (tài khoản Zalo cá nhân chủ giải, gửi PDF, thu hồi tin), gpx.studio mục 4B và 4C, Business Director gọi skill bán BIB, landing page mua vé ở skypaths.vn.
+- Không sửa nội dung skill ngoài việc gộp.
+
+## Thay đổi của bản 1.1.10 (HỆ THỐNG)
 - Haravan và CRM Sky Paths (admin.skypaths.vn) đi qua API: hai skill mới `sky-haravan-api`, `sky-crm-skypaths`. Chrome chỉ còn là đường dự phòng.
 - Một chỗ lấy khoá cho mọi script: `sky-luat-lam-viec/scripts/sky_khoa.py` (biến môi trường → Keychain máy Mac → tệp Sky's SEC).
 - Sửa script hệ quản trị đọc sai chỗ mật khẩu và đường dẫn máy Mac cũ ghi cứng; chạy được cả trên máy ảo đám mây.
@@ -22,6 +27,8 @@
 ## Lịch sử
 | Bản | Ngày | Phiên làm | Nội dung chính |
 |---|---|---|---|
+| 1.2.1 | 10/12/2026 | QUẢN TRỊ GIẢI | Gộp 1.1.9, 1.1.10 HỆ THỐNG và 1.1.10 luồng UTHG2027 (61 skill) |
+| 1.1.10 luồng | 07/12/2026 | UTHG2027 (Đường đua, Giám đốc kinh doanh) | Đăng bán BIB, sửa trang vé Haravan, Zalo 1.2, gpx 4B 4C (dựng trên 1.1.8, đã gộp vào 1.2.1) |
 | 1.1.10 | 07/12/2026 | HỆ THỐNG | Haravan và CRM Sky Paths qua API, một chỗ lấy khoá |
 | 1.1.9 | 07/12/2026 | QUẢN TRỊ GIẢI | Số thẻ theo số leader thật, sổ tay 35–40 trang, bản đồ tương tác giữa các khối |
 | 1.1.8 | 06/12/2026 | QUẢN TRỊ GIẢI | Sổ tay triển khai tối đa 40 trang, thẻ giao việc đủ kinh phí, chữ đỏ chờ điền |

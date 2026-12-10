@@ -26,7 +26,7 @@ Triết lý: landing là **trang cuộn dọc hướng chuyển đổi** — m�
 ---
 
 ## Bước 0 — Chốt yêu cầu (AskUserQuestion nếu thiếu)
-Cần: **giải/trại chạy nào** (+ năm), **tên miền phụ đích** (ví dụ skypaths.vn, utcb.racejungle.com), **đường dẫn mua vé** (sản phẩm Haravan `racejungle.com/products/<slug>`), **giá vé công khai**, **mã ưu đãi + thời hạn** (nếu có), **album ảnh** của giải nằm đâu.
+Cần: **giải/trại chạy nào** (+ năm), **tên miền phụ đích** (ví dụ skypaths.vn, utcb.racejungle.com), **đường dẫn mua vé** (sản phẩm Haravan của cửa hàng bán giải đó: `racejungle.com/products/<slug>`, hoặc `skypaths.vn/products/<slug>` với các giải Sky Paths như UTHG2027; hỏi nếu chưa rõ. Sửa nội dung trang sản phẩm: skill `sky-sua-trang-ban-ve-haravan`), **giá vé công khai**, **mã ưu đãi + thời hạn** (nếu có), **album ảnh** của giải nằm đâu.
 Không tự bịa giá/mã/số liệu — thiếu thì hỏi. FAN100=100k từng là suy đoán theo tên → luôn xác nhận con số.
 
 ## Bước 1 — Nạp dữ liệu giải (không bịa)

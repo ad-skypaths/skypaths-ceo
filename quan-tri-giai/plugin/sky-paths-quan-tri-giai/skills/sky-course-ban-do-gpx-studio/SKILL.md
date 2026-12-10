@@ -1,6 +1,6 @@
 ---
 name: "sky-course-ban-do-gpx-studio"
-description: "Làm bản đồ cung đường và tệp GPS giải chạy Race Jungle bằng gpx.studio/app cùng các script đọc, ghép GPS. Dùng khi vẽ, sửa, ghép, cắt tuyến, gắn checkpoint, tính độ cao leo, dựng hoặc cập nhật bản đồ My Maps (trạm tên đủ vị trí, biểu tượng có chữ CP)."
+description: "Làm bản đồ cung đường và tệp GPS giải chạy Race Jungle bằng gpx.studio/app cùng các script đọc, ghép GPS. Dùng khi vẽ, sửa, ghép, cắt tuyến, gắn checkpoint, tính độ cao leo, lấy lại độ cao bằng gpx.studio, làm bảng PDF cự ly, độ cao leo, giờ COT, giờ xuất phát và điều kiện tham gia, dựng hoặc cập nhật bản đồ My Maps (trạm tên đủ vị trí, biểu tượng có chữ CP)."
 ---
 
 # Bản đồ cung đường và tệp GPS giải chạy (lớp Đường đua — task "[p] RJ P - Layer: Course")
@@ -53,6 +53,28 @@ Script dùng lại trên máy Đức: `~/rjtools/gpxsum.py` (tóm tắt nhiều 
 - Ổ `Extreme SSD` không gắn được vào dòng lệnh. Dùng device_list_dir hoặc device_stage_files thay.
 - Tệp GPS vẽ bằng GPS Visualizer có độ cao nội suy từ mô hình địa hình, nên số leo và xuống của tuyến vòng gần như bằng nhau. Tuyến xuất phát và về đích ở hai nơi khác nhau (ví dụ 42 ki lô mét Cao Bằng) thì leo khác xuống.
 - Xong việc phải ĐÓNG tab trình duyệt đã mở.
+
+## 4B. Lấy lại độ cao bằng gpx.studio khi không mở được hộp chọn tệp (chạy thật 06–07/12/2026, UTHG2027)
+
+Dùng khi tệp GPX có độ cao cũ, nội suy, hoặc không có độ cao. Mọi số độ cao leo đưa vào bảng phải đo trên cùng một nguồn độ cao: gpx.studio (nguồn Mapterhorn), lọc nhiễu 2 mét.
+
+1. Bỏ thẻ `<time>` trong GPX. Ghi mỗi dòng GPX thành một dòng CSV (cột `g`), đưa lên Drive qua trình kết nối, vào thư mục riêng tư; Drive đổi thành Google Trang tính. Không chia sẻ công khai: trình kết nối Drive từ chối việc này, đừng thử lại.
+2. Trên một thẻ `docs.google.com`, `fetch` trang tính dạng `gviz/tq?tqx=out:csv`, ghép lại thành chuỗi GPX.
+3. Chèn nút, bấm thật để `window.open('https://gpx.studio/app')`, rồi `postMessage` chuỗi GPX sang.
+4. Trong thẻ gpx.studio: dựng `File`, cho vào `DataTransfer`, phát `dragenter`, `dragover`, `drop` lên `.maplibregl-canvas`.
+5. Công cụ độ cao ở thanh trái, rồi bấm "Request elevation data". Toạ độ tham khảo ở cửa sổ 1456×839: công cụ (14,393), nút (188,238). Luôn chụp màn hình kiểm lại toạ độ trước khi bấm.
+6. Xuất tệp: File → Export… → Download. Tệp về `~/Downloads`.
+7. Lưu bản có độ cao mới tên `<tên gốc>_cao do gpxstudio_v1.gpx` cạnh bản gốc; không ghi đè bản gốc. Không xoá được tệp trong Downloads thì để nguyên và báo người dùng.
+
+## 4C. Bảng PDF cự ly, độ cao leo, giờ COT, giờ xuất phát và điều kiện tham gia (mẫu UTHG2027, 07/12/2026)
+
+Khi chủ giải cần một bảng tổng hợp các cự ly để gửi nhóm làm việc hoặc tiếp thị:
+- **Một trang A4 ngang.** Dựng bằng HTML rồi in PDF bằng Chromium (Playwright), có `printBackground`. Kiểm bằng `pdfinfo` (Pages: 1) và xem ảnh trang trước khi giao. Bảng tràn sang trang 2 thì dùng `table-layout:fixed`, đặt độ rộng cột, giảm cỡ chữ ghi chú.
+- **Cột:** cự ly; cự ly đo GPS; độ cao leo; độ cao xuống; thời gian giới hạn; tốc độ tối thiểu (phút:giây mỗi ki lô mét = thời gian giới hạn ÷ cự ly đo); giờ xuất phát; giờ đóng đường chạy; tuyến dùng để đo; điều kiện tham gia.
+- **Giờ xuất phát theo giờ đóng đường chạy chung:** giờ xuất phát = giờ đóng đường chạy − thời gian giới hạn. Chủ giải có thể đặt riêng cho từng cự ly (UTHG2027: 25 km chạy 06:00 đến 18:00). Ghi rõ ngày trong tuần; cự ly xuất phát từ hôm trước thì phải báo chủ giải.
+- **Đối chiếu ngày đua với trang bán vé** trước khi ghi thứ trong tuần. Lệch thì hỏi chủ giải bằng thẻ lựa chọn.
+- **Điều kiện tham gia** lấy theo quyết định mới nhất của chủ giải, ghi vào bộ nhớ dự án. Mỗi khi chủ giải đổi một con số, ra bản mới có số phiên bản; bản cũ vào thư mục "Old …".
+- Bảng số liệu phải được soát độc lập (agent khác hoặc đối chiếu tự động với tệp đo) trước khi giao.
 
 ## 5. Sửa tuyến đã công bố (Đức chốt 17/11 và 26/11/2026)
 

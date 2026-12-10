@@ -6,9 +6,9 @@ Kho lưu trữ lâu dài các phiên [DẠY AI] của Sky Paths / Race Jungle. L
 
 - [BANG PHIEN DAY AI.md](BANG%20PHIEN%20DAY%20AI.md): phiên nào đang dạy gì, bản mới nhất, đang chờ gì
 - [quan-tri-giai/](quan-tri-giai/): phiên [DẠY AI] QUẢN TRỊ GIẢI
-  - `plugin/sky-paths-quan-tri-giai/`: mã nguồn plugin bản 1.1.9 (phiên HỆ THỐNG giữ)
+  - `plugin/sky-paths-quan-tri-giai/`: mã nguồn plugin bản 1.2.1 (phiên HỆ THỐNG giữ)
   - `plugin/PHIEN BAN PLUGIN MOI NHAT.md`: số bản mới nhất, mọi luồng kiểm trước khi dùng
-  - `plugin/sky-paths-quan-tri-giai_20261207_v1.1.9.plugin`: tệp đóng gói để tải lên claude.ai; các bản cũ ở `plugin/Old Plugin/`
+  - `plugin/sky-paths-quan-tri-giai_20261210_v1.2.1.plugin`: tệp đóng gói để tải lên claude.ai; các bản cũ ở `plugin/Old Plugin/`
   - `quy-trinh/`: tài liệu luồng vận hành, các o và báo cáo Giám đốc (bản 5); bản cũ ở `Old Luong van hanh/`
   - `prompt-mo-luong/`: câu lệnh mở luồng cho giải (bản 4) và lệnh cập nhật plugin trên máy Mac (bản 9); bản cũ ở `Old Prompt mo luong/`
   - `loi-mo-luong/`: 50 lời mở luồng UTHG và CPJP (bản 2); bản cũ ở `Old Loi mo luong/`

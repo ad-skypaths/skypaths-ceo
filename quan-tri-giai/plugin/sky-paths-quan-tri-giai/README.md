@@ -1,8 +1,14 @@
-# sky-paths-quan-tri-giai (bản 1.1.10, 07/12/2026)
+# sky-paths-quan-tri-giai (bản 1.2.1, 10/12/2026)
 
 Từ bản 1.1.0, plugin do phiên **[DẠY AI] HỆ THỐNG** giữ và sửa (chủ kho giao ngày 05/12/2026).
 
-## Bản 1.1.10 (07/12/2026) — Haravan và CRM qua API, một chỗ lấy khoá
+## Bản 1.2.1 (10/12/2026) — gộp mọi nhánh về một bản
+- Lý do: có ba bản vênh nhau cùng số: 1.1.9 ở nhánh chính; 1.1.10 do luồng UTHG2027 (Đường đua, Giám đốc kinh doanh) dựng trên 1.1.8 và đã cài trên claude.ai; 1.1.10 do phiên HỆ THỐNG dựng trên 1.1.9. Chủ giải yêu cầu gộp tất cả skill các luồng đã làm thành một bản mới nhất, số 1.2.1.
+- Bản 1.2.1 có đủ: phần sổ tay 35–40 trang và số thẻ theo giải (1.1.9 nhánh chính); Haravan và CRM qua API, `sky_khoa.py`, `sky-haravan-api`, `sky-crm-skypaths` (HỆ THỐNG); `sky-dang-ban-bib-haravan`, `sky-sua-trang-ban-ve-haravan`, `sky-zalo` 1.2, gpx.studio mục 4B và 4C, đường dẫn mua vé skypaths.vn (luồng UTHG2027).
+- Không đổi nội dung skill nào ngoài việc gộp. Số skill: 61.
+- Hai skill Haravan cùng tồn tại: `sky-haravan-api` (qua API, khi đã có khoá) và `sky-sua-trang-ban-ve-haravan` / `sky-dang-ban-bib-haravan` (qua trang quản trị). Khi đã có khoá API, ưu tiên API; chưa có khoá thì làm qua trang quản trị.
+
+## Bản 1.1.10 nhánh HỆ THỐNG (07/12/2026) — Haravan và CRM qua API, một chỗ lấy khoá
 Chủ giải hỏi: "Tại sao các ô không sử dụng API để nối và làm Haravan, kiểm tra xem bọn nó đang tắc chỗ nào? Ngoài ra, tôi cần kết nối cả CRM." Chỗ tắc tìm được: token Haravan chưa lưu; script hệ quản trị đọc mật khẩu ở tệp nằm trong plugin (bị gỡ khi đóng gói) thay vì Sky's SEC; hai script ghi cứng đường dẫn máy Mac cũ; luật "chỉ chạy trên máy Mac" đã cũ.
 - Mới: `sky-luat-lam-viec/scripts/sky_khoa.py`, một chỗ lấy khoá cho mọi script: biến môi trường → Keychain máy Mac (`luu-key.sh`) → tệp Sky's SEC. Lệnh `kiem` chỉ báo CÓ hay CHƯA CÓ. Luật mục 12 thêm bảng tên khoá.
 - Skill mới `sky-haravan-api`: đọc sản phẩm, mã, đơn, khách; tạo, bật, tắt, xoá mã; sửa sản phẩm. Việc ghi mặc định chỉ xem trước.
@@ -19,6 +25,17 @@ Chủ giải sửa (lời gửi Race Director của CPJP): "Các thẻ giao vi�
 - Số thẻ không cố định: bằng số leader thật, tính từ số trạm, vùng, chặng, cự ly; bỏ dòng "10–15 trang thẻ"; bộ thẻ mở đầu bằng bảng "Danh sách thẻ".
 - Thêm trang bắt buộc "Bản đồ tương tác giữa các khối".
 - Sửa ở `chuan-so-tay-trien-khai.md`, `sky-race-director` mục 6B, `sky-the-giao-viec-truong-nhom` mục 10, khung nhân sự mục 5, Sổ tay vận hành.
+## Bản 1.1.10 luồng UTHG2027 (07/12/2026) — đăng bán BIB kèm album ảnh trên Haravan
+- Ra bản: luồng "UTHG2027 - Giám đốc kinh doanh", theo yêu cầu chủ giải, dựng trên bản 1.1.9 (chưa cài) để giữ phần đã làm.
+- Skill MỚI `sky-dang-ban-bib-haravan`: mở bán BIB lần đầu trên Haravan; thuộc tính NO ALBUM / ALBUM <cự ly> viết hoa, cự ly viết "6KM"; giá album theo bảng ảnh công ty; khuyến mại tự động áp cả album; màu nút album khớp màu cự ly (CSS trong product.liquid, sao lưu tệp gốc trước khi lưu); tab mô tả "Album ảnh/Photo album"; bỏ logo đầu mô tả; lỗi Haravan sinh biến thể rác khi đổi tên giá trị trong khung thuộc tính.
+- `sky-business-director`: bảng khối Bán vé gọi skill mới; thêm luật "luôn dùng `sky-dang-ban-bib-haravan` khi đăng bán BIB lần đầu".
+
+## Bản 1.1.9 luồng UTHG2027 (07/12/2026) — đúc rút từ luồng UTHG2027 - Đường đua
+- Ra bản: phiên luồng "UTHG2027 - Đường đua", theo yêu cầu của chủ giải UTHG2027, dựng trên bản 1.1.8 đang cài. Chưa đối chiếu được hai tệp "PHIEN BAN PLUGIN MOI NHAT.md" (xem ghi chú bàn giao).
+- `sky-zalo` lên 1.2: mục 3B dùng tài khoản Zalo cá nhân của chủ giải; mục 10B gửi tệp PDF khi phiên không có công cụ nạp tệp (trang tính riêng tư, `postMessage`, sự kiện dán); mục 10C thu hồi tin cũ ("Thu hồi", không phải "Xóa chỉ ở phía tôi").
+- `sky-course-ban-do-gpx-studio`: mục 4B lấy lại độ cao bằng gpx.studio khi không mở được hộp chọn tệp; mục 4C bảng PDF một trang gồm cự ly, độ cao leo, giờ COT, tốc độ tối thiểu, giờ xuất phát (= giờ đóng đường chạy − thời gian giới hạn) và điều kiện tham gia.
+- Skill MỚI `sky-sua-trang-ban-ve-haravan`: sửa mô tả sản phẩm bán vé trên Haravan (lưu bản gốc, sửa bằng script, đưa lên qua trang quản trị khi chưa có mã khoá API, kiểm lại trang công khai, không đổi giá).
+- `sky-dung-landing-page-giai`: đường dẫn mua vé có thể ở `skypaths.vn` (giải Sky Paths như UTHG2027), không chỉ racejungle.com.
 
 ## Bản 1.1.8 (06/12/2026) — sổ tay triển khai gọn, thẻ giao việc đủ kinh phí
 - Lý do: Race Director từng lập sổ tay hơn 300 trang, không đọc và áp dụng được.
