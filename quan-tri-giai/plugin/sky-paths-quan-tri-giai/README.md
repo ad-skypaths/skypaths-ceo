@@ -1,6 +1,11 @@
-# sky-paths-quan-tri-giai (bản 1.2.1, 10/12/2026)
+# sky-paths-quan-tri-giai (bản 1.2.2, 10/12/2026)
 
 Từ bản 1.1.0, plugin do phiên **[DẠY AI] HỆ THỐNG** giữ và sửa (chủ kho giao ngày 05/12/2026).
+
+## Bản 1.2.2 (10/12/2026) — cấm luồng giải tự sửa plugin
+- Chủ giải chốt: "từ nay CẤM các giải tự ý đụng vào Plugin trừ luồng DẠY AI". Chỉ các phiên [DẠY AI] (QUẢN TRỊ GIẢI, HỆ THỐNG) được sửa, đóng gói, phát hành.
+- `sky-luat-lam-viec` mục 14: thêm điểm 0 (cấm), điểm 1 chỉ phiên [DẠY AI] ra bản, điểm 4 thêm cách luồng giải ghi đề xuất.
+- `sky-dong-goi-plugin`: thêm mục chặn luồng giải đóng gói plugin này.
 
 ## Bản 1.2.1 (10/12/2026) — gộp mọi nhánh về một bản
 - Lý do: có ba bản vênh nhau cùng số: 1.1.9 ở nhánh chính; 1.1.10 do luồng UTHG2027 (Đường đua, Giám đốc kinh doanh) dựng trên 1.1.8 và đã cài trên claude.ai; 1.1.10 do phiên HỆ THỐNG dựng trên 1.1.9. Chủ giải yêu cầu gộp tất cả skill các luồng đã làm thành một bản mới nhất, số 1.2.1.

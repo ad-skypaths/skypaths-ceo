@@ -7,6 +7,9 @@ description: "Đóng gói skill, agent, lịch quét của Race Jungle thành pl
 
 Đọc `sky-luat-lam-viec` trước. Gói chỉ chứa cách làm; dữ liệu giải, khoá, mật khẩu do tài khoản nhận tự cấp.
 
+## Ai được dùng skill này cho plugin sky-paths-quan-tri-giai (anh chốt 10/12/2026)
+Chỉ phiên [DẠY AI] (QUẢN TRỊ GIẢI, HỆ THỐNG) được đóng gói và phát hành `sky-paths-quan-tri-giai`. Luồng của giải dừng ngay, ghi đề xuất theo `sky-luat-lam-viec` mục 14 điểm 0 và 4.
+
 ## Đầu vào bắt buộc (thiếu thì hỏi)
 1. Danh sách khối đưa vào gói.
 2. Người nhận, dùng cho giải nào, cùng nhãn hiệu hay ban tổ chức khác.

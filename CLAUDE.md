@@ -14,6 +14,8 @@ Kho này là nơi lưu lâu dài cho các phiên Claude Code có tên bắt đ�
 
 Khi có phiên [DẠY AI] mới: tạo thư mục mới theo tên nghiệp vụ (chữ thường, không dấu, nối bằng gạch ngang), thêm một dòng vào bảng trên và vào `BANG PHIEN DAY AI.md`.
 
+**Plugin `sky-paths-quan-tri-giai`: CẤM luồng của giải đụng vào (chủ kho chốt 10/12/2026).** Chỉ các phiên [DẠY AI] (QUẢN TRỊ GIẢI, HỆ THỐNG) được sửa skill, đóng gói, đặt số bản, phát hành. Luồng giải (Race Director, Business Director, các o của UTHG, CPJP, UTCB…) chỉ ghi đề xuất. Luật đầy đủ: skill `sky-luat-lam-viec` mục 14 điểm 0.
+
 ## 2. Đọc chéo: được đọc, không được sửa
 
 - Mọi phiên được ĐỌC toàn bộ kho để hiểu công việc của phiên khác.
