@@ -1,6 +1,19 @@
-# sky-paths-quan-tri-giai (bản 1.1.8, 06/12/2026)
+# sky-paths-quan-tri-giai (bản 1.1.10, 07/12/2026)
 
 Từ bản 1.1.0, plugin do phiên **[DẠY AI] HỆ THỐNG** giữ và sửa (chủ kho giao ngày 05/12/2026).
+
+
+## Bản 1.1.10 (07/12/2026) — đăng bán BIB kèm album ảnh trên Haravan
+- Ra bản: luồng "UTHG2027 - Giám đốc kinh doanh", theo yêu cầu chủ giải, dựng trên bản 1.1.9 (chưa cài) để giữ phần đã làm.
+- Skill MỚI `sky-dang-ban-bib-haravan`: mở bán BIB lần đầu trên Haravan; thuộc tính NO ALBUM / ALBUM <cự ly> viết hoa, cự ly viết "6KM"; giá album theo bảng ảnh công ty; khuyến mại tự động áp cả album; màu nút album khớp màu cự ly (CSS trong product.liquid, sao lưu tệp gốc trước khi lưu); tab mô tả "Album ảnh/Photo album"; bỏ logo đầu mô tả; lỗi Haravan sinh biến thể rác khi đổi tên giá trị trong khung thuộc tính.
+- `sky-business-director`: bảng khối Bán vé gọi skill mới; thêm luật "luôn dùng `sky-dang-ban-bib-haravan` khi đăng bán BIB lần đầu".
+
+## Bản 1.1.9 (07/12/2026) — đúc rút từ luồng UTHG2027 - Đường đua
+- Ra bản: phiên luồng "UTHG2027 - Đường đua", theo yêu cầu của chủ giải UTHG2027, dựng trên bản 1.1.8 đang cài. Chưa đối chiếu được hai tệp "PHIEN BAN PLUGIN MOI NHAT.md" (xem ghi chú bàn giao).
+- `sky-zalo` lên 1.2: mục 3B dùng tài khoản Zalo cá nhân của chủ giải; mục 10B gửi tệp PDF khi phiên không có công cụ nạp tệp (trang tính riêng tư, `postMessage`, sự kiện dán); mục 10C thu hồi tin cũ ("Thu hồi", không phải "Xóa chỉ ở phía tôi").
+- `sky-course-ban-do-gpx-studio`: mục 4B lấy lại độ cao bằng gpx.studio khi không mở được hộp chọn tệp; mục 4C bảng PDF một trang gồm cự ly, độ cao leo, giờ COT, tốc độ tối thiểu, giờ xuất phát (= giờ đóng đường chạy − thời gian giới hạn) và điều kiện tham gia.
+- Skill MỚI `sky-sua-trang-ban-ve-haravan`: sửa mô tả sản phẩm bán vé trên Haravan (lưu bản gốc, sửa bằng script, đưa lên qua trang quản trị khi chưa có mã khoá API, kiểm lại trang công khai, không đổi giá).
+- `sky-dung-landing-page-giai`: đường dẫn mua vé có thể ở `skypaths.vn` (giải Sky Paths như UTHG2027), không chỉ racejungle.com.
 
 ## Bản 1.1.8 (06/12/2026) — sổ tay triển khai gọn, thẻ giao việc đủ kinh phí
 - Lý do: Race Director từng lập sổ tay hơn 300 trang, không đọc và áp dụng được.

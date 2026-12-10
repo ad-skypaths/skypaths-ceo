@@ -1,9 +1,11 @@
 ---
 name: sky-zalo
-description: "Làm việc trên Zalo bản trình duyệt (chat.zalo.me) bằng tài khoản Race Jungle qua Chrome: gửi tin nhắn, gửi ảnh và tệp, đọc hội thoại, thả cảm xúc, gửi hàng loạt vào các nhóm đại lý. Dùng khi cần \"gửi Zalo\", \"nhắn nhóm đại lý\", \"gửi poster qua Zalo\", \"đọc nhóm Zalo\", \"thả tim Zalo\"."
+description: "Làm việc trên Zalo bản trình duyệt (chat.zalo.me) qua Chrome, bằng tài khoản Race Jungle hoặc tài khoản cá nhân của chủ giải: gửi tin nhắn, gửi ảnh và tệp PDF (kể cả khi không có công cụ nạp tệp), thu hồi tin cũ, đọc hội thoại, thả cảm xúc, gửi hàng loạt vào các nhóm đại lý. Dùng khi cần \"gửi Zalo\", \"gửi file vào nhóm\", \"thu hồi bản cũ\", \"nhắn nhóm đại lý\", \"gửi poster qua Zalo\", \"đọc nhóm Zalo\", \"thả tim Zalo\"."
 ---
 
-# sky-zalo (phiên bản 1.1) — Làm việc trên Zalo bằng tài khoản Race Jungle
+# sky-zalo (phiên bản 1.2) — Làm việc trên Zalo qua Chrome
+
+> **Phiên bản 1.2 (07/12/2026)** thêm ba mục chạy thật cho UTHG2027: tài khoản cá nhân của chủ giải (mục 3B), gửi tệp PDF khi không có công cụ nạp tệp (mục 10B), thu hồi tin cũ (mục 10C).
 
 > **Phiên bản 1.1 (05/09/2026)** sửa bốn lỗi của bản 1.0, phát hiện khi chạy thử thật: bộ chọn tin nhắn sai, mở hội thoại không ăn, khái niệm "tin của mình" sai khi đổi tài khoản, và `navigate` chiếm thẻ của người dùng.
 
@@ -48,6 +50,12 @@ JSON.stringify({
 **Bắt buộc.** `document.title` phải là **"Zalo - Race Jungle"**. Ra "Zalo - Dang Duc" là tài khoản cá nhân. Đối chiếu thêm bằng ảnh chụp: ảnh đại diện góc trên bên trái phải là biểu tượng Race Jungle.
 
 Không khớp thì dừng, chụp màn hình, hỏi Tổng giám đốc. **Không tự đăng nhập, không tự đổi tài khoản.**
+
+## 3B. Khi chủ giải bảo gửi bằng Zalo của chính họ
+
+Chrome của mỗi chủ giải có thể đăng nhập tài khoản Zalo CÁ NHÂN, không phải Race Jungle. Ví dụ ngày 07/12/2026, `document.title` ra "Zalo - <tên chủ giải>". Khi đó:
+- Được làm tiếp nếu chủ giải đã nói rõ gửi từ tài khoản của họ, và tên nhóm khớp với tên họ nói. Ghi vào bộ nhớ dự án: chủ giải gọi nhóm nào bằng tên gì (ví dụ "nhóm Lead MKT" là nhóm Zalo "Lead MKT SP").
+- Không tự đổi tài khoản, không tự đăng nhập.
 
 ## 4. Bộ chọn ĐÚNG (bản 1.0 sai chỗ này)
 
@@ -207,6 +215,30 @@ document.getElementById('rjpick').remove();
 6. Bốn tệp cỡ 1,2 MB mất khoảng một phút. Chờ và kiểm tra đã gửi xong.
 
 Muốn gửi **tệp gốc** (đại lý tải về đăng lại, không bị nén) thì dùng ô đính tệp sẵn có qua `find` + `file_upload`.
+
+## 10B. Gửi TỆP (PDF) khi phiên làm việc KHÔNG có `file_upload`
+
+Phiên chạy trên máy chủ đám mây có thể không có công cụ nạp tệp vào Chrome. Đường đã chạy thật ngày 07/12/2026 (tệp PDF 120 KB, đúng mã băm SHA-256 sau khi chuyển):
+
+1. Mã hoá tệp thành base64. Ghi thành CSV một cột, dòng đầu là `g`, mỗi dòng sau 40.000 ký tự, mọi ô trong ngoặc kép.
+2. Đưa CSV lên Google Drive qua trình kết nối Drive, vào một thư mục RIÊNG TƯ. Drive tự đổi thành Google Trang tính. Không chia sẻ công khai.
+3. Mở trang tính đó trong một thẻ `docs.google.com`. Chạy `fetch('/spreadsheets/d/<ID>/gviz/tq?tqx=out:csv')`, bỏ ngoặc kép, ghép các dòng, giải base64, so SHA-256 với tệp gốc.
+4. Chèn một nút vào trang. Bấm nút bằng `computer` → `left_click`, vì trình duyệt chỉ cho mở cửa sổ khi có cú bấm thật. Nút chạy `window.open('https://chat.zalo.me/')` rồi cứ 1,5 giây `postMessage({rjpdf:1,b64,name},'*')` trong 60 giây.
+5. Trong thẻ Zalo mới, gắn `addEventListener('message',…)` để nhận dữ liệu. Mở nhóm theo mục 6.
+6. Dựng `new File([bytes], name, {type:'application/pdf'})`, cho vào `DataTransfer`, rồi phát sự kiện `paste` trên `#richInput`.
+7. Chụp màn hình thấy "1 file" ở khung xem trước, rồi bấm mũi tên gửi.
+8. Đóng cả thẻ Zalo lẫn thẻ trang tính.
+
+Lưu ý: tên tệp phải là tên sạch, đúng như người dùng muốn người nhận thấy. Mỗi lần gửi, ghi vào bộ nhớ dự án giờ gửi, tên nhóm và bản số mấy.
+
+## 10C. Thu hồi tin hoặc tệp đã gửi
+
+Chỉ làm khi người dùng yêu cầu rõ ("thu hồi bản cũ"). Thu hồi xong là mất với mọi người trong nhóm, không lấy lại được.
+
+1. Gửi bản mới TRƯỚC, kiểm bản mới đã lên nhóm rồi mới thu hồi bản cũ.
+2. Rê chuột (`hover`) lên bong bóng tin cũ. Hiện ba nút nhỏ bên trái bong bóng; bấm nút `…`.
+3. Trong menu, bấm **"Thu hồi"** (chữ đỏ). KHÔNG bấm "Xóa chỉ ở phía tôi", vì nút đó chỉ xoá ở máy mình, người khác vẫn thấy.
+4. Chụp màn hình thấy dòng "Tin nhắn đã được thu hồi" đúng chỗ tin cũ.
 
 ## 11. Bước cuối — Dọn dẹp
 

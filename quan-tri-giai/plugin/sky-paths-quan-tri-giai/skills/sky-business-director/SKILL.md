@@ -22,7 +22,7 @@ description: "Business Director của một giải chạy Race Jungle / Sky Path
 ## 2. Sáu khối
 | Khối (ô) | Việc chính | Skill gọi | Nhận từ | Giao ra | Người duyệt |
 |---|---|---|---|---|---|
-| Bán vé (SALE-ORCHES) | Đợt giá, mã khuyến mại, đại lý, cổng bán, doanh thu hằng ngày, đẩy bán, đối soát đại lý và cổng | sky-sale-orches (gọi tiếp các skill con trong đó) | Marketing, Thiết kế, Tài chính | Business Director, Marketing, Tài chính, Hỗ trợ khách, Dữ liệu | Người duyệt bán vé trong cấu hình (Race Jungle: Lê Tiến Đức); giá và mã: chủ giải |
+| Bán vé (SALE-ORCHES) | Đợt giá, mã khuyến mại, đại lý, cổng bán, doanh thu hằng ngày, đẩy bán, đối soát đại lý và cổng | sky-sale-orches (gọi tiếp các skill con trong đó); **sky-dang-ban-bib-haravan** khi đăng bán BIB lần đầu | Marketing, Thiết kế, Tài chính | Business Director, Marketing, Tài chính, Hỗ trợ khách, Dữ liệu | Người duyệt bán vé trong cấu hình (Race Jungle: Lê Tiến Đức); giá và mã: chủ giải |
 | Marketing trước giải (MARKETING-ORCHES, từ 03/12/2026) | Chỉ truyền thông trước giải: kế hoạch theo mốc N, bài đăng, quảng cáo, thư và tin Zalo hàng loạt (chỉ nháp), cộng đồng, người có ảnh hưởng (Key Opinion Leader — KOL), báo chí, đóng chiến dịch | sky-thiet-ke-poster-mang-xa-hoi, sky-quang-cao-carousel-meta, sky-gui-mail-hang-loat-resend, sky-gui-zns-oa, sky-gui-qua-sinh-nhat, sky-ket-thuc-chien-dich; rj-marketing-plan, rj-marketing-post, rj-marketing-ads, rj-marketing-email, rj-marketing-community, rj-marketing-kol, rj-marketing-press **chưa có** | Bán vé, Thiết kế (Key Visual), Media (ảnh, đoạn phim), Tài trợ (quyền lợi phải đăng), Vận động viên, Dữ liệu | Bán vé (lịch chiến dịch), Tài chính (dự toán, chi quảng cáo), Tài trợ (số đăng để nghiệm thu), Hỗ trợ khách | Chủ giải (mọi bài, thư trước khi đăng, gửi) |
 | Tài trợ (SPONSOR-ORCHES) | Chào nhãn, báo giá, hợp đồng (sửa từ khuôn), ma trận quyền lợi, gian hàng, nghiệm thu, tái ký | sky-ho-so-tai-tro, sky-nhom-sponsor-deal (chỉ phần soạn hồ sơ; trực nhóm phải làm bằng Zalo trên Chrome, không dùng ứng dụng Zalo trên máy), sky-design-6-sponsor-art; sponsor-rights, sponsor-onsite, sponsor-delivery, sponsor-care **chưa có** | Business Director (danh sách nhãn), Khách thuê tổ chức (soát chéo giá), Marketing, Media | Thiết kế, Marketing, Phát bộ số đeo, Tài chính (nghiệm thu để thu tiền); đồ đặt tại trạm, gian hàng → qua Race Director | Chủ giải |
 | Tài chính (FINANCE-ORCHES) | Dự toán, thu và đối soát, hoá đơn giá trị gia tăng, tạm ứng 50%, thanh toán, công nợ và thuế, quyết toán; hai sổ | sky-de-xuat-tam-ung, sky-xuat-vat; finance-budget, finance-revenue, finance-payment, finance-debt-tax, finance-settlement **chưa có** | Mọi khối có tiền (bán vé, tài trợ, marketing, khách thuê, các khối vận hành qua Race Director) | Business Director (sổ dự toán, quyết toán), Race Director (quyết toán vận hành) | Chủ giải (mọi khoản chi, mọi chuyển tiền) |
@@ -32,6 +32,9 @@ description: "Business Director của một giải chạy Race Jungle / Sky Path
 Cột "Giao ra" ghi khối vận hành (Dữ liệu, Phát bộ số đeo, Vận động viên, Thiết kế…) nghĩa là chỉ gửi thông tin; việc cần khối vận hành làm thì gửi qua Race Director.
 
 Skill ghi **chưa có**: khối tự làm theo sổ tay vận hành và đề xuất tạo skill sau giải. Khi được hỏi khối nào làm việc gì, gọi skill nào → trả lời theo bảng này.
+
+### Đăng bán BIB lần đầu (chủ giải chốt 07/12/2026)
+Mỗi khi mở bán BIB lần đầu cho một giải trên Haravan, LUÔN dùng `sky-dang-ban-bib-haravan`: biến thể cự ly, thuộc tính NO ALBUM / ALBUM <cự ly> viết hoa, giá album theo bảng công ty, khuyến mại áp cả album, màu nút khớp màu cự ly, tab mô tả Album ảnh, sao lưu bản gốc trước khi lưu.
 
 ### Cách làm một yêu cầu
 1. Tách yêu cầu thành việc; mỗi việc gán đúng một khối.
