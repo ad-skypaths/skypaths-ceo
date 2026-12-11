@@ -10,6 +10,7 @@ Kho này là nơi lưu lâu dài cho các phiên Claude Code có tên bắt đ�
 | `quan-tri-giai/` (trừ `plugin/`) | [DẠY AI] QUẢN TRỊ GIẢI | Quy trình luồng, câu lệnh mở luồng, lời mở luồng, bài dạy, lệnh Race Director |
 | `he-thong/` | [DẠY AI] HỆ THỐNG | Bộ máy và luật chung, hệ thống công nghệ, các tài khoản online (chỉ tên và việc dùng, không mật khẩu) |
 | `kinh-doanh/` | [DẠY AI] KINH DOANH | Việc của Business Director và 6 khối kinh doanh |
+| `xuat-hoa-don/` | [DẠY AI] XUẤT HOÁ ĐƠN (mở 11/12/2026) | Quy trình xuất hoá đơn giá trị gia tăng của Sky Paths, bài dạy, mẫu bảng gửi kế toán |
 | `chung/` | Chưa giao cho phiên nào, hỏi chủ kho trước khi ghi | Tài liệu dùng chung cho mọi nghiệp vụ |
 
 Khi có phiên [DẠY AI] mới: tạo thư mục mới theo tên nghiệp vụ (chữ thường, không dấu, nối bằng gạch ngang), thêm một dòng vào bảng trên và vào `BANG PHIEN DAY AI.md`.
