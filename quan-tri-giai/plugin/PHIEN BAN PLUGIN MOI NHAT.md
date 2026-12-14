@@ -2,12 +2,15 @@
 
 | Mục | Giá trị |
 |---|---|
-| Số bản | **1.2.2** |
-| Ngày giờ phát hành (giờ Việt Nam) | 10/12/2026 |
-| Tệp plugin | `sky-paths-quan-tri-giai_20261210_v1.2.2.plugin` |
+| Số bản | **1.2.3** |
+| Ngày giờ phát hành (giờ Việt Nam) | 14/12/2026 |
+| Tệp plugin | `sky-paths-quan-tri-giai_20261214_v1.2.3.plugin` |
 | Nơi lấy tệp | GitHub `ad-skypaths/skypaths-ceo`, nhánh `main`, thư mục `quan-tri-giai/plugin/` |
-| Phiên giữ plugin | [DẠY AI] HỆ THỐNG (bản 1.1.3 đến 1.1.9 do [DẠY AI] QUẢN TRỊ GIẢI làm theo lệnh chủ kho; 1.1.10 do HỆ THỐNG; 1.2.1 và 1.2.2 do QUẢN TRỊ GIẢI theo lệnh chủ kho). Chỉ phiên [DẠY AI] được ra bản; luồng giải bị cấm (10/12/2026) |
+| Phiên giữ plugin | [DẠY AI] HỆ THỐNG (bản 1.1.3 đến 1.1.9 do [DẠY AI] QUẢN TRỊ GIẢI làm theo lệnh chủ kho; 1.1.10 do HỆ THỐNG; 1.2.1 đến 1.2.3 do QUẢN TRỊ GIẢI theo lệnh chủ kho). Chỉ phiên [DẠY AI] được ra bản; luồng giải bị cấm (10/12/2026) |
 | Số skill | 61 |
+
+## Thay đổi của bản 1.2.3
+- Mọi tệp và tài liệu của mọi giải lưu đúng chỗ trên Shared Drive của 1@ultratrail.vn: bảng `sky-luat-lam-viec/references/ban-do-shared-drive.md`; RD và BD kiểm các o làm đúng.
 
 ## Thay đổi của bản 1.2.2
 - CẤM luồng giải tự sửa, đóng gói, phát hành plugin; chỉ phiên [DẠY AI] được làm (`sky-luat-lam-viec` mục 14 điểm 0, `sky-dong-goi-plugin`). Luồng giải ghi đề xuất.
@@ -30,6 +33,7 @@
 ## Lịch sử
 | Bản | Ngày | Phiên làm | Nội dung chính |
 |---|---|---|---|
+| 1.2.3 | 14/12/2026 | QUẢN TRỊ GIẢI | Mọi tệp lưu đúng chỗ trên Shared Drive 1@ultratrail.vn |
 | 1.2.2 | 10/12/2026 | QUẢN TRỊ GIẢI | Cấm luồng giải tự sửa plugin, chỉ phiên [DẠY AI] |
 | 1.2.1 | 10/12/2026 | QUẢN TRỊ GIẢI | Gộp 1.1.9, 1.1.10 HỆ THỐNG và 1.1.10 luồng UTHG2027 (61 skill) |
 | 1.1.10 luồng | 07/12/2026 | UTHG2027 (Đường đua, Giám đốc kinh doanh) | Đăng bán BIB, sửa trang vé Haravan, Zalo 1.2, gpx 4B 4C (dựng trên 1.1.8, đã gộp vào 1.2.1) |

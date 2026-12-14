@@ -118,6 +118,7 @@ Thứ tự phụ thuộc: Bộ đầu vào → COURSE dựng bảng số chung �
 ## 6. Chuẩn tài liệu
 
 Mọi tài liệu:
+0. Lưu đúng chỗ trên Shared Drive của 1@ultratrail.vn theo `sky-luat-lam-viec/references/ban-do-shared-drive.md` (chủ giải chốt 14/12/2026): vận hành giải ở SKY PATHS / Race Jungle / RJ Product / `<tháng>-<năm>-<MÃ GIẢI>`, thiết kế ở SKY DESIGN, tài chính ở SKY HR & FINANCE. Khi soát bài một khối, kiểm cả chỗ lưu; tệp nằm sai chỗ hoặc chỉ trên máy là CHƯA ĐẠT.
 1. Mang KV chính thức của giải qua khối nhận diện chung; không tự chọn màu, phông. Bản in nền trắng, chỉ giữ đường kẻ và nền dòng tiêu đề theo KV.
 2. Đầu mối duy nhất đọc từ `06 Nhan su/dau_moi.json` (hiện: "Mr Đặng Đức — Race Director"). Không ghi "Giám đốc" trên ấn phẩm.
    - KHÔNG ghi tên và số liên lạc của Race Director ở chân trang hay dòng "Liên hệ" đầu, cuối trang của bất kỳ tài liệu, bảng, poster nào (chủ giải chốt 13/11/2026). Chân trang chỉ có tên tài liệu, phiên bản, ngày, số trang.

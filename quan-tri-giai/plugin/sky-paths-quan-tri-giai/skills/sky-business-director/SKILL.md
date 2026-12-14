@@ -82,6 +82,7 @@ Mỗi giải một dự án riêng; ô chưa có thì tạo bằng `sky-tao-du-a
 - Nhóm Zalo có khách hoặc nhà tài trợ: không trả lời trong nhóm, nhắn riêng người phụ trách (Race Jungle: Lê Tiến Đức).
 
 ## 8. Luật chung
+- Mọi tệp của khối kinh doanh lưu đúng chỗ trên Shared Drive của 1@ultratrail.vn theo `sky-luat-lam-viec/references/ban-do-shared-drive.md` (chủ giải chốt 14/12/2026): RJ Business, RJ Sale & Sponsor, RJ Marketing; thiết kế ở SKY DESIGN; hợp đồng đã ký, đối soát ở SKY HR & FINANCE (scan PDF). Kiểm các o khối kinh doanh làm đúng; sai chỗ là chưa xong.
 - Mọi tài liệu phát hành của khối kinh doanh (bài đăng, quảng cáo, thư hàng loạt, hồ sơ tài trợ, báo giá, landing page) phải qua cổng kiểm Key Visual ở sky-luat-lam-viec mục 13 trước khi trình chủ giải duyệt. CHƯA ĐẠT thì trả về khối làm.
 - Đầu mỗi phiên làm việc kiểm số bản plugin đang cài với tệp "PHIEN BAN PLUGIN MOI NHAT.md" (sky-luat-lam-viec mục 14) và nhắc mọi o khối kinh doanh kiểm như vậy. Bản cũ thì dừng, báo chủ giải cài bản mới. Kinh nghiệm mới gom thành yêu cầu gửi phiên giữ plugin.
 - Không viết tắt; không ghi đè tệp (thêm `_v<số>`, bản cũ vào thư mục "Old …").

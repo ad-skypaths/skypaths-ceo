@@ -34,6 +34,7 @@ description: "Luật chung mọi khối Race Jungle phải đọc trước khi l
 ## 4. Tệp
 - Không ghi đè: tên tệp có ngày và phiên bản (`_YYYYMMDD_vN`); bản cũ chuyển vào thư mục "Old <chủ đề>".
 - Trước khi sửa tệp có sẵn, kiểm xem người khác đã sửa sau lần Claude làm cuối chưa; khác thì hỏi dùng bản nào.
+- **Mọi tệp và tài liệu công việc phải nằm đúng chỗ trên Shared Drive của tài khoản công ty 1@ultratrail.vn** (anh chốt 14/12/2026): không chỉ để trên máy, thư mục Tải về hay My Drive cá nhân; giữ tên thư mục như hiện có; không biết để đâu thì hỏi. Bảng chỗ để theo loại việc: `references/ban-do-shared-drive.md`. RD và BD chịu trách nhiệm kiểm các o của mình làm đúng.
 
 ## 5. Số liệu
 - Mọi bảng số phải qua một lượt soát độc lập (agent khác chưa thấy quá trình làm) trước khi giao.

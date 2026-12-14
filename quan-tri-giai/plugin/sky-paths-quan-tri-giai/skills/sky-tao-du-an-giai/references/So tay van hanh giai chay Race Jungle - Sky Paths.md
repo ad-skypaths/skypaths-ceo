@@ -472,7 +472,7 @@ Mỗi tài khoản nhận plugin phải nối đủ các mục dưới đây tr�
 
 | Đấu nối | Dùng để | Khối dùng | Cách kiểm |
 | --- | --- | --- | --- |
-| Google Drive (Shared Drive của công ty) | Hồ sơ, GPX, ảnh, tệp in | Tất cả | Tìm được thư mục giải |
+| Google Drive (Shared Drive của công ty, tài khoản 1@ultratrail.vn; mọi tệp lưu đúng chỗ theo `sky-luat-lam-viec/references/ban-do-shared-drive.md`) | Hồ sơ, GPX, ảnh, tệp in | Tất cả | Tìm được thư mục giải |
 | Google Sheets | Mẫu đăng ký bỏ cuộc, bảng đầu mối, bảng gốc vận động viên | SAFE, TIMING, DATA, SALE | Đọc được tab câu trả lời mẫu bỏ cuộc |
 | Gmail | Thư vận động viên, kế toán, Sở | ATHLETE, FINANCE, LICENSE, SUPPORT | Tìm được thư gần nhất |
 | Google Calendar | Lịch họp, lịch tổng | Race Director | Đọc được lịch tuần |

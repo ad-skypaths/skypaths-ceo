@@ -1,6 +1,10 @@
-# sky-paths-quan-tri-giai (bản 1.2.2, 10/12/2026)
+# sky-paths-quan-tri-giai (bản 1.2.3, 14/12/2026)
 
 Từ bản 1.1.0, plugin do phiên **[DẠY AI] HỆ THỐNG** giữ và sửa (chủ kho giao ngày 05/12/2026).
+
+## Bản 1.2.3 (14/12/2026) — mọi tệp lưu đúng chỗ trên Shared Drive
+- Chủ giải chốt: tất cả tệp và tài liệu phải đưa vào đúng chỗ trên Shared Drive của 1@ultratrail.vn; giữ tên thư mục như hiện có.
+- Mới: `sky-luat-lam-viec/references/ban-do-shared-drive.md` (bảng chỗ để theo loại việc). Luật chung mục 4 thêm dòng; `sky-race-director` mục 6 điểm 0; `sky-business-director` mục 8; Sổ tay vận hành dòng Google Drive.
 
 ## Bản 1.2.2 (10/12/2026) — cấm luồng giải tự sửa plugin
 - Chủ giải chốt: "từ nay CẤM các giải tự ý đụng vào Plugin trừ luồng DẠY AI". Chỉ các phiên [DẠY AI] (QUẢN TRỊ GIẢI, HỆ THỐNG) được sửa, đóng gói, phát hành.
