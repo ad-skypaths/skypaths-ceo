@@ -1,0 +1,253 @@
+# SKY PATHS CHAMPIONSHIP — chuỗi giải để runner tập luyện và tính điểm
+
+Tài liệu DẠY AI · bản 8 · 14/12/2026 (giờ Việt Nam)
+
+**Bản 8 đổi so với bản 7 — ngày cụ thể mùa 1 [anh giao em tự chọn, mọi giải Thứ Sáu đến Chủ nhật]:**
+
+| # | Giải | Ngày | Ghi chú |
+|---|---|---|---|
+| 1 | Ultra Trail Hà Giang — Major, mở màn | 12 – 14/03/2027 | đúng lịch UTHG trong plugin |
+| 2 | Trạm Tấu Sky Paths | 16 – 18/04/2027 | có thể trùng nghỉ Giỗ Tổ Hùng Vương (10/3 âm lịch) — cần tra lại |
+| 3 | Mẫu Sơn Sky Paths | 28 – 30/05/2027 | cuối tuần cuối tháng 5 |
+| 4 | Tam Đảo Sky Paths | 04 – 06/06/2027 | sát Ngày Quốc tế Thiếu nhi 1/6, hợp giải gia đình |
+| 5 | Hàm Lợn Sky Paths | 03 – 05/09/2027 | liền kỳ nghỉ Quốc khánh 2/9 (Thứ Năm) |
+| 6 | Tà Chì Nhù Sky Paths | 01 – 03/10/2027 | cuối tuần đầu tháng 10 |
+| 7 | Ultra Trail Cao Bằng — Minor | 12 – 14/11/2027 | giữa tháng 11 |
+| 8 | Cúc Phương Jungle Paths — Minor | 24 – 26/12/2027 | dịp Giáng sinh, giống mùa 2026 (25 – 27/12) |
+| 9 | Long Cốc Sky Paths | 14 – 16/01/2028 | trước Tết Nguyên Đán 2028 (khoảng 26/01) |
+| 10 | Ultra Trail Hà Giang — Major, chung kết | 10 – 12/03/2028 | giữa tháng 3 |
+
+Ảnh lịch có ngày: `Gui Sales/Sky Paths Championship - Lich giai 2027-2028.png` (bản lưu: `Sky Paths Championship - lich giai 2027-2028_20261214_v2.png`). Bản 7 và ảnh lịch chưa có ngày đã chuyển vào `Old Day AI - Kinh doanh/`.
+
+**Bản 7 đổi so với bản 6:** anh yêu cầu "chỉ lấy 1 đặc trưng duy nhất của địa phương làm điểm nhấn chính trong logo" → [ĐÃ CHỐT nguyên tắc] mỗi logo một đặc trưng; bộ logo lên bản phác 4 (`Sky Paths Championship - goi y ten va logo_20261214_v4.html`, ảnh `Sky Paths Championship - bo logo 6 vong_20261214_v4.png`). Đặc trưng từng nơi và logo vẫn CHƯA CHỐT. Bản 6 và bộ logo bản phác 3 đã chuyển vào `Old Day AI - Kinh doanh/`.
+
+**Bản 6 đổi so với bản 5:** làm lại bộ logo 6 vòng theo yêu cầu "6 vòng là 6 màu chủ đạo khác nhau, sang trọng, đơn giản nhưng ngầu" — xem mục 6.2 (đã thay toàn bộ) và tệp `Sky Paths Championship - goi y ten va logo_20261214_v3.html` (kèm ảnh `Sky Paths Championship - bo logo 6 vong_20261214_v3.png`). Logo vẫn **CHƯA CHỐT**. Bản 5 và trang logo bản 2 đã chuyển vào `Old Day AI - Kinh doanh/`.
+
+**Bản 5 — anh chốt thêm ngày 14/12/2026 [ĐÃ CHỐT], phần này đè lên mọi chỗ khác trong tài liệu:**
+1. **Mùa 1 (2027–2028) bắt đầu bằng UTHG và kết thúc cũng bằng UTHG**: mở màn Ultra Trail Hà Giang giữa tháng 3/2027 → Trạm Tấu 4/2027 → Mẫu Sơn cuối 5/2027 → Tam Đảo đầu 6/2027 → Hàm Lợn đầu 9/2027 → Tà Chì Nhù đầu 10/2027 → Cao Bằng giữa 11/2027 → Cúc Phương cuối 12/2027 → Long Cốc giữa 1/2028 → **chung kết UTHG giữa tháng 3/2028**. Tổng 10 giải.
+2. **Tam Đảo là một vòng tích điểm như bình thường** (hệ số ×1, tính vào thưởng đủ 6 giải ×1).
+3. **Tên 6 giải đã chốt**: Trạm Tấu Sky Paths, Mẫu Sơn Sky Paths, Tam Đảo Sky Paths, Hàm Lợn Sky Paths, Tà Chì Nhù Sky Paths, Long Cốc Sky Paths. **Logo chưa chốt.**
+4. Ảnh lịch giải gửi sales gọi tài trợ: `Gui Sales/Sky Paths Championship - Lich giai 2027-2028.png` (chỉ liệt kê giải theo thời gian, không có luật điểm, không có logo phác).
+
+**Còn mở sau bản 5:** UTHG mở màn 3/2027 có tính điểm không, hệ số bao nhiêu, có tính vào thưởng bền bỉ không; từ mùa 2 UTHG có vừa là chung kết mùa cũ vừa mở màn mùa mới không; ngưỡng 500 hay 480; điểm thứ hạng chung kết (đang nghiên cứu); logo.
+
+Bản 4 đã chuyển vào `Old Day AI - Kinh doanh/`.
+
+**Bản 4 đổi so với bản 3 (anh gửi lại lịch ngày 14/12/2026):**
+- Tháng 10 đổi từ **Nậm Nghiệp** sang **Tà Chì Nhù**; chủ đề giữ nguyên "Sắc tím Tà Chì Nhù". Tên gợi ý đổi thành **Tà Chì Nhù Sky Paths**, mã **TCSP**.
+- Thang điểm, ví dụ điểm và các giải khác giữ nguyên như bản 3 (chỉ đổi tên, không đổi số).
+- Trang phác logo lên bản 2: `Sky Paths Championship - goi y ten va logo_20261214_v2.html`.
+- Bản 3 và trang logo bản 1 đã chuyển vào `Old Day AI - Kinh doanh/`.
+
+**Bản 3 đổi so với bản 2:** thay lịch bằng 9 giải anh chốt 14/12/2026; Hà Giang là Major ×3 (chung kết), Cao Bằng và Cúc Phương là Minor ×2 (Cao Bằng tăng từ ×1,5), còn lại ×1; tính lại thang điểm; thêm gợi ý tên giải và logo.
+
+> **Cách đọc:**
+> - **[ĐÃ CHỐT]**: anh nói trực tiếp.
+> - **[THEO BẢN TRÌNH BÀY]**: lấy từ bản trình bày ChatGPT (`Nguon goc/`); anh chưa sửa dòng nào.
+> - **[ĐANG NGHIÊN CỨU]** và **[EM GỢI Ý — CHƯA CHỐT]**: AI **không được** áp hay nói ra ngoài như sự thật; gặp thì hỏi chủ giải.
+
+---
+
+## 1. Sky Paths Championship là gì [ĐÃ CHỐT]
+
+1. Một chuỗi giải để runner **tập luyện và tính điểm**.
+2. Mỗi giải làm **tinh gọn nhưng vẫn đầy đủ** công việc của một giải chuyên nghiệp.
+3. **Sau mỗi giải → hệ thống tính điểm**, cộng dồn qua cả mùa.
+4. **Giải hệ số ×1 là giải tinh gọn. Cao Bằng, Cúc Phương, Hà Giang là giải lớn**, làm đủ 25 ô như hiện nay.
+5. **Chung kết tại Hà Giang (UTHG).** Không có Fansipan trong mùa này.
+
+---
+
+## 2. Lịch 9 giải [ĐÃ CHỐT ngày 14/12/2026]
+
+### 2.1 Theo tháng trong năm (đúng như anh ghi)
+| Tháng | Giải | Thời điểm | Chủ đề | Bậc | Hệ số |
+|---|---|---|---|---|---|
+| 1 | Long Cốc | giữa tháng | Chạy giữa đồi chè | Thường | ×1 |
+| 3 | **Hà Giang (UTHG)** | giữa tháng | Thắp lửa trên Cao nguyên đá | **Major — Chung kết** | **×3** |
+| 4 | Trạm Tấu | giữa tháng | Thảm xanh mùa lúa | Thường | ×1 |
+| 5 | Mẫu Sơn | cuối tháng | Mùa hè mát lạnh | Thường | ×1 |
+| 6 | Tam Đảo | đầu tháng | Gia đình, cặp đôi | Thường | ×1 |
+| 9 | Hàm Lợn | đầu tháng | (chưa có — gợi ý ở mục 6.1) | Thường | ×1 |
+| 10 | Tà Chì Nhù | đầu tháng | Sắc tím Tà Chì Nhù | Thường | ×1 |
+| 11 | **Cao Bằng (UTCB)** | giữa tháng | (theo giải hiện có) | **Minor** | **×2** |
+| 12 | **Cúc Phương (CPJP)** | cuối tháng | (theo giải hiện có) | **Minor** | **×2** |
+
+### 2.2 Theo thứ tự một mùa [THAY BẰNG MỤC 1 CỦA "BẢN 5" Ở ĐẦU TÀI LIỆU — mùa 1 mở màn và chung kết đều ở UTHG]
+Chung kết ở tháng 3 nên một mùa đi **từ tháng 4 năm nay đến tháng 3 năm sau**. Xếp như vậy thì đủ 8 giải tính điểm trước chung kết, đúng khung 6 + 2 + 1 của bản trước:
+
+| Thứ tự | Tháng | Giải | Hệ số |
+|---|---|---|---|
+| 1 | 4 | Trạm Tấu | ×1 |
+| 2 | 5 | Mẫu Sơn | ×1 |
+| 3 | 6 | Tam Đảo | ×1 |
+| 4 | 9 | Hàm Lợn | ×1 |
+| 5 | 10 | Tà Chì Nhù | ×1 |
+| 6 | 11 | Cao Bằng (Minor) | ×2 |
+| 7 | 12 | Cúc Phương (Minor) | ×2 |
+| 8 | 1 năm sau | Long Cốc | ×1 |
+| 9 | 3 năm sau | **Hà Giang — Chung kết (Major)** | ×3 |
+
+**Mùa đầy đủ đầu tiên:** từ 4/2027 đến chung kết 3/2028. Hôm nay là 14/12/2026, mùa 2026–2027 chỉ còn Cúc Phương 12/2026, Long Cốc 1/2027 và Hà Giang 3/2027, nên không ai đủ điểm vào chung kết. Nếu muốn, mùa này có thể chạy như **mùa thử**: tính điểm làm quen, không xét danh hiệu.
+
+---
+
+## 3. Luật tính điểm — khớp lại theo thang cũ
+
+### 3.1 Công thức [THEO BẢN TRÌNH BÀY; hệ số theo ĐÃ CHỐT 14/12]
+**Điểm sự kiện = Số km hoàn thành × Hệ số**
+
+| Bậc | Giải | Hệ số |
+|---|---|---|
+| Thường | Trạm Tấu, Mẫu Sơn, Tam Đảo, Hàm Lợn, Tà Chì Nhù, Long Cốc | ×1 |
+| Minor | Cao Bằng, Cúc Phương | ×2 |
+| Major — Chung kết | Hà Giang | ×3 |
+
+- Chỉ **kết quả hoàn thành hợp lệ** mới có điểm. Số km theo **cự ly tính điểm do Ban Tổ chức công bố**.
+- DNS, DNF, DSQ: **0 điểm**, không tính chuyên cần.
+
+### 3.2 Thưởng bền bỉ [THEO BẢN TRÌNH BÀY; đổi tên theo bậc mới]
+| Mốc | Điểm |
+|---|---|
+| Hoàn thành đủ 6 giải hệ số ×1 | +60 |
+| Hoàn thành cả 2 Minor (Cao Bằng, Cúc Phương) | +100 |
+| Hoàn thành đủ cả 8 giải trước chung kết | +100 |
+| Tối đa | 260 |
+
+### 3.3 Điều kiện vào chung kết [THEO BẢN TRÌNH BÀY]
+1. **Trên 500 điểm trước chung kết.**
+2. Vẫn phải đủ điều kiện chuyên môn (kinh nghiệm, hồ sơ, suất). Chưa đủ điểm vẫn có thể chạy Hà Giang hạng **Open**, xét thưởng riêng.
+
+### 3.4 Tính lại các ví dụ theo hệ số mới (Cao Bằng ×2 thay ×1,5)
+Giả sử chạy Cao Bằng và Cúc Phương 42 km mỗi giải: 42 × 2 + 42 × 2 = **168 điểm**.
+
+| Người chạy | 6 giải ×1 | 2 Minor | Thưởng | Trước chung kết | So với bản 2 | Vào chung kết? |
+|---|---|---|---|---|---|---|
+| Đều 10 km | 60 | 168 | 260 | **488** | 467 → 488 | Không (thiếu 12 điểm) |
+| Đều 21 km | 126 | 168 | 260 | **554** | 533 → 554 | Có |
+| Đều 32 km | 192 | 168 | 260 | **620** | 599 → 620 | Có |
+| Ví dụ trong bản trình bày (250 + Cao Bằng 50 km + Cúc Phương 50 km) | 250 | 200 | 260 | **710** | 685 → 710 | Có |
+| 21 km, riêng Tam Đảo chỉ 10 km | 115 | 168 | 260 | **543** | — | Có |
+
+Em đã chạy lại tất cả các phép tính bằng máy.
+
+**Nhận xét:**
+1. Ngưỡng 500 điểm vẫn hợp với thang mới.
+2. Ngưỡng này vẫn **buộc người chạy phải đủ cả 8 giải**, vì thiếu thưởng 260 là không vượt được.
+3. Người chạy đều 10 km dừng ở 488 điểm, rất sát 500. Nếu muốn cự ly ngắn cũng vào được chung kết, cách nhẹ nhất là hạ ngưỡng xuống 480. **[EM GỢI Ý — CHƯA CHỐT]**
+
+### 3.5 Điểm chung kết
+- Một cự ly Championship chung, Nam và Nữ xếp riêng. Cự ly gợi ý: **55 km → 3 × 55 = 165 điểm** **[EM GỢI Ý — CHƯA CHỐT]**.
+- **[ĐANG NGHIÊN CỨU]** Có thêm điểm thứ hạng ở chung kết hay không.
+
+---
+
+## 4. Hai danh hiệu và giải thưởng [THEO BẢN TRÌNH BÀY — không đổi so với bản 2]
+
+- **Season Champion (vô địch tích lũy):** xếp theo tổng điểm cả mùa; phải hoàn thành chung kết hợp lệ.
+- **Final Champion (vô địch chung kết):** xếp theo thời gian chính thức ở chung kết.
+- **Xét khi bằng điểm:** tổng điểm cao hơn → thời gian chung kết nhanh hơn → hoàn thành nhiều giải hơn → đồng hạng.
+- **Quỹ 500 triệu đồng**, top 5 mỗi giới:
+
+| Hạng | Season Champion | Final Champion |
+|---|---|---|
+| Nhất | 88 triệu | 50 triệu |
+| Nhì | 32 triệu | 25 triệu |
+| Ba | 15 triệu | 12 triệu |
+| Tư | 10 triệu | 8 triệu |
+| Năm | 5 triệu | 5 triệu |
+| Cộng Nam + Nữ | 300 triệu | 200 triệu |
+
+- Hall of Fame (bảng vinh danh): top 5 Nam và Nữ của cả hai bảng.
+
+---
+
+## 5. Việc sau mỗi giải — hệ thống tính điểm [EM GỢI Ý — CHƯA CHỐT về người làm; không đổi so với bản 2]
+
+```
+Ngày đua ─► TÍNH GIỜ: kết quả tạm trên trang Live (sky-timing-live-quan-tri)
+        ─► KẾT QUẢ: hết thời hạn khiếu nại → KẾT QUẢ CHÍNH THỨC (sky-livescore-orches)
+        ─► DỮ LIỆU: ghép runner với hồ sơ Championship
+        ─► Tính điểm giải (km × hệ số) + thưởng bền bỉ → BẢNG ĐIỂM nháp
+        ─► Agent soát độc lập → Chủ giải duyệt
+        ─► TRUYỀN THÔNG: công bố bảng điểm + tin "điểm của bạn"
+        ─► Nếu giải có ITRA/UTMB: tải kết quả lên (sky-itra-utmb)
+```
+
+Quy tắc:
+1. Chỉ tính từ kết quả chính thức.
+2. Ghép một runner qua nhiều giải bằng nhiều khoá: mã tài khoản, thư điện tử, số điện thoại, ngày sinh. Không ghi căn cước, hộ chiếu.
+3. Người dẫn tốc độ và người quét cuối không vào bảng điểm.
+4. Mỗi lần cập nhật là một tệp mới `BANG DIEM SKY PATHS CHAMPIONSHIP_<ngày>_vN`; bản cũ vào `Old Bang diem Sky Paths Championship`.
+5. Bảng công khai không có số điện thoại, thư điện tử.
+
+Lưu ý: plugin đã đổi tên skill từ `rj-` sang `sky-` (ví dụ `sky-livescore-orches`). Bản 3 dùng tên mới.
+
+---
+
+## 6. Tên giải [ĐÃ CHỐT 14/12/2026: tên chính] và logo [CHƯA CHỐT]
+
+### 6.1 Cách đặt tên
+Ba giải lớn đã có tên riêng: Ultra Trail Cao Bằng, Cúc Phương Jungle Paths, Ultra Trail Hà Giang. Em đề xuất 6 giải tinh gọn dùng **chung một đuôi "Sky Paths"** để runner nhận ra ngay đây là chặng tính điểm của Championship. Mỗi giải thêm một câu chủ đề tiếng Việt (lấy đúng câu anh ghi) và một tên chương tiếng Anh.
+
+| Giải | Tên gợi ý (chính) | Tên chương tiếng Anh | Câu chủ đề | Phương án tên khác |
+|---|---|---|---|---|
+| Trạm Tấu | **Trạm Tấu Sky Paths** | Rice Terrace Run | Thảm xanh mùa lúa | Trạm Tấu Rice Trail |
+| Mẫu Sơn | **Mẫu Sơn Sky Paths** | Cool Summit | Mùa hè mát lạnh | Mẫu Sơn Cloud Trail |
+| Tam Đảo | **Tam Đảo Sky Paths — Family & Couple** | Together Run | Chạy cùng người thương *(em gợi ý)* | Tam Đảo Family Trail |
+| Hàm Lợn | **Hàm Lợn Sky Paths** | Autumn Start | Mở mùa thu, chạy gần Hà Nội *(em gợi ý)* | Hàm Lợn Forest Trail |
+| Tà Chì Nhù | **Tà Chì Nhù Sky Paths** | Purple Ridge | Sắc tím Tà Chì Nhù | Tà Chì Nhù Purple Trail |
+| Long Cốc | **Long Cốc Sky Paths** | Tea Hills | Chạy giữa đồi chè | Long Cốc Tea Trail |
+
+Mã giải theo kiểu các giải hiện có (UTCB, CPJP, UTHG, FSP): **TTSP** (Trạm Tấu), **MSSP** (Mẫu Sơn), **TDSP** (Tam Đảo), **HLSP** (Hàm Lợn), **TCSP** (Tà Chì Nhù), **LCSP** (Long Cốc), thêm năm phía sau, ví dụ `TTSP2027`.
+
+### 6.2 Bộ logo 6 vòng — bản phác 4 [CHƯA CHỐT; nguyên tắc "mỗi logo một đặc trưng duy nhất" ĐÃ CHỐT]
+Tệp xem: `Sky Paths Championship - goi y ten va logo_20261214_v4.html`. Khối Thiết kế (`sky-design-1-kv`) vẽ lại bản chính thức.
+
+**Hệ thống chung:** huy hiệu tròn; nền màu chủ đạo đậm dần ra mép; vòng chỉ mảnh vàng champagne `#D9C28F`; hình địa danh vẽ một nét mảnh cùng độ dày, không tô khối; chữ có chân, viết hoa, giãn rộng (tên vòng, mã giải, vòng chữ "SKY PATHS · CHAMPIONSHIP"). Mỗi logo chỉ 2 màu (màu chủ đạo + vàng champagne); có bản một màu cho in khắc, dập nổi.
+
+| Vòng | Màu chủ đạo | Mã màu | Đặc trưng duy nhất (hình một nét) |
+|---|---|---|---|
+| Trạm Tấu Sky Paths | Emerald — xanh ngọc lục bảo | #1F6B4A | Ruộng bậc thang |
+| Mẫu Sơn Sky Paths | Sapphire — xanh lam sương | #2A5B8C | Biển mây |
+| Tam Đảo Sky Paths | Bordeaux — đỏ rượu vang | #8C2338 | Ba đỉnh núi (gốc của tên Tam Đảo) |
+| Hàm Lợn Sky Paths | Bronze — đồng hổ phách | #A8692A | Rừng thông |
+| Tà Chì Nhù Sky Paths | Amethyst — tím thạch anh | #6A3E9E | Hoa chi pâu tím |
+| Long Cốc Sky Paths | Matcha — xanh trà | #6F7F2A | Đồi chè bát úp |
+
+Ba giải lớn giữ logo đang có.
+
+---|---|---|
+| Trạm Tấu | Ruộng bậc thang uốn lượn, mầm lúa | Xanh lá non |
+| Mẫu Sơn | Đỉnh núi phủ mây, bông tuyết nhỏ (gợi mát lạnh) | Xanh lam nhạt |
+| Tam Đảo | Ba đỉnh núi (Tam Đảo nghĩa là ba đảo), hai bóng người nắm tay | Cam ấm |
+| Hàm Lợn | Rừng thông, mặt trời mùa thu | Vàng nâu |
+| Tà Chì Nhù | Đỉnh Tà Chì Nhù, thảm hoa tím | Tím |
+| Long Cốc | Đồi chè tròn xếp lớp, lá chè | Xanh chè |
+
+Ba giải lớn giữ nguyên logo đang có. Trên các ấn phẩm của chuỗi, logo của chúng chỉ đặt cạnh huy hiệu Championship, không vẽ lại.
+
+---
+
+## 7. Còn mở — anh chốt giúp
+
+1. **Xếp mùa** từ tháng 4 đến tháng 3 năm sau, mùa đầy đủ đầu tiên 4/2027 đến 3/2028 (mục 2.2)? Mùa 2026–2027 có làm mùa thử không?
+2. **Tam Đảo dành cho gia đình và cặp đôi** thì tính điểm thế nào: mỗi người tự cộng điểm theo km, hay có cự ly riêng tính điểm? Có bắt buộc Tam Đảo để nhận +60 điểm (đủ 6 giải ×1) không?
+3. Giữ ngưỡng 500 hay hạ xuống 480 (mục 3.4)?
+4. Duyệt tên giải, mã giải, câu chủ đề cho Tam Đảo và Hàm Lợn (mục 6.1).
+5. Duyệt hướng logo (mục 6.2) để giao khối Thiết kế.
+6. **[ĐANG NGHIÊN CỨU]** Điểm thứ hạng ở chung kết.
+7. Cự ly tính điểm ở mỗi giải tinh gọn (bản 2 gợi ý 10, 21, 32 km) và cự ly chung kết 55 km.
+8. Ai giữ bảng điểm, ai duyệt; AI dùng tài liệu này để làm việc gì là chính.
+
+### Phụ lục — gom 8 ô cho giải tinh gọn [EM GỢI Ý — CHƯA CHỐT, giữ từ bản 1, đổi tên skill sang `sky-`]
+| Ô | Gom các khối của giải lớn | Skill dùng lại |
+|---|---|---|
+| 1. ĐIỀU PHỐI | Race Director + Business Director | sky-race-director, sky-business-director, sky-luat-lam-viec |
+| 2. ĐƯỜNG ĐUA + AN TOÀN | COURSE, SAFE | sky-course-lam-duong-chay, sky-course-dich-vu-tram, sky-safe-quet-an-toan-ngay-dua, sky-bao-cao-an-toan-dnf |
+| 3. GIẤY PHÉP | LICENSE | (chưa có skill) |
+| 4. BÁN VÉ + DỮ LIỆU | SALE, DATA, SUPPORT-AGENT | sky-sale-orches, sky-tao-ma-giam-gia, sky-lay-du-lieu-he-quan-tri, sky-hop-thu-ho-tro |
+| 5. TÍNH GIỜ + KẾT QUẢ | TIMING, LIVESCORE | sky-timing-bib-chip, sky-timing-live-quan-tri, sky-livescore-orches |
+| 6. HẬU CẦN + KIT | LOGISTIC, STAFF, RACEKIT, DROPBAG, PURCHASE | sky-logistic-tach-do-hai-chang, sky-the-giao-viec-truong-nhom, sky-dropbag-van-hanh |
+| 7. TRUYỀN THÔNG + THIẾT KẾ + ẢNH | MARKETING, DESIGN, MEDIA, POSM, CEREMONY | sky-design-orches, sky-thiet-ke-poster-mang-xa-hoi, sky-gui-mail-hang-loat-resend, sky-danh-muc-kho-anh |
+| 8. TIỀN + TÀI TRỢ | FINANCE, SPONSOR | sky-de-xuat-tam-ung, sky-ho-so-tai-tro |
